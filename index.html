@@ -3,8 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thư Viện Công Thức – Hàng Trăm Công Thức Món Ăn Thực Chiến Mở Quán</title>
-  <meta name="description" content="Chuyên cung cấp hàng trăm công thức món ăn vặt, đồ uống, xốt chấm thực chiến định lượng chuẩn kinh doanh cho người mở quán, xe đẩy và bán online." />
+  <title>Thư Viện Công Thức – Hàng Trăm Công Thức Món Ăn Thực Chiến Mở Quán Chuẩn Vị</title>
+  <meta name="description" content="Thư Viện Công Thức (thuviencongthuc.com) cung cấp 16 nhóm chủ lực với 213+ công thức nấu ăn kinh doanh thực chiến cho người mở quán ăn, gian hàng và xe đẩy. Định lượng chuẩn từng gram, tối ưu giá vốn, vận hành siêu tốc." />
+  <meta name="keywords" content="công thức mở quán, công thức nấu ăn kinh doanh, thư viện công thức, công thức ăn vặt mở quán, công thức chân gà sốt thái, công thức trà trái cây, công thức bún đậu mắm tôm, công thức cốt lẩu, dạy nấu ăn mở quán" />
+  <meta name="author" content="Lê Ngọc Lâm - Thư Viện Công Thức" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://thuviencongthuc.com/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thuviencongthuc.com/" />
+  <meta property="og:title" content="Thư Viện Công Thức – Kho Hàng Trăm Công Thức Mở Quán Chuẩn Vị" />
+  <meta property="og:description" content="Đồng hành cùng người khởi nghiệp ẩm thực với 16 nhóm chủ lực (213+ công thức thực chiến): chuẩn xác từng gram, tối ưu giá vốn và vận hành bếp siêu tốc." />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Thư Viện Công Thức" />
+
+  <!-- Structured Data JSON-LD for Google SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Thư Viện Công Thức",
+        "url": "https://thuviencongthuc.com/",
+        "description": "Kho hàng trăm công thức mở quán chuẩn vị, tối ưu giá vốn và vận hành thực chiến cho chủ quán ăn, gian hàng và xe đẩy."
+      },
+      {
+        "@type": "Organization",
+        "name": "Thư Viện Công Thức",
+        "url": "https://thuviencongthuc.com/",
+        "email": "thuviencongthuc@gmail.com",
+        "telephone": "+84905508121",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "73 Huỳnh Thúc Kháng, Phường 2",
+          "addressLocality": "Bảo Lộc",
+          "addressRegion": "Lâm Đồng",
+          "addressCountry": "VN"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Người mới bắt đầu, chưa từng đứng bếp chuyên nghiệp có làm theo công thức được không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hoàn toàn được. Mọi công thức tại Thư Viện Công Thức đều chuẩn hóa định lượng đến từng gram, từng ml, kèm quy trình sơ chế, căn nhiệt và mẹo bảo quản chi tiết để người mới cũng làm ra hương vị đồng đều."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sau khi thanh toán thì nhận công thức bằng cách nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hệ thống tự động duyệt đơn sau vài giây kể từ khi chuyển khoản đúng mã VietQR (SEVQR) và mở khóa ngay toàn bộ file PDF trong mục Tài sản trên website."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Công thức kinh doanh khác gì so với công thức nấu ăn gia đình miễn phí trên mạng?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Công thức kinh doanh tối ưu giá vốn (cost), có quy trình nấu nền sốt trữ mát/cấp đông nhiều ngày không hỏng, giữ độ giòn ngon khi giao App và rút ngắn thời gian ra món xuống chỉ 15 giây – 3 phút."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -18,7 +89,7 @@
     .accordion-content { transition: all 0.25s ease-out; }
     .glass-header { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); }
     .hero-bg {
-      background-image: linear-gradient(to bottom right, rgba(28, 25, 23, 0.82), rgba(154, 52, 18, 0.78)),
+      background-image: linear-gradient(to bottom right, rgba(28, 25, 23, 0.86), rgba(154, 52, 18, 0.80)),
         url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1400&q=80');
       background-size: cover;
       background-position: center;
@@ -57,18 +128,21 @@
     </div>
   </header>
 
-  <!-- HERO BANNER / POSTER -->
+  <!-- HERO BANNER / POSTER (Tâm huyết + Chuẩn SEO) -->
   <section class="hero-bg text-white">
     <div class="max-w-4xl mx-auto px-4 py-10 sm:py-14">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/25 border border-orange-300/40 text-orange-100 text-xs font-semibold mb-4">
         <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-        Ưu đãi khai trương • Giảm sâu đến 51%
+        16 Nhóm Chủ Lực • 213+ Công Thức Kinh Doanh Thực Chiến • Ưu đãi đến 51%
       </div>
-      <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
-        Kho Hàng Trăm Công Thức Món Ăn Thực Chiến Để Mở Quán Kinh Doanh
+      <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-3.5">
+        Kho Hàng Trăm Công Thức Mở Quán Chuẩn Vị – Tối Ưu Giá Vốn & Vận Hành Thực Chiến
       </h1>
-      <p class="text-stone-200 text-sm sm:text-base leading-relaxed max-w-2xl mb-6">
-        Chuyên cung cấp bộ công thức món ăn vặt, đồ uống, hải sản và xốt chấm chuẩn định lượng kinh doanh dành cho người mở quán, xe đẩy và bán online tại nhà. Mỗi công thức là <strong>1 file PDF độc lập, chi tiết từng gram</strong> — ai cũng có thể làm chuẩn vị ngay từ mẻ đầu tiên.
+      <p class="text-stone-100 text-sm sm:text-base leading-relaxed max-w-3xl mb-3">
+        Khởi nghiệp mở một quán ăn nhỏ, một gian hàng online hay một chiếc xe đẩy mưu sinh chưa bao giờ là chuyện dễ dàng. Thấu hiểu nỗi vất vả của những ngày đầu tự mày mò, tốn kém chi phí thử đi thử lại mà hương vị vẫn chưa ổn định, <strong>Thư Viện Công Thức</strong> ra đời với mong muốn trao đến bạn nền tảng vững chắc nhất để tự tin bắt đầu kinh doanh.
+      </p>
+      <p class="text-orange-100/95 text-xs sm:text-sm italic border-l-4 border-orange-400 pl-3.5 py-1 mb-6 max-w-2xl">
+        Mỗi công thức là <strong>1 file PDF độc lập, chuẩn xác từng gram</strong> — giúp tối ưu hóa giá vốn (cost), rút ngắn thời gian ra món xuống chỉ 15 giây – 3 phút và giữ trọn chất lượng khi giao hàng qua App.
       </p>
 
       <!-- Chính sách giá nổi bật -->
@@ -109,19 +183,53 @@
           id="searchInput"
           type="text"
           oninput="renderCatalog()"
-          placeholder="Tìm nhanh món ăn (vd: Chân gà, Sốt Thái, Trà mãng cầu...)"
+          placeholder="Tìm nhanh món mở quán (vd: Chân gà, Sốt Thái, Bún đậu, Chè Thái...)"
           class="w-full pl-11 pr-4 py-3 rounded-xl bg-white text-stone-900 placeholder-stone-400 text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-400"
         />
       </div>
     </div>
   </section>
 
-  <!-- DANH SÁCH 14 NHÓM CÔNG THỨC -->
-  <main class="max-w-4xl mx-auto px-4 py-7">
+  <!-- 4 THẾ MẠNH CỐT LÕI CHO NGƯỜI MỞ QUÁN -->
+  <section class="max-w-4xl mx-auto px-4 pt-7 pb-2">
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div class="bg-white rounded-2xl border border-stone-200 p-3.5 shadow-xs">
+        <div class="w-8 h-8 rounded-lg bg-orange-100 text-orange-700 flex items-center justify-center mb-2">
+          <i data-lucide="scale" class="w-4 h-4"></i>
+        </div>
+        <div class="font-bold text-xs sm:text-sm text-stone-900">Chuẩn từng gram</div>
+        <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Ai đứng bếp cũng ra cùng một hương vị đồng đều 100%.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-3.5 shadow-xs">
+        <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center mb-2">
+          <i data-lucide="piggy-bank" class="w-4 h-4"></i>
+        </div>
+        <div class="font-bold text-xs sm:text-sm text-stone-900">Tối ưu giá vốn</div>
+        <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Nguyên liệu dễ tìm, biên lợi nhuận gộp hấp dẫn 60–75%.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-3.5 shadow-xs">
+        <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center mb-2">
+          <i data-lucide="zap" class="w-4 h-4"></i>
+        </div>
+        <div class="font-bold text-xs sm:text-sm text-stone-900">Ra món siêu tốc</div>
+        <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Nấu sẵn nền sốt trữ mát, lên món nhanh giờ cao điểm.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-3.5 shadow-xs">
+        <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center mb-2">
+          <i data-lucide="bike" class="w-4 h-4"></i>
+        </div>
+        <div class="font-bold text-xs sm:text-sm text-stone-900">Chuẩn giao App</div>
+        <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Khắc phục lỗi ỉu, tách dầu, ra nước khi ship xa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DANH SÁCH 16 NHÓM CÔNG THỨC (213 MÓN) -->
+  <main class="max-w-4xl mx-auto px-4 py-6">
     <div class="flex items-center justify-between mb-4">
       <div>
-        <h2 class="text-lg sm:text-xl font-extrabold text-stone-900">Danh sách 14 Nhóm Công Thức</h2>
-        <p class="text-xs sm:text-sm text-stone-500">Bấm vào từng nhóm để xem danh sách món • Bấm vào món để xem mô tả & giá</p>
+        <h2 class="text-lg sm:text-xl font-extrabold text-stone-900">Danh sách 16 Nhóm Công Thức (213 Món)</h2>
+        <p class="text-xs sm:text-sm text-stone-500">Bấm vào từng nhóm để xem danh sách món • Bấm vào món để xem mô tả điểm ăn tiền & giá ưu đãi</p>
       </div>
     </div>
 
@@ -129,6 +237,67 @@
       <!-- Render động bằng JS -->
     </div>
   </main>
+
+  <!-- CÂU HỎI THƯỜNG GẶP (TỐI ƯU SEO TỪ KHÓA) -->
+  <section class="max-w-4xl mx-auto px-4 py-6">
+    <div class="mb-4">
+      <h2 class="text-lg sm:text-xl font-extrabold text-stone-900">Câu hỏi thường gặp khi mua công thức mở quán</h2>
+      <p class="text-xs sm:text-sm text-stone-500">Giải đáp nhanh cho chủ quán ăn, gian hàng online và xe đẩy khởi nghiệp</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <div class="bg-white rounded-2xl border border-stone-200 p-4">
+        <h3 class="font-bold text-sm text-orange-800 mb-1.5">1. Người mới chưa có kinh nghiệm bếp có làm được không?</h3>
+        <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Hoàn toàn được. Công thức ghi rõ định lượng từng gram/ml, mốc nhiệt độ và cách xử lý lỗi thường gặp để người mới vẫn làm chuẩn vị ngay lần đầu.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-4">
+        <h3 class="font-bold text-sm text-orange-800 mb-1.5">2. Thanh toán xong nhận tài liệu PDF như thế nào?</h3>
+        <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Sau khi quét mã VietQR giữ nguyên nội dung <strong>SEVQR</strong>, hệ thống tự động duyệt và mở khóa ngay toàn bộ file PDF trong mục <strong>Tài sản</strong> 24/7.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-4">
+        <h3 class="font-bold text-sm text-orange-800 mb-1.5">3. Công thức kinh doanh khác gì công thức gia đình?</h3>
+        <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Tối ưu giá vốn nguyên liệu, có kỹ thuật nấu nền sốt mẻ lớn trữ mát/cấp đông không tách dầu, giúp quán ra món nhanh và giữ độ giòn ngon khi giao hàng.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-4">
+        <h3 class="font-bold text-sm text-orange-800 mb-1.5">4. Đổi điện thoại có bị mất công thức đã mua không?</h3>
+        <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Không bị mất. Chỉ cần đăng nhập đúng tài khoản Google đã mua, toàn bộ công thức của bạn luôn được lưu sẵn trong mục <strong>Tài sản</strong> để mở hoặc tải lại bất cứ lúc nào.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER CHUẨN THÔNG TIN ĐĂNG KÝ BỘ CÔNG THƯƠNG (online.gov.vn) -->
+  <footer class="bg-stone-900 text-stone-300 mt-8 border-t border-stone-800">
+    <div class="max-w-4xl mx-auto px-4 py-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pb-8 border-b border-stone-800">
+        <!-- Thông tin chủ sở hữu website -->
+        <div class="space-y-2 text-xs sm:text-sm">
+          <div class="font-extrabold text-white text-base mb-2">THƯ VIỆN CÔNG THỨC (thuviencongthuc.com)</div>
+          <p><strong class="text-stone-100">Chủ sở hữu website:</strong> Lê Ngọc Lâm</p>
+          <p><strong class="text-stone-100">Mã số thuế cá nhân:</strong> 068085011092</p>
+          <p><strong class="text-stone-100">Địa chỉ:</strong> 73 Huỳnh Thúc Kháng, Phường 2, TP. Bảo Lộc, Tỉnh Lâm Đồng</p>
+          <p><strong class="text-stone-100">Điện thoại / Zalo hỗ trợ:</strong> <a href="tel:0905508121" class="text-amber-400 font-bold hover:underline">0905 508 121</a></p>
+          <p><strong class="text-stone-100">Email liên hệ:</strong> <a href="mailto:thuviencongthuc@gmail.com" class="text-amber-400 hover:underline">thuviencongthuc@gmail.com</a></p>
+          <p class="text-stone-400 text-xs pt-1">Website cung cấp tài liệu công thức ẩm thực số (PDF) phục vụ kinh doanh ăn uống.</p>
+        </div>
+
+        <!-- 5 Chính sách bắt buộc theo Nghị định 52/2013/NĐ-CP -->
+        <div>
+          <div class="font-extrabold text-white text-sm uppercase tracking-wide mb-3">Chính sách & Quy định chung</div>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><button onclick="openPolicyModal('huongdan')" class="hover:text-orange-400 text-left transition">→ Hướng dẫn mua hàng & Thanh toán</button></li>
+            <li><button onclick="openPolicyModal('giaonhan')" class="hover:text-orange-400 text-left transition">→ Chính sách giao nhận tài liệu số (PDF)</button></li>
+            <li><button onclick="openPolicyModal('doitra')" class="hover:text-orange-400 text-left transition">→ Chính sách hỗ trợ, Đổi trả & Hoàn tiền</button></li>
+            <li><button onclick="openPolicyModal('baomat')" class="hover:text-orange-400 text-left transition">→ Chính sách bảo mật thông tin cá nhân</button></li>
+            <li><button onclick="openPolicyModal('dieukhoan')" class="hover:text-orange-400 text-left transition">→ Điều khoản sử dụng & Bản quyền công thức</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-400">
+        <div>© 2026 Thư Viện Công Thức (thuviencongthuc.com) – Chủ sở hữu: Lê Ngọc Lâm.</div>
+        <div>Hỗ trợ khách hàng 08:00 – 21:00 tất cả các ngày trong tuần.</div>
+      </div>
+    </div>
+  </footer>
 
   <!-- NÚT HỖ TRỢ ZALO NỔI -->
   <a
@@ -284,6 +453,19 @@
     </div>
   </div>
 
+  <!-- MODAL CHÍNH SÁCH BỘ CÔNG THƯƠNG -->
+  <div id="policyModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full sm:max-w-xl rounded-t-2xl sm:rounded-2xl max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-white border-b border-stone-200 px-5 py-4 flex items-center justify-between">
+        <h3 id="policyModalTitle" class="font-extrabold text-base text-stone-900">Chính sách</h3>
+        <button onclick="closePolicyModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="policyModalBody" class="p-5 text-xs sm:text-sm text-stone-700 leading-relaxed space-y-3"></div>
+    </div>
+  </div>
+
   <script>
     const CFG = window.TVCT_CONFIG;
     const CATALOG = window.TVCT_CATALOG;
@@ -414,7 +596,7 @@
 
       CATALOG.forEach(g => {
         const filteredItems = q
-          ? g.items.filter(i => i.name.toLowerCase().includes(q) || g.name.toLowerCase().includes(q))
+          ? g.items.filter(i => i.name.toLowerCase().includes(q) || g.name.toLowerCase().includes(q) || i.desc.toLowerCase().includes(q))
           : g.items;
 
         if (q && filteredItems.length === 0) return;
@@ -520,7 +702,7 @@
       lucide.createIcons();
     }
 
-    // AUTH & ASSETS
+    // AUTH & ASSETS (Giữ nguyên 100% logic bản V3)
     async function initAuth() {
       if (!supabaseClient) return;
       const { data: { session } } = await supabaseClient.auth.getSession();
@@ -636,7 +818,7 @@
       document.getElementById('assetsModal').classList.add('hidden');
     }
 
-    // CHECKOUT & VIETQR
+    // CHECKOUT & VIETQR (Giữ nguyên 100% logic bản V3)
     function openCheckoutModal() {
       const { total, groupList, itemList } = calculateCart();
       const listEl = document.getElementById('checkoutItemsList');
@@ -729,6 +911,73 @@
     function copyText(text) {
       navigator.clipboard.writeText(text);
       alert('Đã sao chép: ' + text);
+    }
+
+    // 5 CHÍNH SÁCH CHUẨN BỘ CÔNG THƯƠNG (Nghị định 52/2013/NĐ-CP)
+    const POLICIES = {
+      huongdan: {
+        title: 'Hướng dẫn mua hàng & Thanh toán',
+        html: `
+          <p><strong>1. Quy trình đặt mua công thức:</strong></p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Chọn món lẻ hoặc chọn mua nguyên nhóm trong 16 nhóm chủ lực trên website <strong>thuviencongthuc.com</strong>.</li>
+            <li>Bấm nút <strong>Thanh toán</strong> ở thanh dưới cùng, kiểm tra danh sách món và tổng số tiền (tự động áp dụng giảm giá từ món thứ 4 hoặc giảm 30% nguyên nhóm).</li>
+            <li>Đăng nhập Google (hoặc nhập Email & SĐT Zalo) rồi bấm <strong>Tạo mã VietQR thanh toán ngay</strong>.</li>
+            <li>Quét mã VietQR trên ứng dụng ngân hàng (giữ nguyên nội dung chuyển khoản <strong>SEVQR TVCT...</strong>).</li>
+          </ul>
+          <p><strong>2. Hình thức thanh toán:</strong> Chuyển khoản ngân hàng 100% giá trị đơn hàng vào tài khoản chính chủ <strong>LE NGOC LAM</strong> (VietinBank – STK: 102001303309).</p>
+        `
+      },
+      giaonhan: {
+        title: 'Chính sách giao nhận tài liệu số (PDF)',
+        html: `
+          <p><strong>1. Hình thức bàn giao:</strong> Toàn bộ sản phẩm là tài liệu công thức kinh doanh định dạng <strong>PDF</strong> (sản phẩm số trực tuyến), không phát sinh phí vận chuyển vật lý.</p>
+          <p><strong>2. Thời gian bàn giao:</strong> Hệ thống tự động đối soát giao dịch qua VietQR và mở khóa link tải PDF ngay trong mục <strong>Tài sản</strong> (và gửi về Email) trong vòng <strong>1 – 5 phút</strong> sau khi thanh toán thành công 24/7.</p>
+          <p><strong>3. Hỗ trợ xác nhận:</strong> Trường hợp quá 15 phút chưa nhận được tài liệu, vui lòng nhắn Zalo <strong>0905 508 121</strong> để được hỗ trợ mở khóa ngay lập tức.</p>
+        `
+      },
+      doitra: {
+        title: 'Chính sách hỗ trợ, Đổi trả & Hoàn tiền',
+        html: `
+          <p><strong>1. Đặc thù tài liệu số:</strong> Do sản phẩm là công thức kinh doanh dạng file PDF, sau khi tài liệu đã được mở khóa hoặc gửi thành công đến khách hàng, website không áp dụng hoàn tiền/đổi trả với lý do thay đổi nhu cầu cá nhân.</p>
+          <p><strong>2. Trường hợp được đổi file hoặc hoàn tiền 100%:</strong></p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Khách hàng chuyển nhầm hoặc chuyển thừa số tiền (hoàn lại phần chênh lệch trong vòng 24 giờ).</li>
+            <li>Hệ thống cấp nhầm mã công thức so với đơn đặt hàng (cấp bổ sung đúng file ngay lập tức).</li>
+            <li>File PDF bị lỗi font, lỗi hiển thị hoặc hỏng link tải (cấp lại bản chuẩn miễn phí).</li>
+          </ul>
+        `
+      },
+      baomat: {
+        title: 'Chính sách bảo mật thông tin cá nhân',
+        html: `
+          <p>Tuân thủ Nghị định 52/2013/NĐ-CP về Thương mại điện tử:</p>
+          <p><strong>1. Mục đích & phạm vi thu thập:</strong> Thu thập Email và Số điện thoại (Zalo) khi khách đăng nhập/đặt mua nhằm xác nhận đơn hàng, lưu trữ quyền truy cập trong mục Tài sản và hỗ trợ sau mua.</p>
+          <p><strong>2. Phạm vi sử dụng:</strong> Chỉ sử dụng trong nội bộ quản trị <strong>thuviencongthuc.com</strong>, cam kết không bán hay chia sẻ cho bên thứ ba vì mục đích thương mại.</p>
+          <p><strong>3. Thời gian lưu trữ:</strong> Lưu trữ trong suốt thời gian khách hàng duy trì tài khoản hoặc đến khi có yêu cầu xóa bỏ.</p>
+          <p><strong>4. Đơn vị quản lý thông tin:</strong> Chủ sở hữu <strong>Lê Ngọc Lâm</strong> (MST: 068085011092) – Địa chỉ: 73 Huỳnh Thúc Kháng, Phường 2, TP. Bảo Lộc, Lâm Đồng – ĐT: 0905 508 121 – Email: thuviencongthuc@gmail.com.</p>
+          <p><strong>5. Quyền chỉnh sửa/xóa dữ liệu:</strong> Khách hàng có thể yêu cầu kiểm tra, chỉnh sửa hoặc xóa thông tin cá nhân bất cứ lúc nào qua Email hoặc Zalo hỗ trợ.</p>
+        `
+      },
+      dieukhoan: {
+        title: 'Điều khoản sử dụng & Bản quyền công thức',
+        html: `
+          <p><strong>1. Quyền sử dụng hợp pháp:</strong> Khách hàng sau khi thanh toán được toàn quyền sử dụng công thức để chế biến, đào tạo nhân viên và kinh doanh tại quán ăn, gian hàng hoặc bán online của riêng mình.</p>
+          <p><strong>2. Bản quyền nội dung:</strong> Toàn bộ mô tả, định lượng và file PDF thuộc bản quyền của <strong>Thư Viện Công Thức</strong>. Nghiêm cấm sao chép, phát tán công khai miễn phí hoặc bán lại file công thức dưới mọi hình thức khi chưa có sự đồng ý bằng văn bản của chủ sở hữu.</p>
+        `
+      }
+    };
+
+    function openPolicyModal(key) {
+      const p = POLICIES[key];
+      if (!p) return;
+      document.getElementById('policyModalTitle').innerText = p.title;
+      document.getElementById('policyModalBody').innerHTML = p.html;
+      document.getElementById('policyModal').classList.remove('hidden');
+    }
+
+    function closePolicyModal() {
+      document.getElementById('policyModal').classList.add('hidden');
     }
 
     // Khởi chạy
