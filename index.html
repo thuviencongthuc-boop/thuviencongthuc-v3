@@ -177,23 +177,45 @@
       </div>
 
       <!-- Thanh tìm kiếm nhanh -->
-      <div class="relative max-w-xl">
-        <i data-lucide="search" class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-        <input
-          id="searchInput"
-          type="search"
-          oninput="renderCatalog()"
-          placeholder="Tìm nhanh món mở quán (gõ có dấu hoặc không dấu: chan ga, sot thai...)"
-          class="w-full pl-11 pr-10 py-3 rounded-xl bg-white text-stone-900 placeholder-stone-400 text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-400"
-        />
+      <form onsubmit="handleSearchSubmit(event)" class="max-w-xl">
+        <div class="relative flex items-center gap-2">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input
+              id="searchInput"
+              type="search"
+              enterkeyhint="search"
+              oninput="renderCatalog()"
+              placeholder="Tìm nhanh món mở quán (vd: sốt, chân gà, bún đậu...)"
+              class="w-full pl-11 pr-9 py-3 rounded-xl bg-white text-stone-900 placeholder-stone-400 text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-400"
+            />
+            <button
+              id="clearSearchBtn"
+              type="button"
+              onclick="clearSearch()"
+              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 p-1"
+              title="Xóa từ khóa"
+            >✕</button>
+          </div>
+          <button
+            type="submit"
+            class="px-4 py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-sm shadow-lg shrink-0 flex items-center gap-1.5 transition"
+          >
+            <i data-lucide="search" class="w-4 h-4"></i>
+            <span>Tìm</span>
+          </button>
+        </div>
+        <!-- Thông báo kết quả ngay dưới ô tìm kiếm (bấm vào là cuộn xuống ngay) -->
         <button
-          id="clearSearchBtn"
+          id="searchStatusBanner"
           type="button"
-          onclick="clearSearch()"
-          class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 p-1"
-          title="Xóa từ khóa"
-        >✕</button>
-      </div>
+          onclick="scrollToResults()"
+          class="hidden mt-2.5 w-full text-left px-3.5 py-2 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-300/40 text-amber-100 text-xs sm:text-sm font-semibold flex items-center justify-between gap-2 transition"
+        >
+          <span id="searchStatusText">Tìm thấy 0 công thức</span>
+          <span class="underline shrink-0">Xem kết quả ↓</span>
+        </button>
+      </form>
     </div>
   </section>
 
@@ -232,11 +254,11 @@
   </section>
 
   <!-- DANH SÁCH 16 NHÓM CÔNG THỨC (213 MÓN) -->
-  <main class="max-w-4xl mx-auto px-4 py-6">
+  <main id="catalogSection" class="max-w-4xl mx-auto px-4 py-6 scroll-mt-20">
     <div class="flex items-center justify-between mb-4">
       <div>
-        <h2 class="text-lg sm:text-xl font-extrabold text-stone-900">Danh sách 16 Nhóm Công Thức (213 Món)</h2>
-        <p class="text-xs sm:text-sm text-stone-500">Bấm vào từng nhóm để xem danh sách món • Bấm vào món để xem mô tả điểm ăn tiền & giá ưu đãi</p>
+        <h2 id="catalogHeading" class="text-lg sm:text-xl font-extrabold text-stone-900">Danh sách 16 Nhóm Công Thức (213 Món)</h2>
+        <p id="catalogSubheading" class="text-xs sm:text-sm text-stone-500">Bấm vào từng nhóm để xem danh sách món • Bấm vào món để xem mô tả điểm ăn tiền & giá ưu đãi</p>
       </div>
     </div>
 
@@ -606,6 +628,19 @@
         .trim();
     }
 
+    function scrollToResults() {
+      const el = document.getElementById('searchInput');
+      if (el) el.blur(); // Ẩn bàn phím điện thoại để nhìn rõ kết quả
+      const sec = document.getElementById('catalogSection');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function handleSearchSubmit(event) {
+      if (event) event.preventDefault();
+      renderCatalog();
+      scrollToResults();
+    }
+
     function clearSearch() {
       const el = document.getElementById('searchInput');
       if (el) {
@@ -623,6 +658,7 @@
 
       const container = document.getElementById('catalogContainer');
       let html = '';
+      let totalMatches = 0;
 
       CATALOG.forEach(g => {
         const gNameNorm = normalizeVN(g.name) + ' ' + normalizeVN(g.shortName);
@@ -636,6 +672,7 @@
           : g.items;
 
         if (q && filteredItems.length === 0) return;
+        totalMatches += filteredItems.length;
 
         const isGroupOpen = expandedGroups.has(g.id) || Boolean(q);
         const isGroupSelected = cartGroups.has(g.id);
@@ -734,6 +771,26 @@
       if (!html) {
         html = `<div class="text-center py-12 text-stone-500 text-sm">Không tìm thấy món nào khớp với từ khóa "${rawQ}".</div>`;
       }
+      const statusBanner = document.getElementById('searchStatusBanner');
+      const statusText = document.getElementById('searchStatusText');
+      const heading = document.getElementById('catalogHeading');
+      const subheading = document.getElementById('catalogSubheading');
+
+      if (rawQ) {
+        if (statusBanner && statusText) {
+          statusBanner.classList.remove('hidden');
+          statusText.innerText = totalMatches > 0
+            ? `Tìm thấy ${totalMatches} công thức cho "${rawQ}"`
+            : `Không tìm thấy công thức nào cho "${rawQ}"`;
+        }
+        if (heading) heading.innerText = `Kết quả tìm kiếm "${rawQ}" (${totalMatches} món)`;
+        if (subheading) subheading.innerText = 'Bấm vào từng món để xem mô tả điểm ăn tiền & chọn mua • Bấm ✕ ở ô tìm kiếm để xem lại 16 nhóm';
+      } else {
+        if (statusBanner) statusBanner.classList.add('hidden');
+        if (heading) heading.innerText = 'Danh sách 16 Nhóm Công Thức (213 Món)';
+        if (subheading) subheading.innerText = 'Bấm vào từng nhóm để xem danh sách món • Bấm vào món để xem mô tả điểm ăn tiền & giá ưu đãi';
+      }
+
       container.innerHTML = html;
       lucide.createIcons();
     }
