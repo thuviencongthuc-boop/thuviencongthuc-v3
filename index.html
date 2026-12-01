@@ -178,14 +178,21 @@
 
       <!-- Thanh tìm kiếm nhanh -->
       <div class="relative max-w-xl">
-        <i data-lucide="search" class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <i data-lucide="search" class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
         <input
           id="searchInput"
-          type="text"
+          type="search"
           oninput="renderCatalog()"
-          placeholder="Tìm nhanh món mở quán (vd: Chân gà, Sốt Thái, Bún đậu, Chè Thái...)"
-          class="w-full pl-11 pr-4 py-3 rounded-xl bg-white text-stone-900 placeholder-stone-400 text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-400"
+          placeholder="Tìm nhanh món mở quán (gõ có dấu hoặc không dấu: chan ga, sot thai...)"
+          class="w-full pl-11 pr-10 py-3 rounded-xl bg-white text-stone-900 placeholder-stone-400 text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-400"
         />
+        <button
+          id="clearSearchBtn"
+          type="button"
+          onclick="clearSearch()"
+          class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 p-1"
+          title="Xóa từ khóa"
+        >✕</button>
       </div>
     </div>
   </section>
@@ -589,14 +596,43 @@
       }
     }
 
+    function normalizeVN(str) {
+      return String(str || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/đ/g, 'd')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function clearSearch() {
+      const el = document.getElementById('searchInput');
+      if (el) {
+        el.value = '';
+        el.focus();
+      }
+      renderCatalog();
+    }
+
     function renderCatalog() {
-      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      const rawQ = (document.getElementById('searchInput').value || '').trim();
+      const q = normalizeVN(rawQ);
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (clearBtn) clearBtn.classList.toggle('hidden', !rawQ);
+
       const container = document.getElementById('catalogContainer');
       let html = '';
 
       CATALOG.forEach(g => {
+        const gNameNorm = normalizeVN(g.name) + ' ' + normalizeVN(g.shortName);
         const filteredItems = q
-          ? g.items.filter(i => i.name.toLowerCase().includes(q) || g.name.toLowerCase().includes(q) || i.desc.toLowerCase().includes(q))
+          ? g.items.filter(i =>
+              normalizeVN(i.name).includes(q) ||
+              normalizeVN(i.desc).includes(q) ||
+              gNameNorm.includes(q) ||
+              String(i.id) === q
+            )
           : g.items;
 
         if (q && filteredItems.length === 0) return;
@@ -696,7 +732,7 @@
       });
 
       if (!html) {
-        html = `<div class="text-center py-12 text-stone-500 text-sm">Không tìm thấy món nào khớp với từ khóa "${q}".</div>`;
+        html = `<div class="text-center py-12 text-stone-500 text-sm">Không tìm thấy món nào khớp với từ khóa "${rawQ}".</div>`;
       }
       container.innerHTML = html;
       lucide.createIcons();
