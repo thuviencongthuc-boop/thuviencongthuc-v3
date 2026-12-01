@@ -3,946 +3,530 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thư Viện Công Thức | Hàng Trăm Công Thức Mở Quán Chuẩn Vị, Tối Ưu Giá Vốn</title>
-  <meta name="description" content="Thư Viện Công Thức (thuviencongthuc.com) cung cấp hàng trăm công thức nấu ăn kinh doanh thuộc 16 nhóm chủ lực mở quán ăn, quán vặt, xe đẩy. Định lượng chuẩn từng gram, tối ưu giá vốn, ra món siêu tốc." />
-  <meta name="keywords" content="công thức mở quán, công thức nấu ăn kinh doanh, thư viện công thức, công thức ăn vặt mở quán, công thức chân gà sốt thái, công thức trà trái cây, công thức bún đậu mắm tôm, công thức cốt lẩu, dạy nấu ăn mở quán" />
-  <meta name="author" content="Lê Ngọc Lâm - Thư Viện Công Thức" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://thuviencongthuc.com/" />
-
-  <!-- Open Graph / Social SEO -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://thuviencongthuc.com/" />
-  <meta property="og:title" content="Thư Viện Công Thức – Kho Hàng Trăm Công Thức Mở Quán Chuẩn Vị" />
-  <meta property="og:description" content="Đồng hành cùng người khởi nghiệp ẩm thực với 16 nhóm chủ lực (213+ công thức thực chiến): chuẩn xác từng gram, tối ưu giá vốn và vận hành bếp siêu tốc." />
-  <meta property="og:locale" content="vi_VN" />
-  <meta property="og:site_name" content="Thư Viện Công Thức" />
-
-  <!-- Structured Data JSON-LD for Google SEO -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "name": "Thư Viện Công Thức",
-        "url": "https://thuviencongthuc.com/",
-        "description": "Kho hàng trăm công thức mở quán chuẩn vị, tối ưu giá vốn và vận hành thực chiến cho chủ quán ăn, gian hàng và xe đẩy.",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://thuviencongthuc.com/?q={search_term_string}",
-          "query-input": "required name=search_term_string"
-        }
-      },
-      {
-        "@type": "Organization",
-        "name": "Thư Viện Công Thức",
-        "url": "https://thuviencongthuc.com/",
-        "email": "thuviencongthuc@gmail.com",
-        "telephone": "+84905508121",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "73 Huỳnh Thúc Kháng, Phường 2",
-          "addressLocality": "Bảo Lộc",
-          "addressRegion": "Lâm Đồng",
-          "addressCountry": "VN"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Người mới bắt đầu, chưa từng đứng bếp chuyên nghiệp có làm theo công thức được không?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Hoàn toàn được. Mọi công thức tại Thư Viện Công Thức đều chuẩn hóa định lượng đến từng gram, từng ml, kèm quy trình sơ chế, căn nhiệt và mẹo bảo quản chi tiết để người mới cũng làm ra hương vị đồng đều như đầu bếp."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Sau khi đặt mua công thức thì nhận tài liệu bằng cách nào?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Tất cả công thức là tài liệu số định dạng PDF rõ nét, dễ đọc trên điện thoại hoặc in ra để tại bếp. Sau khi xác nhận thanh toán, hệ thống sẽ mở khóa tải trực tiếp hoặc gửi link tải qua Zalo/Email trong vòng 5 – 15 phút."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Công thức kinh doanh khác gì so với công thức nấu ăn gia đình miễn phí trên mạng?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Công thức kinh doanh được thiết kế để tối ưu giá vốn (cost), nấu sẵn nền sốt trữ mát/cấp đông nhiều ngày không hỏng, giữ độ giòn ngon khi giao hàng qua App và rút ngắn thời gian ra món xuống chỉ 15 giây – 3 phút."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Tôi muốn mở xe đẩy hoặc quán ăn vặt nhỏ thì nên chọn những nhóm công thức nào?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Bạn có thể bắt đầu với các nhóm vốn gọn, biên lợi nhuận cao trên 65% như Trái cây lắc, Chân gà sốt Thái – sả tắc, Bánh tráng đường phố, Đồ chiên xiên que và Đồ uống trà trái cây."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
-
-  <!-- Fonts & Supabase SDK -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <title>Thư Viện Công Thức – Hàng Trăm Công Thức Món Ăn Thực Chiến Mở Quán</title>
+  <meta name="description" content="Chuyên cung cấp hàng trăm công thức món ăn vặt, đồ uống, xốt chấm thực chiến định lượng chuẩn kinh doanh cho người mở quán, xe đẩy và bán online." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
+  <script src="./config.js"></script>
+  <script src="./catalog.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --primary: #c2410c;
-      --primary-dark: #9a3412;
-      --primary-light: #ffedd5;
-      --accent: #f59e0b;
-      --bg: #fffbf7;
-      --surface: #ffffff;
-      --text: #1c1917;
-      --muted: #57534e;
-      --border: #e7e5e4;
-      --success: #15803d;
-      --radius: 14px;
-      --shadow: 0 6px 24px rgba(28, 25, 23, 0.07);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; cursor: pointer; border: none; background: none; }
-    img { max-width: 100%; display: block; }
-    .container { max-width: 1220px; margin: 0 auto; padding: 0 18px; }
-
-    /* Top Bar */
-    .topbar {
-      background: #292524;
-      color: #fafaf9;
-      font-size: 13px;
-      padding: 8px 0;
-    }
-    .topbar-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .topbar strong { color: #fbbf24; }
-
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 90;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 12px 0;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0;
-    }
-    .brand-logo {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #ea580c, #b45309);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 20px;
-      box-shadow: 0 4px 12px rgba(194, 65, 12, 0.25);
-    }
-    .brand-text h2 { font-size: 17px; font-weight: 800; line-height: 1.15; color: var(--primary-dark); }
-    .brand-text span { font-size: 11.5px; color: var(--muted); display: block; }
-
-    .search-box {
-      flex: 1;
-      max-width: 440px;
-      position: relative;
-    }
-    .search-box input {
-      width: 100%;
-      padding: 10px 16px 10px 40px;
-      border-radius: 999px;
-      border: 1.5px solid var(--border);
-      background: #fafaf9;
-      font-size: 14px;
-      font-family: inherit;
-      outline: none;
-      transition: .2s;
-    }
-    .search-box input:focus {
-      border-color: var(--primary);
-      background: #fff;
-      box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.12);
-    }
-    .search-icon {
-      position: absolute;
-      left: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--muted);
-      font-size: 15px;
-      pointer-events: none;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      padding: 10px 16px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 14px;
-      transition: .2s;
-      white-space: nowrap;
-    }
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-      box-shadow: 0 4px 14px rgba(194, 65, 12, 0.25);
-    }
-    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
-    .btn-outline {
-      border: 1.5px solid var(--border);
-      background: #fff;
-      color: var(--text);
-    }
-    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
-    .btn-soft {
-      background: var(--primary-light);
-      color: var(--primary-dark);
-    }
-    .btn-soft:hover { background: #fed7aa; }
-    .cart-btn { position: relative; }
-    .cart-badge {
-      position: absolute;
-      top: -6px;
-      right: -6px;
-      min-width: 20px;
-      height: 20px;
-      padding: 0 5px;
-      border-radius: 999px;
-      background: #dc2626;
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      display: grid;
-      place-items: center;
-    }
-
-    /* Hero Banner */
-    .hero {
-      padding: 46px 0 38px;
-      background:
-        radial-gradient(circle at 85% 15%, rgba(251, 146, 60, 0.18), transparent 45%),
-        radial-gradient(circle at 10% 80%, rgba(245, 158, 11, 0.14), transparent 45%),
-        linear-gradient(180deg, #fff7ed 0%, var(--bg) 100%);
-      border-bottom: 1px solid #fed7aa;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px;
-      align-items: center;
-    }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #fff;
-      border: 1px solid #fdba74;
-      color: var(--primary-dark);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-    .hero h1 {
-      font-size: clamp(26px, 3.6vw, 40px);
-      line-height: 1.24;
-      font-weight: 800;
-      color: #1c1917;
-      margin-bottom: 16px;
-      letter-spacing: -0.02em;
-    }
-    .hero h1 span { color: var(--primary); }
-    .hero-story {
-      font-size: 15.5px;
-      color: #44403c;
-      margin-bottom: 14px;
-    }
-    .hero-quote {
-      background: #fff;
-      border-left: 4px solid var(--primary);
-      padding: 13px 16px;
-      border-radius: 0 12px 12px 0;
-      font-size: 14.5px;
-      color: #292524;
-      margin-bottom: 22px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
-    }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
-
-    .hero-pillars {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    .pillar {
-      background: #fff;
-      border: 1px solid #f5e6d8;
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: var(--shadow);
-    }
-    .pillar-ico {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: var(--primary-light);
-      display: grid;
-      place-items: center;
-      font-size: 20px;
-      margin-bottom: 10px;
-    }
-    .pillar h3 { font-size: 15px; font-weight: 700; margin-bottom: 5px; color: var(--primary-dark); }
-    .pillar p { font-size: 13px; color: var(--muted); line-height: 1.5; }
-
-    /* Section Headings */
-    section { padding: 48px 0; }
-    .sec-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px;
-      margin-bottom: 24px;
-      flex-wrap: wrap;
-    }
-    .sec-head h2 { font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; color: #1c1917; }
-    .sec-head p { color: var(--muted); font-size: 14.5px; max-width: 680px; margin-top: 4px; }
-
-    /* 16 Categories Grid */
-    .cat-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-    .cat-card {
-      background: var(--surface);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      transition: .22s ease;
-      display: flex;
-      flex-direction: column;
-      cursor: pointer;
-    }
-    .cat-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--primary);
-      box-shadow: 0 12px 28px rgba(194, 65, 12, 0.14);
-    }
-    .cat-card.active {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.18);
-    }
-    .cat-thumb {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      background: linear-gradient(135deg, #fed7aa, #fdba74);
-      overflow: hidden;
-    }
-    .cat-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: contrast(1.06) saturate(1.14);
-      transition: transform .35s ease;
-    }
-    .cat-card:hover .cat-thumb img { transform: scale(1.06); }
-    .cat-count {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: rgba(28, 25, 23, 0.82);
-      color: #fff;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      backdrop-filter: blur(4px);
-    }
-    .cat-rep {
-      position: absolute;
-      left: 10px;
-      bottom: 10px;
-      background: rgba(255, 255, 255, 0.92);
-      color: var(--primary-dark);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
-    .cat-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
-    .cat-num { font-size: 11.5px; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.04em; }
-    .cat-body h3 { font-size: 15.5px; font-weight: 700; margin: 3px 0 6px; line-height: 1.3; }
-    .cat-body p { font-size: 12.8px; color: var(--muted); line-height: 1.48; flex: 1; }
-
-    /* Filter Chips & Recipes List */
-    .catalog-wrap {
-      background: #fff;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .filter-bar {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 10px;
-      margin-bottom: 20px;
-      scrollbar-width: thin;
-    }
-    .chip {
-      padding: 8px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: #fafaf9;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--muted);
-      white-space: nowrap;
-      transition: .18s;
-    }
-    .chip:hover { border-color: var(--primary); color: var(--primary); }
-    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-
-    .result-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-      font-size: 14px;
-      color: var(--muted);
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .recipe-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .recipe-card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: .2s;
-    }
-    .recipe-card:hover {
-      border-color: #fb923c;
-      background: #fff;
-      box-shadow: var(--shadow);
-    }
-    .recipe-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-    .recipe-code {
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--primary-dark);
-      background: var(--primary-light);
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
-    .recipe-cat-tag {
-      font-size: 11.5px;
-      color: var(--muted);
-      font-weight: 600;
-      text-align: right;
-    }
-    .recipe-card h3 {
-      font-size: 16.5px;
-      font-weight: 700;
-      color: #1c1917;
-      margin-bottom: 8px;
-      line-height: 1.35;
-    }
-    .recipe-desc {
-      font-size: 13.8px;
-      color: #44403c;
-      line-height: 1.55;
-      margin-bottom: 16px;
-      flex: 1;
-    }
-    .recipe-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px dashed var(--border);
-    }
-    .price-box .price { font-size: 17px; font-weight: 800; color: var(--primary); }
-    .price-box .unit { font-size: 11.5px; color: var(--muted); display: block; }
-    .recipe-actions { display: flex; gap: 8px; }
-    .btn-sm { padding: 8px 12px; font-size: 13px; border-radius: 8px; }
-
-    /* FAQ Section */
-    .faq-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    .faq-item {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-    }
-    .faq-item h3 { font-size: 15.5px; font-weight: 700; color: var(--primary-dark); margin-bottom: 8px; }
-    .faq-item p { font-size: 13.8px; color: var(--muted); }
-
-    /* Footer - Bo Cong Thuong Compliant */
-    footer {
-      background: #1c1917;
-      color: #d6d3d1;
-      padding: 48px 0 26px;
-      font-size: 13.8px;
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.35fr 1fr 1fr;
-      gap: 28px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid #292524;
-    }
-    footer h4 { color: #fff; font-size: 15.5px; margin-bottom: 14px; font-weight: 700; }
-    footer p { margin-bottom: 8px; line-height: 1.6; }
-    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 9px; }
-    .footer-links button {
-      color: #d6d3d1;
-      text-align: left;
-      font-size: 13.8px;
-      transition: .15s;
-    }
-    .footer-links button:hover { color: #fb923c; text-decoration: underline; }
-    .bct-box {
-      margin-top: 14px;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 14px;
-      border-radius: 10px;
-      background: #292524;
-      border: 1px solid #44403c;
-      font-size: 12.5px;
-      color: #e7e5e4;
-    }
-    .footer-bottom {
-      padding-top: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 12.5px;
-      color: #a8a29e;
-    }
-
-    /* Modals & Drawer */
-    .overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.55);
-      backdrop-filter: blur(3px);
-      z-index: 200;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-    .overlay.open { display: flex; }
-    .modal {
-      background: #fff;
-      width: 100%;
-      max-width: 680px;
-      max-height: 88vh;
-      border-radius: 16px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
-    }
-    .modal-head {
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #fff7ed;
-    }
-    .modal-head h3 { font-size: 17px; font-weight: 800; color: var(--primary-dark); }
-    .modal-close { font-size: 22px; color: var(--muted); padding: 4px 8px; }
-    .modal-body { padding: 20px; overflow-y: auto; font-size: 14.5px; line-height: 1.68; color: #292524; }
-    .modal-body h4 { margin: 14px 0 6px; color: var(--primary-dark); font-size: 15px; }
-    .modal-body ul { padding-left: 20px; margin-bottom: 10px; }
-    .modal-foot {
-      padding: 14px 20px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      background: #fafaf9;
-    }
-
-    .cart-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .cart-total {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 17px;
-      font-weight: 800;
-      margin-top: 16px;
-      color: var(--primary-dark);
-    }
-    .bank-box {
-      margin-top: 14px;
-      background: #fff7ed;
-      border: 1px solid #fdba74;
-      border-radius: 12px;
-      padding: 14px;
-      font-size: 13.5px;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: #1c1917;
-      color: #fff;
-      padding: 12px 18px;
-      border-radius: 10px;
-      font-size: 13.8px;
-      font-weight: 600;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
-      z-index: 300;
-      opacity: 0;
-      transform: translateY(12px);
-      transition: .25s;
-      pointer-events: none;
-    }
-    .toast.show { opacity: 1; transform: translateY(0); }
-
-    /* Responsive */
-    @media (max-width: 1024px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .cat-grid { grid-template-columns: repeat(3, 1fr); }
-      .recipe-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (max-width: 720px) {
-      .nav { flex-wrap: wrap; }
-      .search-box { order: 3; max-width: 100%; flex-basis: 100%; }
-      .hero-pillars { grid-template-columns: 1fr; }
-      .cat-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-      .recipe-grid { grid-template-columns: 1fr; }
-      .faq-list { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr; }
-      .brand-text span { display: none; }
+    body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #fafaf9; color: #1c1917; }
+    .accordion-content { transition: all 0.25s ease-out; }
+    .glass-header { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); }
+    .hero-bg {
+      background-image: linear-gradient(to bottom right, rgba(28, 25, 23, 0.82), rgba(154, 52, 18, 0.78)),
+        url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
     }
   </style>
 </head>
-<body>
+<body class="pb-28">
 
-  <!-- Top Bar -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div>🔥 <strong>Thư Viện Công Thức</strong> – Kho hàng trăm công thức kinh doanh ẩm thực chuẩn vị mở quán</div>
-      <div>Hỗ trợ chủ quán (Zalo/ĐT): <a href="tel:0905508121"><strong>0905 508 121</strong></a> | Email: <a href="mailto:thuviencongthuc@gmail.com">thuviencongthuc@gmail.com</a></div>
-    </div>
-  </div>
-
-  <!-- Sticky Header -->
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand" aria-label="Thư Viện Công Thức Trang Chủ">
-        <div class="brand-logo">CT</div>
-        <div class="brand-text">
-          <h2>Thư Viện Công Thức</h2>
-          <span>Hàng trăm công thức mở quán thực chiến</span>
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-40 glass-header border-b border-stone-200">
+    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-white shadow-sm">
+          <i data-lucide="chef-hat" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="font-extrabold text-base leading-tight text-stone-900">Thư Viện Công Thức</div>
+          <div class="text-[11px] font-medium text-orange-600">thuviencongthuc.com</div>
         </div>
       </a>
 
-      <div class="search-box">
-        <span class="search-icon">🔍</span>
-        <input type="search" id="searchInput" placeholder="Tìm món mở quán: chân gà, sốt thái, bún đậu, trà chanh..." aria-label="Tìm kiếm công thức" />
-      </div>
-
-      <div class="nav-actions">
-        <button class="btn btn-outline" id="authBtn" onclick="handleAuthClick()">
-          <span>👤</span> <span id="authLabel">Đăng nhập Google</span>
+      <div class="flex items-center gap-2">
+        <!-- Mục Tài Sản -->
+        <button onclick="openAssetsModal()" class="relative flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-semibold text-sm transition">
+          <i data-lucide="folder-heart" class="w-4 h-4 text-amber-600"></i>
+          <span>Tài sản</span>
+          <span id="assetCountBadge" class="hidden ml-0.5 px-1.5 py-0.5 text-[11px] font-bold bg-amber-600 text-white rounded-full">0</span>
         </button>
-        <button class="btn btn-primary cart-btn" onclick="openCart()" aria-label="Giỏ hàng">
-          <span>🛒</span> <span>Giỏ hàng</span>
-          <span class="cart-badge" id="cartCount">0</span>
+
+        <!-- Đăng nhập / Tài khoản -->
+        <button id="authBtn" onclick="handleAuthClick()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-semibold text-sm transition">
+          <i data-lucide="user" class="w-4 h-4"></i>
+          <span id="authBtnText" class="hidden sm:inline">Đăng nhập</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Banner (Tâm huyết + SEO) -->
-  <section class="hero">
-    <div class="container hero-grid">
+  <!-- HERO BANNER / POSTER -->
+  <section class="hero-bg text-white">
+    <div class="max-w-4xl mx-auto px-4 py-10 sm:py-14">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/25 border border-orange-300/40 text-orange-100 text-xs font-semibold mb-4">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        Ưu đãi khai trương • Giảm sâu đến 51%
+      </div>
+      <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
+        Kho Hàng Trăm Công Thức Món Ăn Thực Chiến Để Mở Quán Kinh Doanh
+      </h1>
+      <p class="text-stone-200 text-sm sm:text-base leading-relaxed max-w-2xl mb-6">
+        Chuyên cung cấp bộ công thức món ăn vặt, đồ uống, hải sản và xốt chấm chuẩn định lượng kinh doanh dành cho người mở quán, xe đẩy và bán online tại nhà. Mỗi công thức là <strong>1 file PDF độc lập, chi tiết từng gram</strong> — ai cũng có thể làm chuẩn vị ngay từ mẻ đầu tiên.
+      </p>
+
+      <!-- Chính sách giá nổi bật -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-6">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3 flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-orange-500/30 flex items-center justify-center shrink-0">
+            <i data-lucide="tag" class="w-4 h-4 text-orange-200"></i>
+          </div>
+          <div class="text-xs">
+            <div class="font-bold text-white">Mua lẻ 49.000đ/món</div>
+            <div class="text-stone-300">Giá gốc 100.000đ</div>
+          </div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3 flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-emerald-500/30 flex items-center justify-center shrink-0">
+            <i data-lucide="trending-down" class="w-4 h-4 text-emerald-200"></i>
+          </div>
+          <div class="text-xs">
+            <div class="font-bold text-white">Từ món thứ 4: 35.000đ</div>
+            <div class="text-stone-300">Cộng dồn mọi nhóm món</div>
+          </div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-3 flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-amber-500/30 flex items-center justify-center shrink-0">
+            <i data-lucide="layers" class="w-4 h-4 text-amber-200"></i>
+          </div>
+          <div class="text-xs">
+            <div class="font-bold text-white">Nguyên nhóm giảm 30%</div>
+            <div class="text-stone-300">Tự động mở khóa 24/7</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thanh tìm kiếm nhanh -->
+      <div class="relative max-w-xl">
+        <i data-lucide="search" class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <input
+          id="searchInput"
+          type="text"
+          oninput="renderCatalog()"
+          placeholder="Tìm nhanh món ăn (vd: Chân gà, Sốt Thái, Trà mãng cầu...)"
+          class="w-full pl-11 pr-4 py-3 rounded-xl bg-white text-stone-900 placeholder-stone-400 text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-400"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- DANH SÁCH 14 NHÓM CÔNG THỨC -->
+  <main class="max-w-4xl mx-auto px-4 py-7">
+    <div class="flex items-center justify-between mb-4">
       <div>
-        <div class="hero-badge">✨ 16 Nhóm Chủ Lực • 213+ Công Thức Kinh Doanh Thực Chiến</div>
-        <h1>
-          Kho <span>Hàng Trăm Công Thức Mở Quán</span> Chuẩn Vị – Tối Ưu Giá Vốn & Vận Hành Thực Chiến
-        </h1>
-        <p class="hero-story">
-          Khởi nghiệp mở một quán ăn nhỏ, một gian hàng online hay một chiếc xe đẩy mưu sinh chưa bao giờ là chuyện dễ dàng. Hiểu sâu sắc nỗi vất vả của những ngày đầu tự mày mò, tốn kém hàng triệu tiền nguyên liệu thử đi thử lại mà hương vị vẫn chưa ổn định, <strong>Thư Viện Công Thức</strong> ra đời với tất cả tâm huyết để đồng hành cùng bạn.
-        </p>
-        <div class="hero-quote">
-          “Chúng tôi mong muốn trao đến những người có ước mơ mở quán một bộ nền tảng vững chắc nhất: công thức chuẩn xác từng gram, dễ làm theo, giữ chân khách hàng và mang lại lợi nhuận bền vững ngay từ những đơn hàng đầu tiên.”
-        </div>
-        <div class="hero-cta">
-          <a href="#nhom-cong-thuc" class="btn btn-primary">📖 Khám phá 16 nhóm công thức</a>
-          <a href="#kho-cong-thuc" class="btn btn-soft">🔥 Xem danh sách 213 món</a>
-          <a href="https://zalo.me/0905508121" target="_blank" rel="noopener" class="btn btn-outline">💬 Tư vấn Zalo: 0905 508 121</a>
-        </div>
-      </div>
-
-      <div class="hero-pillars">
-        <div class="pillar">
-          <div class="pillar-ico">⚖️</div>
-          <h3>Chuẩn xác từng gram</h3>
-          <p>Định lượng rõ ràng từng gram, từng ml và mốc nhiệt độ. Người mới hay nhân viên đứng bếp đều ra cùng một chất lượng đồng đều 100%.</p>
-        </div>
-        <div class="pillar">
-          <div class="pillar-ico">💰</div>
-          <h3>Tối ưu hóa giá vốn</h3>
-          <p>Tính toán nguyên liệu thông minh, dễ tìm mua quanh năm, giúp chủ quán đạt biên lợi nhuận gộp hấp dẫn từ 60% – 75%.</p>
-        </div>
-        <div class="pillar">
-          <div class="pillar-ico">⚡</div>
-          <h3>Vận hành & ra món siêu tốc</h3>
-          <p>Tập trung vào kỹ thuật nấu nền sốt trữ mát, sơ chế theo khay giúp rút ngắn thời gian lên món xuống chỉ 15 giây – 3 phút giờ cao điểm.</p>
-        </div>
-        <div class="pillar">
-          <div class="pillar-ico">🛵</div>
-          <h3>Tối ưu giao hàng & bán App</h3>
-          <p>Khắc phục triệt để lỗi đồ chiên bị ỉu, sốt bị tách dầu hay gỏi ra nước khi đóng hộp ship xa cho quán ăn và xe đẩy.</p>
-        </div>
+        <h2 class="text-lg sm:text-xl font-extrabold text-stone-900">Danh sách 14 Nhóm Công Thức</h2>
+        <p class="text-xs sm:text-sm text-stone-500">Bấm vào từng nhóm để xem danh sách món • Bấm vào món để xem mô tả & giá</p>
       </div>
     </div>
-  </section>
 
-  <!-- 16 Categories Section -->
-  <section id="nhom-cong-thuc">
-    <div class="container">
-      <div class="sec-head">
-        <div>
-          <h2>16 Nhóm Công Thức Chủ Lực Mở Quán</h2>
-          <p>Mỗi nhóm được tuyển chọn những món bán chạy nhất thị trường, đại diện bằng hình ảnh món đặc trưng thực tế. Bấm vào từng nhóm để xem trọn bộ công thức bên dưới.</p>
-        </div>
-        <button class="btn btn-soft" onclick="selectCategory(0)">Xem tất cả 213 món</button>
-      </div>
-      <div class="cat-grid" id="categoryGrid"></div>
+    <div id="catalogContainer" class="space-y-3.5">
+      <!-- Render động bằng JS -->
     </div>
-  </section>
+  </main>
 
-  <!-- 213 Recipes Catalog Section -->
-  <section id="kho-cong-thuc" class="catalog-wrap">
-    <div class="container">
-      <div class="sec-head">
-        <div>
-          <h2 id="catalogTitle">Toàn Bộ Kho Công Thức Mở Quán (213 Món)</h2>
-          <p id="catalogSubtitle">Mỗi công thức là một tài liệu PDF chi tiết gồm định lượng chuẩn gram, quy trình sơ chế, nấu sốt, bảo quản và mẹo bán hàng thực chiến.</p>
+  <!-- NÚT HỖ TRỢ ZALO NỔI -->
+  <a
+    id="zaloBtn"
+    href="https://zalo.me/0905508121"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed right-4 bottom-24 z-40 flex items-center gap-2 pl-3 pr-4 py-2.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/30 transition transform hover:scale-105"
+    title="Hỗ trợ qua Zalo"
+  >
+    <span class="w-7 h-7 rounded-full bg-white text-blue-600 font-extrabold text-xs flex items-center justify-center">Zalo</span>
+    <span class="text-xs font-bold">Hỗ trợ</span>
+  </a>
+
+  <!-- THANH THANH TOÁN CỐ ĐỊNH DƯỚI CÙNG -->
+  <div id="stickyCartBar" class="hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-stone-200 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <span id="cartSummaryText" class="text-xs font-semibold text-stone-600">0 món đã chọn</span>
+          <span id="cartSavingsBadge" class="hidden px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold">Tiết kiệm 0đ</span>
         </div>
+        <div id="cartTotalPrice" class="text-lg sm:text-xl font-extrabold text-orange-600">0đ</div>
       </div>
-
-      <div class="filter-bar" id="filterBar"></div>
-
-      <div class="result-meta">
-        <div id="resultCount">Đang hiển thị 213 công thức</div>
-        <div>💡 Mẹo: Mua trọn nhóm hoặc combo từ 5 món được ưu đãi trực tiếp qua Zalo <strong>0905 508 121</strong></div>
-      </div>
-
-      <div class="recipe-grid" id="recipeGrid"></div>
-    </div>
-  </section>
-
-  <!-- SEO FAQ Section -->
-  <section id="cau-hoi-thuong-gap">
-    <div class="container">
-      <div class="sec-head">
-        <div>
-          <h2>Câu Hỏi Thường Gặp Khi Mua Công Thức Mở Quán</h2>
-          <p>Giải đáp nhanh những băn khoăn phổ biến của các chủ quán ăn, quán vặt và mô hình xe đẩy khởi nghiệp.</p>
-        </div>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <h3>1. Người chưa có kinh nghiệm bếp có làm được không?</h3>
-          <p>Hoàn toàn làm được. Toàn bộ công thức được viết theo lối thực chiến, ghi rõ tỷ lệ gram/ml, thời gian canh lửa và cách xử lý lỗi thường gặp để ai cũng có thể tự tay làm chuẩn vị ngay lần đầu.</p>
-        </div>
-        <div class="faq-item">
-          <h3>2. Công thức kinh doanh khác gì công thức nấu gia đình?</h3>
-          <p>Công thức kinh doanh giải quyết bài toán giá vốn (cost), quy trình nấu mẻ lớn trữ mát/cấp đông mà không tách nước hay mất vị, đồng thời giúp bạn lên món cực nhanh khi quán đông khách hoặc nổ đơn trên App.</p>
-        </div>
-        <div class="faq-item">
-          <h3>3. Thanh toán xong tôi nhận file công thức như thế nào?</h3>
-          <p>Sau khi hoàn tất đơn hàng và xác nhận thanh toán, bạn sẽ nhận ngay tài liệu định dạng PDF chuẩn đẹp (xem tiện lợi trên điện thoại hoặc in ra đóng quyển tại bếp) qua tài khoản web hoặc gửi trực tiếp qua Zalo/Email.</p>
-        </div>
-        <div class="faq-item">
-          <h3>4. Tôi có thể mua lẻ từng món hay mua trọn nhóm?</h3>
-          <p>Bạn có thể chọn mua lẻ từng món đúng nhu cầu bổ sung thực đơn hiện tại, hoặc chọn mua trọn nhóm để đồng bộ nền sốt dùng chung giúp tiết kiệm tối đa chi phí nguyên liệu.</p>
-        </div>
+      <div class="flex items-center gap-2">
+        <button onclick="clearCart()" class="p-2.5 rounded-xl border border-stone-200 text-stone-500 hover:bg-stone-100" title="Xóa giỏ hàng">
+          <i data-lucide="trash-2" class="w-4 h-4"></i>
+        </button>
+        <button onclick="openCheckoutModal()" class="px-5 py-3 rounded-xl bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white font-bold text-sm shadow-md flex items-center gap-2 transition">
+          <span>Thanh toán</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- Footer (Chuẩn thông tin Bộ Công Thương) -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>THƯ VIỆN CÔNG THỨC (thuviencongthuc.com)</h4>
-          <p><strong>Chủ sở hữu website:</strong> Lê Ngọc Lâm</p>
-          <p><strong>Mã số thuế cá nhân:</strong> 068085011092</p>
-          <p><strong>Địa chỉ:</strong> 73 Huỳnh Thúc Kháng, Phường 2, TP. Bảo Lộc, Tỉnh Lâm Đồng</p>
-          <p><strong>Điện thoại / Zalo hỗ trợ:</strong> <a href="tel:0905508121" style="color:#fbbf24;font-weight:700;">0905 508 121</a></p>
-          <p><strong>Email liên hệ:</strong> <a href="mailto:thuviencongthuc@gmail.com" style="color:#fbbf24;">thuviencongthuc@gmail.com</a></p>
-          <div class="bct-box">
-            <span>🛡️</span>
-            <div>
-              <strong>Thông tin minh bạch thương mại điện tử</strong><br />
-              Website cung cấp tài liệu công thức ẩm thực số (PDF) phục vụ kinh doanh.
+  <!-- MODAL THANH TOÁN -->
+  <div id="checkoutModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl max-h-[92vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-white border-b border-stone-200 px-5 py-4 flex items-center justify-between">
+        <h3 class="font-extrabold text-base text-stone-900">Thanh toán & Nhận công thức tự động</h3>
+        <button onclick="closeCheckoutModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="checkoutStep1" class="p-5 space-y-4">
+        <div class="bg-stone-50 rounded-xl p-3.5 border border-stone-200">
+          <div class="text-xs font-bold text-stone-500 uppercase mb-2">Đơn hàng của bạn</div>
+          <div id="checkoutItemsList" class="space-y-1.5 text-sm max-h-40 overflow-y-auto"></div>
+          <div class="border-t border-stone-200 mt-3 pt-2.5 flex justify-between items-center">
+            <span class="font-bold text-stone-700">Tổng thanh toán:</span>
+            <span id="checkoutTotalAmount" class="text-lg font-extrabold text-orange-600">0đ</span>
+          </div>
+        </div>
+
+        <!-- Đăng nhập Google hoặc nhập thông tin -->
+        <div id="googleLoginBox" class="bg-blue-50 border border-blue-200 rounded-xl p-3.5">
+          <p class="text-xs text-blue-800 mb-2.5 font-medium">
+            Đăng nhập bằng Google để lưu vĩnh viễn công thức vào mục <strong>Tài sản</strong> của bạn (đổi điện thoại vẫn tải lại được).
+          </p>
+          <button onclick="signInWithGoogle()" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-stone-50 border border-stone-300 text-stone-800 font-bold text-sm flex items-center justify-center gap-2 shadow-xs">
+            <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" class="w-4 h-4" alt="Google" />
+            <span>Tiếp tục bằng Google</span>
+          </button>
+        </div>
+
+        <div class="space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-stone-700 mb-1">Email nhận link công thức *</label>
+            <input id="customerEmail" type="email" placeholder="nhapemail@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-stone-700 mb-1">Số điện thoại (Zalo) *</label>
+            <input id="customerPhone" type="tel" placeholder="09xx xxx xxx" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400" />
+          </div>
+        </div>
+
+        <button onclick="createOrderAndShowQR()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white font-bold text-sm shadow-md">
+          Tạo mã VietQR thanh toán ngay
+        </button>
+      </div>
+
+      <!-- BƯỚC 2: HIỂN THỊ MÃ VIETQR -->
+      <div id="checkoutStep2" class="hidden p-5 space-y-4 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          Đang chờ chuyển khoản (Tự động duyệt sau 2 giây)
+        </div>
+
+        <div class="bg-white p-3 rounded-2xl border-2 border-orange-200 inline-block shadow-sm">
+          <img id="vietqrImage" src="" alt="Mã VietQR" class="w-60 h-60 object-contain mx-auto" />
+        </div>
+
+        <div class="bg-stone-50 rounded-xl p-3.5 border border-stone-200 text-left text-xs space-y-2">
+          <div class="flex justify-between">
+            <span class="text-stone-500">Ngân hàng:</span>
+            <span class="font-bold text-stone-900">VietinBank</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="text-stone-500">Số tài khoản:</span>
+            <div class="flex items-center gap-1.5">
+              <span class="font-bold text-stone-900" id="qrAccNo">102001303309</span>
+              <button onclick="copyText('102001303309')" class="text-orange-600 font-bold underline">Copy</button>
+            </div>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-stone-500">Chủ tài khoản:</span>
+            <span class="font-bold text-stone-900">LE NGOC LAM</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="text-stone-500">Số tiền:</span>
+            <span id="qrAmountText" class="font-extrabold text-orange-600 text-sm">0đ</span>
+          </div>
+          <div class="flex justify-between items-center pt-1.5 border-t border-stone-200">
+            <span class="text-stone-500">Nội dung CK:</span>
+            <div class="flex items-center gap-1.5">
+              <span id="qrContentText" class="font-extrabold text-red-600 bg-red-50 px-2 py-0.5 rounded">SEVQR TVCT0000</span>
+              <button onclick="copyText(document.getElementById('qrContentText').innerText)" class="text-orange-600 font-bold underline">Copy</button>
             </div>
           </div>
         </div>
 
-        <div>
-          <h4>CHÍNH SÁCH & QUY ĐỊNH CHUNG</h4>
-          <ul class="footer-links">
-            <li><button onclick="openPolicy('huongdan')">→ Hướng dẫn mua hàng & Thanh toán</button></li>
-            <li><button onclick="openPolicy('giaonhan')">→ Chính sách giao nhận tài liệu số (PDF)</button></li>
-            <li><button onclick="openPolicy('doitra')">→ Chính sách hỗ trợ, Đổi trả & Hoàn tiền</button></li>
-            <li><button onclick="openPolicy('baomat')">→ Chính sách bảo mật thông tin cá nhân</button></li>
-            <li><button onclick="openPolicy('dieukhoan')">→ Điều khoản sử dụng & Bản quyền công thức</button></li>
-          </ul>
+        <p class="text-[11px] text-stone-500">
+          Lưu ý: Giữ nguyên nội dung chuyển khoản có chữ <strong>SEVQR</strong> để hệ thống tự động mở khóa công thức trong mục <strong>Tài sản</strong>.
+        </p>
+
+        <div class="flex gap-2">
+          <button onclick="backToStep1()" class="flex-1 py-2.5 rounded-xl border border-stone-300 text-stone-700 font-bold text-xs">Quay lại</button>
+          <a href="https://zalo.me/0905508121" target="_blank" class="flex-1 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-xs flex items-center justify-center gap-1">
+            Cần hỗ trợ Zalo
+          </a>
         </div>
-
-        <div>
-          <h4>CAM KẾT ĐỒNG HÀNH CÙNG CHỦ QUÁN</h4>
-          <p>Mọi công thức tại Thư Viện Công Thức đều được xây dựng hướng đến mục tiêu giúp chủ quán mới rút ngắn thời gian thử nghiệm, kiểm soát tốt chi phí và tự tin vận hành thực đơn bền vững.</p>
-          <p style="margin-top:12px;">⏰ <strong>Giờ hỗ trợ khách hàng:</strong> 08:00 – 21:00 tất cả các ngày trong tuần (kể cả Thứ 7, Chủ Nhật).</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <div>© 2026 Thư Viện Công Thức (thuviencongthuc.com). Chủ sở hữu: Lê Ngọc Lâm.</div>
-        <div>Thiết kế tối ưu cho người khởi nghiệp kinh doanh ẩm thực Việt Nam.</div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Cart Modal -->
-  <div class="overlay" id="cartModal" onclick="if(event.target===this) closeModal('cartModal')">
-    <div class="modal">
-      <div class="modal-head">
-        <h3>🛒 Giỏ Công Thức Của Bạn</h3>
-        <button class="modal-close" onclick="closeModal('cartModal')" aria-label="Đóng">✕</button>
-      </div>
-      <div class="modal-body" id="cartBody"></div>
-      <div class="modal-foot">
-        <button class="btn btn-outline" onclick="clearCart()">Xóa giỏ</button>
-        <button class="btn btn-primary" onclick="confirmOrder()">Xác nhận đặt mua qua Zalo</button>
       </div>
     </div>
   </div>
 
-  <!-- Policy Modal -->
-  <div class="overlay" id="policyModal" onclick="if(event.target===this) closeModal('policyModal')">
-    <div class="modal">
-      <div class="modal-head">
-        <h3 id="policyTitle">Chính sách</h3>
-        <button class="modal-close" onclick="closeModal('policyModal')" aria-label="Đóng">✕</button>
+  <!-- MODAL TÀI SẢN -->
+  <div id="assetsModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-white border-b border-stone-200 px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="folder-heart" class="w-5 h-5 text-amber-600"></i>
+          <h3 class="font-extrabold text-base text-stone-900">Tài sản công thức của bạn</h3>
+        </div>
+        <button onclick="closeAssetsModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
       </div>
-      <div class="modal-body" id="policyBody"></div>
-      <div class="modal-foot">
-        <button class="btn btn-primary" onclick="closeModal('policyModal')">Đã hiểu</button>
+      <div id="assetsContent" class="p-5">
+        <!-- Render động -->
       </div>
     </div>
   </div>
-
-  <!-- Toast -->
-  <div class="toast" id="toast"></div>
 
   <script>
-    // ============================================================
-    // 1. CẤU HÌNH SUPABASE (Sếp dán Anon Key từ Supabase -> Project Settings -> API)
-    // ============================================================
-    const SUPABASE_URL = "https://bqwtyeupvwtxayeuicbj.supabase.co";
-    const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY"; // <-- Dán mã anon public key vào đây để kích hoạt đăng nhập Google
+    const CFG = window.TVCT_CONFIG;
+    const CATALOG = window.TVCT_CATALOG;
 
-    // Giá mặc định cho mỗi công thức lẻ (VNĐ) - Sếp có thể đổi nhanh tại đây
-    const DEFAULT_PRICE = 49000;
-
+    // Khởi tạo Supabase nếu đã điền key
     let supabaseClient = null;
-    let currentUser = null;
+    if (CFG.SUPABASE_URL && CFG.SUPABASE_ANON_KEY) {
+      supabaseClient = window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY);
+    }
 
-    if (window.supabase && SUPABASE_ANON_KEY && SUPABASE_ANON_KEY !== "YOUR_SUPABASE_ANON_KEY") {
-      supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-      supabaseClient.auth.getSession().then(({ data }) => {
-        if (data && data.session && data.session.user) {
-          setLoggedInUser(data.session.user);
+    // Trạng thái ứng dụng
+    let currentUser = null;
+    let expandedGroups = new Set();
+    let expandedItems = new Set();
+    let cartGroups = new Set(); // Set of group IDs
+    let cartItems = new Set();  // Set of item IDs
+    let ownedAssets = [];
+    let pollInterval = null;
+
+    const formatVND = (n) => Number(n || 0).toLocaleString('vi-VN') + 'đ';
+
+    // Tính giá chuẩn Phương án 1 (Cách A)
+    function calculateCart() {
+      let total = 0;
+      let originalTotal = 0;
+      let groupList = [];
+      let itemList = [];
+
+      // 1. Tính tiền các nhóm đã chọn
+      cartGroups.forEach(gid => {
+        const g = CATALOG.find(x => x.id === gid);
+        if (g) {
+          total += g.groupPrice;
+          originalTotal += g.itemCount * 100000;
+          groupList.push(g);
         }
       });
+
+      // 2. Tính tiền các món lẻ (loại bỏ món đã nằm trong nhóm đã chọn)
+      cartItems.forEach(iid => {
+        const parentGroup = CATALOG.find(g => g.items.some(i => i.id === iid));
+        if (parentGroup && !cartGroups.has(parentGroup.id)) {
+          const item = parentGroup.items.find(i => i.id === iid);
+          if (item) itemList.push(item);
+        }
+      });
+
+      // Áp dụng Cách A: 3 món đầu 49k, từ món thứ 4 còn 35k
+      itemList.forEach((item, idx) => {
+        total += (idx < 3) ? 49000 : 35000;
+        originalTotal += 100000;
+      });
+
+      const savings = Math.max(0, originalTotal - total);
+      return { total, originalTotal, savings, groupList, itemList };
+    }
+
+    function toggleGroupExpand(gid) {
+      if (expandedGroups.has(gid)) expandedGroups.delete(gid);
+      else expandedGroups.add(gid);
+      renderCatalog();
+    }
+
+    function toggleItemExpand(iid) {
+      if (expandedItems.has(iid)) expandedItems.delete(iid);
+      else expandedItems.add(iid);
+      renderCatalog();
+    }
+
+    function toggleCartGroup(gid, event) {
+      if (event) event.stopPropagation();
+      if (cartGroups.has(gid)) {
+        cartGroups.delete(gid);
+      } else {
+        cartGroups.add(gid);
+        // Bỏ chọn các món lẻ thuộc nhóm này để không bị tính trùng
+        const g = CATALOG.find(x => x.id === gid);
+        if (g) g.items.forEach(i => cartItems.delete(i.id));
+      }
+      renderCatalog();
+      updateStickyCart();
+    }
+
+    function toggleCartItem(iid, gid, event) {
+      if (event) event.stopPropagation();
+      if (cartGroups.has(gid)) return; // Đã mua nguyên nhóm
+      if (cartItems.has(iid)) cartItems.delete(iid);
+      else cartItems.add(iid);
+      renderCatalog();
+      updateStickyCart();
+    }
+
+    function clearCart() {
+      cartGroups.clear();
+      cartItems.clear();
+      renderCatalog();
+      updateStickyCart();
+    }
+
+    function updateStickyCart() {
+      const { total, savings, groupList, itemList } = calculateCart();
+      const bar = document.getElementById('stickyCartBar');
+      if (groupList.length === 0 && itemList.length === 0) {
+        bar.classList.add('hidden');
+        return;
+      }
+      bar.classList.remove('hidden');
+
+      let parts = [];
+      if (groupList.length > 0) parts.push(`${groupList.length} nhóm`);
+      if (itemList.length > 0) parts.push(`${itemList.length} món lẻ`);
+      document.getElementById('cartSummaryText').innerText = parts.join(' + ') + ' đã chọn';
+      document.getElementById('cartTotalPrice').innerText = formatVND(total);
+
+      const badge = document.getElementById('cartSavingsBadge');
+      if (savings > 0) {
+        badge.innerText = `Tiết kiệm ${formatVND(savings)}`;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function renderCatalog() {
+      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      const container = document.getElementById('catalogContainer');
+      let html = '';
+
+      CATALOG.forEach(g => {
+        const filteredItems = q
+          ? g.items.filter(i => i.name.toLowerCase().includes(q) || g.name.toLowerCase().includes(q))
+          : g.items;
+
+        if (q && filteredItems.length === 0) return;
+
+        const isGroupOpen = expandedGroups.has(g.id) || Boolean(q);
+        const isGroupSelected = cartGroups.has(g.id);
+
+        html += `
+          <div class="bg-white rounded-2xl border ${isGroupSelected ? 'border-orange-500 ring-1 ring-orange-400' : 'border-stone-200'} shadow-xs overflow-hidden transition">
+            <!-- HEADER NHÓM -->
+            <div onclick="toggleGroupExpand(${g.id})" class="p-3.5 sm:p-4 flex items-center gap-3.5 cursor-pointer hover:bg-stone-50 transition">
+              <img src="${g.image}" alt="${g.shortName}" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover shrink-0 bg-stone-100" loading="lazy" />
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                  <span class="px-2 py-0.5 rounded-md bg-red-50 text-red-600 text-[10px] sm:text-[11px] font-bold border border-red-100">
+                    Mua nguyên nhóm giảm 30%
+                  </span>
+                  <span class="text-[11px] font-semibold text-stone-500">${g.itemCount} công thức</span>
+                </div>
+                <h3 class="font-extrabold text-sm sm:text-base text-stone-900 leading-snug">${g.name}</h3>
+                <div class="flex items-center gap-2 mt-1.5">
+                  <span class="text-xs text-stone-400 line-through">${formatVND(g.totalRetailPrice)}</span>
+                  <span class="text-sm sm:text-base font-extrabold text-orange-600">${formatVND(g.groupPrice)}</span>
+                </div>
+              </div>
+              <div class="flex flex-col items-end gap-2 shrink-0">
+                <button
+                  onclick="toggleCartGroup(${g.id}, event)"
+                  class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${isGroupSelected ? 'bg-emerald-600 text-white' : 'bg-orange-50 text-orange-700 hover:bg-orange-100 border border-orange-200'}"
+                >
+                  ${isGroupSelected ? '✓ Đã chọn nhóm' : 'Mua nguyên nhóm'}
+                </button>
+                <div class="text-stone-400 flex items-center gap-1 text-[11px] font-medium">
+                  <span>${isGroupOpen ? 'Thu gọn' : 'Xem món'}</span>
+                  <i data-lucide="${isGroupOpen ? 'chevron-up' : 'chevron-down'}" class="w-4 h-4"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- DANH SÁCH MÓN TRONG NHÓM -->
+            ${isGroupOpen ? `
+              <div class="border-t border-stone-100 divide-y divide-stone-100 bg-stone-50/50">
+                ${filteredItems.map(item => {
+                  const isItemOpen = expandedItems.has(item.id);
+                  const isItemSelected = cartItems.has(item.id) || isGroupSelected;
+                  return `
+                    <div class="transition">
+                      <div onclick="toggleItemExpand(${item.id})" class="px-4 py-3 flex items-center justify-between gap-3 cursor-pointer hover:bg-white">
+                        <div class="flex items-center gap-2.5 min-w-0">
+                          <span class="w-6 h-6 rounded-full bg-orange-100 text-orange-700 text-xs font-bold flex items-center justify-center shrink-0">${item.id}</span>
+                          <span class="font-semibold text-sm text-stone-800 truncate">${item.name}</span>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                          <span class="text-xs font-bold text-orange-600">49k</span>
+                          <i data-lucide="${isItemOpen ? 'chevron-up' : 'chevron-down'}" class="w-4 h-4 text-stone-400"></i>
+                        </div>
+                      </div>
+
+                      ${isItemOpen ? `
+                        <div class="px-4 pb-4 pt-1 bg-white border-t border-stone-100">
+                          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-3">${item.desc}</p>
+                          <div class="flex flex-wrap items-center justify-between gap-3 bg-orange-50/70 border border-orange-100 rounded-xl p-3">
+                            <div>
+                              <div class="flex items-center gap-2">
+                                <span class="text-xs text-stone-400 line-through">${formatVND(item.originalPrice)}</span>
+                                <span class="text-base font-extrabold text-orange-600">${formatVND(item.price)}</span>
+                                <span class="text-[11px] font-semibold text-stone-500">/ bản PDF độc lập</span>
+                              </div>
+                              <div class="text-xs font-bold text-emerald-700 mt-1 flex items-center gap-1">
+                                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                                Mua từ món thứ 4 trở đi chỉ còn 35.000đ/món
+                              </div>
+                            </div>
+                            <button
+                              onclick="toggleCartItem(${item.id}, ${g.id}, event)"
+                              ${isGroupSelected ? 'disabled' : ''}
+                              class="px-4 py-2 rounded-xl text-xs font-bold transition ${
+                                isGroupSelected
+                                  ? 'bg-emerald-100 text-emerald-700 cursor-default'
+                                  : isItemSelected
+                                    ? 'bg-emerald-600 text-white'
+                                    : 'bg-stone-900 hover:bg-stone-800 text-white'
+                              }"
+                            >
+                              ${isGroupSelected ? 'Đã gồm trong nhóm' : isItemSelected ? '✓ Đã chọn mua' : '+ Chọn mua'}
+                            </button>
+                          </div>
+                        </div>
+                      ` : ''}
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      });
+
+      if (!html) {
+        html = `<div class="text-center py-12 text-stone-500 text-sm">Không tìm thấy món nào khớp với từ khóa "${q}".</div>`;
+      }
+      container.innerHTML = html;
+      lucide.createIcons();
+    }
+
+    // AUTH & ASSETS
+    async function initAuth() {
+      if (!supabaseClient) return;
+      const { data: { session } } = await supabaseClient.auth.getSession();
+      if (session && session.user) {
+        setLoggedInUser(session.user);
+      }
       supabaseClient.auth.onAuthStateChange((_event, session) => {
         if (session && session.user) setLoggedInUser(session.user);
         else setLoggedOutUser();
@@ -951,364 +535,205 @@
 
     function setLoggedInUser(user) {
       currentUser = user;
-      const name = (user.user_metadata && user.user_metadata.full_name) || user.email || "Tài khoản";
-      document.getElementById("authLabel").textContent = name.split(" ").slice(-2).join(" ") + " (Thoát)";
+      document.getElementById('authBtnText').innerText = user.email.split('@')[0];
+      document.getElementById('customerEmail').value = user.email;
+      document.getElementById('googleLoginBox').classList.add('hidden');
+      loadUserAssets();
     }
 
     function setLoggedOutUser() {
       currentUser = null;
-      document.getElementById("authLabel").textContent = "Đăng nhập Google";
+      document.getElementById('authBtnText').innerText = 'Đăng nhập';
+      document.getElementById('googleLoginBox').classList.remove('hidden');
+      ownedAssets = [];
+      updateAssetBadge();
+    }
+
+    async function signInWithGoogle() {
+      if (!supabaseClient) {
+        alert('Hệ thống đang chờ Sếp dán mã Supabase vào file config.js để kích hoạt đăng nhập Google!');
+        return;
+      }
+      await supabaseClient.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo: window.location.origin }
+      });
     }
 
     async function handleAuthClick() {
-      if (!supabaseClient) {
-        showToast("Sếp nhớ dán SUPABASE_ANON_KEY vào dòng đầu trong code để bật nút đăng nhập Google nhé!");
-        return;
-      }
       if (currentUser) {
-        await supabaseClient.auth.signOut();
-        showToast("Đã đăng xuất tài khoản.");
+        if (confirm(`Bạn đang đăng nhập bằng ${currentUser.email}. Bạn có muốn đăng xuất không?`)) {
+          await supabaseClient.auth.signOut();
+        }
       } else {
-        const { error } = await supabaseClient.auth.signInWithOAuth({
-          provider: "google",
-          options: { redirectTo: window.location.origin }
-        });
-        if (error) showToast("Lỗi đăng nhập: " + error.message);
+        signInWithGoogle();
       }
     }
 
-    // ============================================================
-    // 2. DỮ LIỆU 16 NHÓM & 213 CÔNG THỨC (Chuẩn từ file PDF của Sếp)
-    // ============================================================
-    const CATEGORIES = [{"id": 1, "slug": "trai-cay-lac-dam", "title": "Trái Cây Lắc, Dầm & Ăn Vặt", "fullHeader": "NHÓM 1. TRÁI CÂY LẮC, DẦM VÀ ĂN VẶT (12 MÓN)", "repDish": "Xoài lắc muối ớt & Sốt Thái", "seoDesc": "Công thức trái cây lắc, xoài cóc dầm mắm ruốc, sốt Thái và trái cây tô tối ưu vốn, lên món 20 giây.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Green_Mango_pieces_for_Pickle_02.JPG?width=640", "emoji": "🥭", "count": 12, "items": [{"id": "01", "name": "Combo Trái cây lắc muối ớt tôm khô / bò khô", "desc": "Khác biệt ở kỹ thuật pha muối ớt kẹo bám chặt bề mặt quả chua, không chảy nước nhão khi để lâu. Một nền muối dùng đa năng cho xoài, cóc, me, dứa, ra đơn chỉ 20 giây, biên lợi nhuận trên 65%.", "catIdx": 1}, {"id": "02", "name": "Xoài non / Ổi xá lị dầm mắm ruốc Thái", "desc": "Bí quyết nấu sốt mắm ruốc kẹo dẻo, khử sạch 100% mùi tanh nồng, thơm lừng sả ớt và xóc trái cây không bị ra nước. Sốt nấu sẵn trữ mát cả tháng, cực hút khách ăn vặt văn phòng.", "catIdx": 1}, {"id": "03", "name": "Dâu tây / Mận lắc xí muội chua ngọt", "desc": "Công thức sốt xí muội ngọt thanh, lên màu đỏ hổ phách bắt mắt, chuyên trị các dòng quả mọng xứ lạnh mà không làm dập nát thịt quả. Giá bán lẻ cao, rất dễ chạy quảng cáo thu hút khách nữ.", "catIdx": 1}, {"id": "04", "name": "Trái cây tô dầm cốt dừa sữa chua", "desc": "Chuẩn hóa tỷ lệ nấu cốt dừa sữa đặc sánh mịn phối sữa chua tạo độ béo ngậy tan miệng, gặp đá bào không bị lỏng loét tách nước. Sơ chế sẵn trái cây theo khay giúp lên tô siêu tốc 30 giây.", "catIdx": 1}, {"id": "05", "name": "Cóc non / Cà na ngâm chua ngọt giòn lâu", "desc": "Kỹ thuật xử lý nước ngâm giấm đường chống nổi váng tuyệt đối, giữ trái cây giòn sần sật và thấm vị sâu suốt cả tháng. Phù hợp đóng hũ bán lẻ, ship tỉnh toàn quốc không lo hư hỏng.", "catIdx": 1}, {"id": "06", "name": "Me / Chùm ruột ngào đường dẻo quánh", "desc": "Quy trình sên lửa nhỏ chuẩn nhiệt giúp lớp đường muối ớt keo dẻo, bóng đẹp, thấm tận lõi mà tuyệt đối không bị lại đường hay chảy nước. Sản phẩm bảo quản lâu, vốn thấp, bán cực chạy quanh năm.", "catIdx": 1}, {"id": "07", "name": "Xoài xóc mắm tỏi ớt đường phèn", "desc": "Điểm ăn tiền là nền nước mắm đường phèn nấu kẹo trong vắt, tỏi ớt bám đều từng miếng xoài giòn rụm, vị mặn ngọt cay bùng nổ. Sốt nấu sẵn trữ lâu, chỉ cần xóc nhanh 15 giây là giao ngay.", "catIdx": 1}, {"id": "08", "name": "Xốt chấm trái cây: Muối ớt đỏ sữa đặc", "desc": "Siêu phẩm sốt chấm đặc sánh, cay the béo ngậy đang làm mưa làm gió thị trường, không bị tách lớp khi để lạnh. Dễ dàng đóng chai bán lẻ hoặc làm sốt kèm tăng giá trị cho mọi đơn trái cây.", "catIdx": 1}, {"id": "124", "name": "Trái cây lắc sốt Thái (chua cay mặn ngọt hài hòa)", "desc": "Sốt Thái nấu kẹo cân bằng 4 vị chua – cay – mặn – ngọt hài hòa, dễ ăn với mọi độ tuổi chứ không cay gắt khó bán. Phối cực dính với xoài, cóc, ổi, ra đơn nhanh và tỷ lệ khách quay lại rất cao.", "catIdx": 1}, {"id": "125", "name": "Bơ dầm sữa đặc cốt dừa", "desc": "Kỹ thuật xử lý bơ chín giữ màu xanh vàng tươi mướt không bị thâm đen hay đắng hậu, kết hợp cốt dừa béo mặn sánh mịn. Món tráng miệng biên lợi nhuận cao, bán cực chạy khung giờ trưa – xế.", "catIdx": 1}, {"id": "126", "name": "Mít Thái dầm sữa chua trân châu", "desc": "Kết hợp mít Thái giòn ngọt, sữa chua dẻo mịn và trân châu dẻo mềm gặp đá không cứng lõi. Nguyên liệu dễ tìm, thao tác lên ly dưới 30 giây, rất hút tệp học sinh – sinh viên và dân văn phòng.", "catIdx": 1}, {"id": "127", "name": "Ổi / Cóc lắc phô mai cay", "desc": "Biến tấu độc đáo với hỗn hợp bột phô mai mặn béo kết hợp ớt bột cay dịu, áo khô ráo từng miếng quả giòn tan không bị vón cục. Món mới lạ giúp quán dễ tạo điểm nhấn và đẩy đơn trên App.", "catIdx": 1}]}, {"id": 2, "slug": "chan-ga-tai-heo-do-ngam", "title": "Chân Gà, Tai Heo & Đồ Ngâm", "fullHeader": "NHÓM 2. CHÂN GÀ, TAI HEO VÀ ĐỒ NGÂM (12 MÓN)", "repDish": "Chân gà sốt Thái & Sả tắc", "seoDesc": "Bí quyết luộc sốc đá trắng giòn không nhớt, công thức chân gà sốt Thái, sả tắc, tai heo, bắp bò ngâm bán quanh năm.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_feet._Hong_Kong._(16841735339).jpg?width=640", "emoji": "🍗", "count": 12, "items": [{"id": "09", "name": "Chân gà sả tắc", "desc": "Kỹ thuật luộc sốc đá giúp chân gà trắng tinh, giòn sần sật, ngâm nước mắm đường không bị nhớt hay đắng vỏ tắc suốt 5 – 7 ngày. Món quốc dân bán quanh năm, trữ mát ra đơn trong 15 giây.", "catIdx": 2}, {"id": "10", "name": "Chân gà sốt Thái chua cay", "desc": "Sốt Thái nấu kẹo đỏ cam óng ánh, bám đều từng miếng chân gà mà không bị loãng nước khi trộn cóc xoài. Hương vị chua cay mặn ngọt hài hòa, dễ gây nghiện và đứng top doanh số trên mọi App.", "catIdx": 2}, {"id": "11", "name": "Chân gà rút xương ngâm tương", "desc": "Nước tương ngâm pha thảo mộc thơm dịu, vị mặn ngọt thanh tao thấm sâu tận gân mà không bị mặn chát. Dòng món cao cấp biên lợi nhuận tốt, cực hút khách nhậu nhẹ và dân văn phòng.", "catIdx": 2}, {"id": "12", "name": "Tai heo ngâm mắm chua ngọt", "desc": "Bí quyết sơ chế luộc ép giúp tai heo trắng giòn rụm, cắt lát mỏng đều đẹp, ngâm mắm đường trong vắt không nổi váng. Đóng hũ bán cực chạy quanh năm và bùng nổ doanh số các dịp lễ Tết.", "catIdx": 2}, {"id": "13", "name": "Chân gà rút xương sốt tắc xí muội", "desc": "Hương vị chua ngọt thơm nồng xí muội và tắc tươi, ít cay nên chiều lòng cả khách không ăn cay và trẻ nhỏ. Sốt nấu sẵn trữ mát bền lâu, giúp tiệm chân gà mở rộng tệp khách hàng cực hiệu quả.", "catIdx": 2}, {"id": "14", "name": "Chân gà rút xương sốt trứng muối", "desc": "Sốt trứng muối sánh mịn béo bùi, khử sạch 100% mùi tanh và không bị tách dầu khi để nguội. Món ăn vặt cao cấp giúp định vị thương hiệu quán và chốt đơn giá trị cao dễ dàng.", "catIdx": 2}, {"id": "15", "name": "Mề gà giòn sốt cay", "desc": "Kỹ thuật khứa bông và chần sốc lạnh giúp mề gà sạch mùi hôi, giòn sần sật không dai cứng, áo đẫm sốt cay thơm nồng. Giá vốn nguyên liệu cực mềm, lợi nhuận gộp rất cao cho quán ăn vặt và quán nhậu.", "catIdx": 2}, {"id": "128", "name": "Chân gà rút xương sốt xuyên tiêu", "desc": "Vị cay tê đầu lưỡi đặc trưng từ dầu hoa tiêu Tứ Xuyên hòa quyện sốt đậm đà, đang là hot trend hút giới trẻ. Sốt pha sẵn giúp quán chỉ cần trộn nhanh 30 giây là có ngay món đặc sản hút đơn.", "catIdx": 2}, {"id": "129", "name": "Chân gà chiên mắm tỏi ớt", "desc": "Kỹ thuật chiên không bắn dầu giúp da chân gà phồng giòn rụm, áo lớp sốt mắm tỏi ớt kẹo bóng thơm nức mũi. Chiên sơ trữ sẵn, có đơn chiên lại 90 giây là nóng hổi giao ngay.", "catIdx": 2}, {"id": "130", "name": "Chân gà hấp hành / hấp sả ớt", "desc": "Giữ trọn độ ngọt mềm mọng của da và gân gà, dậy mùi thơm thanh của hành gừng sả ớt, chấm kèm muối tiêu chanh thần thánh. Thao tác bếp đơn giản, ít dầu mỡ, bán rất chạy khung giờ tối.", "catIdx": 2}, {"id": "131", "name": "Gân bò ngâm cóc non sả tắc", "desc": "Bí quyết hầm gân bò mềm dẻo bên ngoài, giòn sần sật bên trong mà không bị nát hay dai nhách. Món bán kèm tăng giá trị đơn hàng cực tốt ở mọi tiệm chân gà và đồ nhậu mang về.", "catIdx": 2}, {"id": "132", "name": "Bắp bò ngâm mắm chua ngọt", "desc": "Kỹ thuật luộc bó và ngâm mắm đường giúp lát bắp bò đỏ hồng tự nhiên, gân giòn thịt mềm thấm vị, bảo quản tủ mát cả tháng. Món chủ lực hái ra tiền quanh năm và siêu đắt hàng dịp Tết.", "catIdx": 2}]}, {"id": 3, "slug": "banh-trang-duong-pho", "title": "Bánh Tráng Đường Phố", "fullHeader": "NHÓM 3. BÁNH TRÁNG ĐƯỜNG PHỐ (12 MÓN)", "repDish": "Bánh tráng trộn & Nướng mỡ hành", "seoDesc": "Trọn bộ công thức bánh tráng trộn, bánh tráng cuốn bơ me, bánh tráng nướng Đà Lạt biên lợi nhuận trên 65%.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese_%22banh_trang_tron%22.JPG?width=640", "emoji": "🌮", "count": 12, "items": [{"id": "16", "name": "Bánh tráng trộn bò khô trứng cút", "desc": "Sốt trộn bò đen pha chuẩn tỷ lệ giúp sợi bánh tráng mềm dẻo đậm vị mà không bị vón cục hay bết dính khi giao xa. Món ăn vặt quốc dân vốn cực thấp, biên lợi nhuận trên 65%.", "catIdx": 3}, {"id": "17", "name": "Bánh tráng cuốn sốt bơ me", "desc": "Đỉnh cao nằm ở cặp đôi sốt bơ trứng đánh tay béo mịn và sốt me chua ngọt sánh dẻo, chấm ngập cuốn bánh tráng đầy nhân không hề ngán. Dễ đóng hộp đẹp mắt, bán cực chạy trên App.", "catIdx": 3}, {"id": "18", "name": "Bánh tráng nướng mỡ hành", "desc": "Kỹ thuật nướng lửa đều tay giúp đế bánh giòn rụm không cháy khét, mặt bánh thơm lừng trứng cút, mỡ hành xanh mướt và tép khô. Thời gian nướng dưới 2 phút, vốn siêu rẻ, bán cực nhanh.", "catIdx": 3}, {"id": "19", "name": "Bánh tráng chấm sốt trứng muối", "desc": "Sốt trứng muối sánh béo đậm vị hòa quyện bơ trứng và hành phi, chấm cùng bánh tráng phơi sương dẻo mềm cực cuốn. Dễ tách hũ sốt giao xa, giữ trọn chất lượng như ăn tại chỗ.", "catIdx": 3}, {"id": "20", "name": "Bánh tráng trộn sa tế tỏi", "desc": "Tự nấu sa tế tỏi phi thơm nồng, cay dịu và lên màu đỏ đẹp không dùng phẩm màu, trộn bánh tráng tơi đều bắt miệng. Nguyên liệu đơn giản, dễ nhân bản hàng trăm phần mỗi ngày.", "catIdx": 3}, {"id": "21", "name": "Bánh tráng cuốn bơ hành", "desc": "Nhân cuốn cân bằng giữa vị béo ngậy của sốt bơ trứng tươi, thơm giòn hành phi và đậm đà chà bông – tép khô. Cuốn sẵn trữ hộp mát ra đơn tức thì trong 15 giây, cực hút khách văn phòng.", "catIdx": 3}, {"id": "22", "name": "Bánh tráng phơi sương muối nhuyễn tóp mỡ hành phi", "desc": "Bánh tráng dẻo mềm kết hợp tóp mỡ chiên giòn rụm không hôi dầu, muối nhuyễn Tây Ninh và hành phi thơm lừng. Món hot trend dễ đóng combo túi zip bán online và ship toàn quốc.", "catIdx": 3}, {"id": "133", "name": "Bánh tráng trộn muối tôm hành phi truyền thống", "desc": "Công thức tối ưu giá vốn cực rẻ nhưng vẫn dậy mùi thơm béo của dầu hành, muối tôm và tắc tươi. Sản phẩm phễu hoàn hảo để bán khu vực trường học, kéo lượng đơn khổng lồ mỗi ngày.", "catIdx": 3}, {"id": "134", "name": "Bánh tráng nướng thập cẩm Đà Lạt", "desc": "Phiên bản full topping sang xịn với pate béo, xúc xích, phô mai kéo sợi và khô bò trên đế bánh giòn tan không ỉu. Giá bán lẻ cao, rất hút khách trẻ ăn vặt buổi tối và cuối tuần.", "catIdx": 3}, {"id": "135", "name": "Bánh tráng lắc phô mai / rong biển", "desc": "Kỹ thuật áo dầu nền nhẹ giúp bột phô mai và vụn rong biển bám kín từng miếng bánh giòn rụm mà không bị đọng bột đáy túi. Đóng hũ bảo quản được lâu, biên lợi nhuận cực cao.", "catIdx": 3}, {"id": "136", "name": "Bánh tráng phơi sương chấm muối tắc hành phi", "desc": "Điểm ăn tiền là hỗn hợp muối nhuyễn đánh tắc sánh kẹo, thơm nồng vỏ tắc và hành phi giòn, chấm bánh tráng dẻo mềm cực dính. Chi phí nguyên liệu thấp, đóng gói gọn gàng ship đi muôn nơi.", "catIdx": 3}, {"id": "137", "name": "Bánh tráng chiên giòn lắc sốt me / mắm tỏi", "desc": "Kỹ thuật chiên phồng giòn ráo dầu rồi áo nhanh lớp sốt me hoặc mắm tỏi kẹo giúp miếng bánh giòn lâu không bị ỉu mềm. Món ăn vặt lạ miệng giúp quán tăng mạnh tỷ lệ chốt đơn kèm.", "catIdx": 3}]}, {"id": 4, "slug": "oc-hai-san-binh-dan", "title": "Ốc & Hải Sản Bình Dân", "fullHeader": "NHÓM 4. ỐC VÀ HẢI SẢN BÌNH DÂN (27 MÓN)", "repDish": "Ốc hương xào me & Hải sản nướng", "seoDesc": "27 công thức kinh doanh quán ốc từ ốc hương, ốc móng tay, nghêu hấp Thái đến hàu nướng phô mai chuẩn vị.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%E1%BB%90c_b%C6%B0%C6%A1u_nh%E1%BB%93i_th%E1%BB%8Bt.jpg?width=640", "emoji": "🐚", "count": 27, "items": [{"id": "23", "name": "Ốc hương rang muối ớt", "desc": "Bí quyết rang muối ớt khô tơi bám đều vỏ ốc mà không bị cháy khét hay vón cục, thịt ốc giòn ngọt không teo. Món chủ lực giá trị cao, ra chảo chỉ trong 3 phút.", "catIdx": 4}, {"id": "24", "name": "Ốc hương cháy tỏi", "desc": "Kỹ thuật phi tỏi vàng giòn rụm không đắng, xóc cùng bơ thực vật và gia vị đậm đà dậy mùi thơm nức cả quán. Tốc độ chế biến nhanh, cực kỳ hút khách gọi kèm bia và bánh mì.", "catIdx": 4}, {"id": "25", "name": "Ốc hương hấp sả", "desc": "Nước hấp phối sả, lá chanh, gừng và ớt chuẩn tỷ lệ giúp ốc chín vừa tới, giòn sần sật, giữ trọn vị ngọt tự nhiên không tanh. Thao tác nhàn, chấm muối ớt xanh cực dính.", "catIdx": 4}, {"id": "26", "name": "Ốc hương xào me", "desc": "Sốt me cốt nấu sẵn sánh bóng, chua ngọt đậm đà không gắt cổ, áo đẫm vỏ ốc và ăn kèm bánh mì cực ngon. Chuẩn hóa sốt giúp đầu bếp mới cũng xào ra đĩa chuẩn vị 100%.", "catIdx": 4}, {"id": "27", "name": "Ốc hương sốt trứng muối", "desc": "Sốt trứng muối béo ngậy sánh mịn không tách dầu, không tanh, bám chặt vỏ ốc hương tạo nên món best-seller cao cấp. Biên lợi nhuận rất tốt, cực dễ upsell thêm bánh mì chấm sốt.", "catIdx": 4}, {"id": "28", "name": "Ốc len xào dừa", "desc": "Kỹ thuật chặt đuôi và nấu nước cốt dừa béo sánh không tách dầu, thơm lừng lá dứa và rau răm, hút nhẹ là ra thịt ốc. Món đặc sản miền Tây có tệp khách trung thành cực lớn.", "catIdx": 4}, {"id": "29", "name": "Ốc móng tay xào me", "desc": "Xử lý ốc móng tay sạch cát 100% và chần lửa lớn giữ thịt giòn ngọt không dai, quyện sốt me chua ngọt cùng đậu phộng rang. Món bán chạy hàng đầu tại mọi quán ốc bình dân.", "catIdx": 4}, {"id": "30", "name": "Ốc móng tay xào bơ tỏi", "desc": "Sốt bơ tỏi béo thơm, sánh nhẹ không ngấy dầu, thấm đều vào từng thớ thịt ốc móng tay giòn sần sật. Dậy mùi hấp dẫn, khách rất chuộng gọi thêm bánh mì chấm sạch đĩa.", "catIdx": 4}, {"id": "31", "name": "Ốc móng tay xào rau muống", "desc": "Kỹ thuật xào lửa lớn giúp cọng rau muống xanh mướt giòn tan không bị thâm đen, ốc chín vừa tới đậm đà mùi tỏi. Món ăn kèm cân bằng vị giác, hầu như bàn ốc nào cũng gọi.", "catIdx": 4}, {"id": "32", "name": "Ốc mỡ xào me", "desc": "Ốc mỡ béo giòn kết hợp sốt me chua ngọt sánh bóng và tóp mỡ giòn rụm tạo sức hút khó cưỡng. Dùng chung nền sốt me đa năng giúp quán ra món siêu tốc trong 2 phút.", "catIdx": 4}, {"id": "33", "name": "Ốc mỡ xào tỏi", "desc": "Bùng nổ hương thơm của bơ tỏi phi vàng và nước mắm đậm đà bám quanh vỏ ốc, thịt ốc giữ được độ mọng giòn. Món kinh điển cực dễ bán, không kén đối tượng khách hàng.", "catIdx": 4}, {"id": "34", "name": "Ốc bươu nướng tiêu xanh", "desc": "Nước sốt tiêu xanh pha nước mắm đậm đà, cay nồng thơm ấm đổ đầy miệng ốc, nướng than sôi xèo xèo không bị khô thịt. Món đặc sản kéo khách cực mạnh vào buổi tối.", "catIdx": 4}, {"id": "35", "name": "Nghêu hấp Thái", "desc": "Nước dùng Thái chua cay đậm đà từ cốt Tomyum, sả, lá chanh và nước cốt me, húp nóng cực đã mà không bị đục hay mặn chát. Giá vốn thấp, tốc độ ra nồi chỉ 3 phút.", "catIdx": 4}, {"id": "36", "name": "Nghêu hấp sả", "desc": "Bí quyết nhả sạch cát 100% và căn lửa chuẩn để nghêu vừa mở miệng là tắt bếp, thịt mập căng mọng ngọt lịm. Món phễu giá mềm, dễ bán số lượng lớn mỗi đêm.", "catIdx": 4}, {"id": "37", "name": "Sò huyết xào me", "desc": "Kỹ thuật chần canh giây giúp sò huyết chín tái vừa tới, giữ trọn độ béo ngọt đỏ hồng bên trong và áo đẫm sốt me chua ngọt. Món cao cấp mang lại biên lợi nhuận rất tốt.", "catIdx": 4}, {"id": "38", "name": "Hàu nướng mỡ hành", "desc": "Mỡ hành pha chuẩn giữ màu xanh ngọc mướt mắt, kết hợp đậu phộng rang và hành phi thơm lừng trên thân hàu sữa béo mọng. Ra đơn siêu nhanh, bán chạy nhất nhì quán nướng.", "catIdx": 4}, {"id": "39", "name": "Hàu nướng phô mai", "desc": "Sốt phô mai nấu sánh mịn béo ngậy từ phô mai con bò cười, sữa và bơ, nướng lên vàng mặt tan chảy mà không bị tách dầu. Rất hút giới trẻ và khách nữ gọi theo khay.", "catIdx": 4}, {"id": "40", "name": "Sò điệp nướng mỡ hành", "desc": "Cồi sò điệp ngọt giòn nướng vừa lửa không bị teo khô, phủ mỡ hành xanh mướt và đậu phộng giòn bùi. Thao tác nướng nhanh gọn, dễ bán theo đĩa 5 – 10 con.", "catIdx": 4}, {"id": "41", "name": "Sò điệp nướng phô mai", "desc": "Tận dụng chung nền sốt phô mai béo mịn phủ ngập cồi sò điệp tươi, nướng xém mặt thơm nức. Món nâng tầm thực đơn, dễ bán giá cao hơn bản mỡ hành 20 – 30%.", "catIdx": 4}, {"id": "42", "name": "Tôm sốt Thái", "desc": "Kỹ thuật xử lý tôm tươi sống sạch tanh, giòn sần sật kết hợp nước sốt Thái xanh đỏ cay tê bùng nổ và mù tạt dịu. Món nhậu đỉnh cao có biên lợi nhuận cực ấn tượng.", "catIdx": 4}, {"id": "138", "name": "Ốc cà na rang muối ớt / cháy tỏi", "desc": "Ốc cà na thịt giòn béo, linh hoạt chế biến 2 vị rang muối ớt khô hoặc cháy tỏi thơm lừng từ cùng một quy trình sơ chế. Món nhâm nhi cực cuốn, khách gọi lai rai suốt buổi.", "catIdx": 4}, {"id": "139", "name": "Càng ghẹ rang muối ớt", "desc": "Kỹ thuật đập dập vỏ chuẩn giúp gia vị muối ớt thấm sâu vào từng thớ thịt ghẹ chắc ngọt, lớp muối áo khô ráo đỏ đẹp mắt. Món đặc sản giá trị cao, cực hút khách nhậu và khách du lịch.", "catIdx": 4}, {"id": "140", "name": "Sò lông nướng mỡ hành", "desc": "Sơ chế sạch cát và nướng lửa lớn nhanh tay giúp thịt sò lông mềm ngọt không dai, quyện mỡ hành và mắm chua ngọt. Giá vốn nguyên liệu mềm, bán cực chạy ở quán ốc vỉa hè.", "catIdx": 4}, {"id": "141", "name": "Sò điệp nướng trứng cút", "desc": "Kết hợp cồi sò điệp ngọt thịt với trứng cút lòng đào béo bùi, mỡ hành và hành phi tạo nên món nướng bắt mắt, no bụng. Rất hút tệp học sinh – sinh viên và khách đi nhóm.", "catIdx": 4}, {"id": "142", "name": "Bạch tuộc nướng sa tế", "desc": "Bí quyết sơ chế và ướp sốt sa tế cay thơm giúp bạch tuộc nướng giòn sần sật, lên màu đỏ bóng đẹp mà không bị ra nước hay dai cứng. Mùi nướng thơm nức, kéo khách từ xa cực tốt.", "catIdx": 4}, {"id": "143", "name": "Mực chiên nước mắm tỏi ớt", "desc": "Kỹ thuật áo bột mỏng chiên lửa lớn giúp mực giòn ngoài ngọt trong không bắn dầu, xóc nhanh sốt mắm tỏi ớt kẹo bóng. Món nhậu và món cơm đều cực kỳ đắt khách.", "catIdx": 4}, {"id": "144", "name": "Răng mực xào bơ tỏi", "desc": "Răng mực làm sạch tanh, xào lửa lớn giòn sần sật quyện sốt bơ tỏi béo thơm ăn kèm bánh mì giòn. Giá vốn cực tốt, món ăn vặt – lai rai bán siêu chạy vào buổi tối.", "catIdx": 4}]}, {"id": 5, "slug": "do-chien-xien-que", "title": "Đồ Chiên & Xiên Que", "fullHeader": "NHÓM 5. ĐỒ CHIÊN VÀ XIÊN QUE (14 MÓN)", "repDish": "Xiên que chiên & Cá viên mắm tỏi", "seoDesc": "Công thức cá viên chiên mắm tỏi, nem chua rán, phô mai que kéo sợi, dồi sụn giữ giòn lâu khi giao App.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A0_xi%C3%AAn_que_Vi%E1%BB%87t_Nam.jpg?width=640", "emoji": "🍢", "count": 14, "items": [{"id": "43", "name": "Cá viên chiên mắm tỏi", "desc": "Sốt mắm tỏi ớt nấu kẹo bóng, xóc đều cá viên chiên phồng cùng bơ thơm và rau muống xào giòn. Món ăn vặt quốc dân có biên lợi nhuận 65 – 70%, ra chảo chỉ 2 phút.", "catIdx": 5}, {"id": "44", "name": "Nem chua rán tẩm bột xù", "desc": "Kỹ thuật áo bột xù bám chắc không rơi vụn cháy dầu, chiên lên vỏ vàng giòn rụm, ruột nem dẻo thơm không bị chua gắt. Trữ đông dài ngày, chiên thẳng không cần rã đông.", "catIdx": 5}, {"id": "45", "name": "Phô mai que kéo sợi", "desc": "Bí quyết nhúng bột 2 lớp và cấp đông sâu giúp phô mai Mozzarella chiên giòn tan không bị xì vỡ dầu, cắn vào kéo sợi dài bất tận. Món bán chạy số 1 cho học sinh – sinh viên.", "catIdx": 5}, {"id": "46", "name": "Xúc xích lốc xoáy chiên giòn", "desc": "Kỹ thuật cắt xoắn đều đẹp và chiên nhiệt chuẩn giúp xúc xích nở bung bắt mắt, vỏ ngoài giòn nhẹ bên trong mọng thịt. Chi phí thấp, dễ bán kèm lắc phô mai tăng giá trị đơn.", "catIdx": 5}, {"id": "47", "name": "Chả ram tôm đất chiên giòn", "desc": "Cuốn nhỏ vừa ăn từ tôm đất tươi nguyên con và thịt ba chỉ, chiên 2 lửa giữ độ giòn rụm suốt 60 phút không ỉu. Cấp đông trữ sẵn cả tháng, cực tiện cho quán bán App.", "catIdx": 5}, {"id": "48", "name": "Khoai lang kén", "desc": "Phối tỷ lệ bột năng, cốt dừa và mè đen chuẩn giúp vỏ ngoài giòn tan, bên trong dẻo bùi ngọt thơm không bị cứng khi nguội. Có thể cấp đông sẵn, chiên nóng trong 2 phút.", "catIdx": 5}, {"id": "49", "name": "Xúc xích phô mai tẩm bột ngô chiên xù", "desc": "Lớp vỏ bột ngô nở xốp giòn rụm bọc kín xúc xích và phô mai kéo sợi béo ngậy, không bị thấm dầu gây ngán. Món hot trend đường phố bán giá rất tốt, cực hút giới trẻ.", "catIdx": 5}, {"id": "50", "name": "Dồi sụn chiên", "desc": "Nhân dồi phối sụn non giòn sần sật, thịt băm và rau thơm dậy mùi, chiên vàng đều không bị nứt vỏ. Bán lẻ theo xiên hoặc ghép mẹt bún đậu đều mang lại lợi nhuận cao.", "catIdx": 5}, {"id": "145", "name": "Cá viên chiên sốt me", "desc": "Biến tấu chua ngọt cực bắt miệng từ nền sốt me đa năng sánh bóng, kết hợp hành phi và đậu phộng rang giòn. Giúp tiệm cá viên dễ dàng nhân đôi doanh số với cùng 1 nguồn nguyên liệu.", "catIdx": 5}, {"id": "146", "name": "Khoai tây chiên lắc phô mai / xí muội", "desc": "Kỹ thuật chần và chiên 2 lửa giúp cọng khoai giòn rụm bên ngoài, bùi mềm bên trong, giữ giòn lâu khi giao App. Phối 2 vị phô mai và xí muội chiều lòng mọi đối tượng khách hàng.", "catIdx": 5}, {"id": "147", "name": "Đậu hũ phô mai chiên giòn", "desc": "Canh nhiệt dầu chuẩn giúp viên đậu hũ cá phồng vàng đều, không bị xì nhân phô mai béo chảy bên trong. Món xiên que cao cấp dễ bán kèm sốt chấm hoặc thả lẩu.", "catIdx": 5}, {"id": "148", "name": "Chả cá bọc trứng cút chiên giòn", "desc": "Chả cá dai ngọt bọc kín trứng cút bùi béo, áo lớp xù giòn rụm không ngấm dầu. Nguyên liệu dễ làm sẵn trữ đông, chiên nóng nhanh, rất hút tệp học sinh tan trường.", "catIdx": 5}, {"id": "149", "name": "Tôm surimi / Thanh cua chiên xù", "desc": "Kỹ thuật tẩm bột xù giòn xốp giúp thanh cua và tôm surimi lên màu vàng ruộm bắt mắt, không bị bở nát. Chấm kèm tương ớt và mayonnaise, thao tác bếp cực nhàn.", "catIdx": 5}, {"id": "150", "name": "Hồ lô nướng / chiên mật ong", "desc": "Phết sốt mật ong ngũ vị tạo lớp vỏ đỏ bóng thơm lừng, không cháy khét, cắn vào mọng thịt dai ngọt. Món xiên que bán cực chạy ở cả mô hình xe đẩy lẫn quán ăn vặt.", "catIdx": 5}]}, {"id": 6, "slug": "banh-truyen-thong-banh-chien", "title": "Bánh Truyền Thống & Bánh Chiên", "fullHeader": "NHÓM 6. BÁNH TRUYỀN THỐNG VÀ BÁNH CHIÊN (12 MÓN)", "repDish": "Bánh khọt & Bánh xèo miền Tây", "seoDesc": "Kỹ thuật pha bột bánh xèo, bánh khọt, bánh chuối chiên, bánh gối, bánh bột lọc giòn lâu ráo dầu.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A1nh_kh%E1%BB%8Dt_by_Nguyenhai314.jpg?width=640", "emoji": "🥞", "count": 12, "items": [{"id": "51", "name": "Bánh gối nhân thịt mộc nhĩ", "desc": "Công thức vỏ bánh cán mỏng giòn xốp, không bị phồng rộp dầu, nhân thịt mộc nhĩ trứng cút đậm đà không ra nước. Chiên sơ trữ sẵn, có đơn chiên lại 90 giây là giòn rụm.", "catIdx": 6}, {"id": "52", "name": "Bánh chuối chiên vừng", "desc": "Bí quyết pha bột nhúng 2 lần giúp vỏ bánh phồng rỗng ruột, giòn rụm suốt 3 – 4 tiếng không ỉu, chuối sứ bên trong dẻo ngọt thơm lừng mè đen. Vốn siêu thấp, biên lợi nhuận trên 70%.", "catIdx": 6}, {"id": "53", "name": "Bánh khoai lang bào chiên giòn", "desc": "Sợi khoai lang bào giòn kết dính bằng lớp bột pha nghệ vàng ươm, chiên lên giòn tan không ngấm dầu gây ngán. Món ăn vặt mùa mưa và xế chiều bán cực kỳ đắt khách.", "catIdx": 6}, {"id": "54", "name": "Bánh tôm Hồ Tây", "desc": "Bột bánh phối khoai lang sợi giòn xốp ôm trọn con tôm tươi đỏ au, ăn kèm rau sống và nước mắm chua ngọt đu đủ giòn. Món đặc sản Hà Nội có giá bán tốt và sức hút lớn.", "catIdx": 6}, {"id": "55", "name": "Bánh bao chiên nhân thịt trứng cút", "desc": "Vỏ bánh ủ nở mềm xốp bên trong, chiên lên vàng giòn bên ngoài không hút dầu, nhân thịt trứng cút đậm đà thơm tiêu. Bán chạy từ sáng đến xế chiều, dễ trữ sẵn chiên nóng.", "catIdx": 6}, {"id": "56", "name": "Bánh tiêu nhân đậu xanh", "desc": "Kỹ thuật ủ bột chuẩn giúp bánh tiêu chiên lên nở phồng tròn đều, rỗng ruột, kết hợp nhân đậu xanh sên dẻo ngọt thanh. Nguyên liệu rẻ, lợi nhuận cao, phù hợp xe đẩy vỉa hè.", "catIdx": 6}, {"id": "151", "name": "Bánh xèo miền Tây giòn rụm", "desc": "Công thức pha bột gạo, nước cốt dừa và bia giúp viền bánh xèo mỏng tang giòn rụm lâu không ỉu, thơm béo đặc trưng. Kèm nước mắm chua ngọt chuẩn vị, cực hút khách đi nhóm.", "catIdx": 6}, {"id": "152", "name": "Bánh khọt tôm thịt", "desc": "Kỹ thuật đổ khuôn giúp đế bánh giòn rụm vàng ươm, lòng bánh béo mềm nước cốt dừa, nổi bật nhân tôm tươi và mỡ hành. Ra khuôn nhanh theo khay, bán cực chạy buổi chiều tối.", "catIdx": 6}, {"id": "153", "name": "Bánh bèo chén mỡ hành tôm chấy", "desc": "Pha bột hấp chuẩn tạo xoáy đồng tiền đẹp mắt, bánh mềm mịn không cứng, phủ ngập tôm chấy bông, mỡ hành và tóp mỡ giòn. Giá vốn thấp, dễ bán theo khay 5 – 10 chén.", "catIdx": 6}, {"id": "154", "name": "Bánh bột lọc nhân tôm thịt Nhào bột năng nước sôi chuẩn giúp vỏ bánh trong veo, dai mềm để nguội", "desc": "vẫn không cứng lõi, nhân tôm thịt rim đậm đà. Dễ cấp đông trữ sẵn, hấp nóng lại trong 5 phút là bán ngay.", "catIdx": 6}, {"id": "155", "name": "Bánh cam / Bánh rán lúc lắc nhân đậu xanh", "desc": "Vỏ bột nếp phối khoai lang chiên không bị nổ dầu, giòn dẻo lâu, nhân đậu xanh vo tròn tách vỏ lúc lắc vui tai. Món truyền thống vốn cực nhỏ, bán quanh năm không lỗi thời.", "catIdx": 6}, {"id": "156", "name": "Bánh giò nóng nhân thịt mộc nhĩ", "desc": "Kỹ thuật khuấy bột trùng bằng nước hầm xương giúp bánh giò mềm tan béo ngậy, không bị bở hay tách nước, nhân thịt mộc nhĩ đậm đà. Hấp sẵn giữ nóng, ra đơn chỉ 15 giây.", "catIdx": 6}]}, {"id": 7, "slug": "do-nuong-bbq-xien-nuong", "title": "Đồ Nướng BBQ & Xiên Nướng", "fullHeader": "NHÓM 7. ĐỒ NƯỚNG BBQ VÀ XIÊN NƯỚNG (12 MÓN)", "repDish": "Thịt xiên nướng & Sườn tảng BBQ", "seoDesc": "Sốt ướp thịt nướng cánh gián mềm mọng, bò lá lốt, nầm heo nướng chao, sườn non BBQ kéo khách buổi tối.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng_ch%C3%BA_t%C3%A8o_ph%E1%BB%A5c_v%E1%BB%A5.jpg?width=640", "emoji": "🔥", "count": 12, "items": [{"id": "57", "name": "Thịt heo xiên nướng than hoa", "desc": "Sốt ướp từ cốt hành tỏi sả, mật ong và sữa đặc giúp xiên thịt nướng mềm mọng, lên màu cánh gián óng ả không cháy đen. Mùi thơm lan tỏa kéo khách tự nhiên, bán cực chạy chiều tối.", "catIdx": 7}, {"id": "58", "name": "Bò nướng lá lốt", "desc": "Nhân thịt bò phối mỡ chài/ba chỉ giúp cuốn bò nướng mềm mọng nước không khô xác, dậy mùi lá lốt thơm nồng. Cuốn sẵn trữ mát, nướng nhanh 3 phút, bán kèm bún hoặc bánh hỏi cực đắt.", "catIdx": 7}, {"id": "59", "name": "Lạp xưởng nướng đá", "desc": "Kỹ thuật nướng đá sỏi giữ nhiệt đều giúp lạp xưởng chín thấu, lớp vỏ căng bóng giòn nhẹ không cháy khét, chấm bột ớt tê cay chuẩn trend. Vốn gọn, thao tác cực nhàn, lãi cao.", "catIdx": 7}, {"id": "60", "name": "Ba chỉ cuộn nấm kim châm nướng", "desc": "Thịt ba chỉ thái lát mỏng ướp sốt đậm đà ôm trọn nấm kim châm giòn ngọt, nướng lên không bị khô hay bung cuốn. Món xiên nướng chủ lực cực hút giới trẻ tại quán BBQ.", "catIdx": 7}, {"id": "61", "name": "Ba chỉ nướng sốt BBQ", "desc": "Sốt BBQ tự nấu sánh đậm, cân bằng vị chua ngọt khói thơm giúp miếng ba chỉ nướng xém cạnh bóng mượt, không ngấy mỡ. Dễ bán theo phần ăn kèm rau sống, kim chi hoặc cơm nóng.", "catIdx": 7}, {"id": "62", "name": "Chân gà nướng sa tế", "desc": "Kỹ thuật chần sơ và phết sốt sa tế mật ong nhiều lớp giúp chân gà nướng lên màu đỏ bóng đẹp, da giòn dai không khô cứng. Món nhậu vỉa hè kinh điển có tỷ lệ khách gọi lại cực cao.", "catIdx": 7}, {"id": "157", "name": "Sườn non nướng tảng sốt BBQ", "desc": "Quy trình hấp/ủ mềm trước khi nướng phết sốt BBQ giúp tảng sườn róc xương mềm tan, thấm đẫm gia vị mà không mất thời gian chờ lâu. Món đinh cao cấp kéo giá trị hóa đơn tăng vọt.", "catIdx": 7}, {"id": "158", "name": "Nầm heo (vú heo) nướng chao / nướng sa tế", "desc": "Bí quyết khử sạch 100% mùi hôi sữa, ướp chao đỏ hoặc sa tế thấm sâu giúp nầm heo nướng giòn sần sật béo bùi. Chấm kèm sốt chao thần thánh, món bán chạy số 1 ở các quán nướng.", "catIdx": 7}, {"id": "159", "name": "Bò cuộn nấm kim châm nướng sốt tiêu đen", "desc": "Sốt tiêu đen nấu sánh thơm nồng quyện cùng thịt bò mềm mọng và nấm giòn ngọt, tạo hương vị sang trọng chuẩn nhà hàng. Nướng nhanh 2 – 3 phút, biên lợi nhuận rất hấp dẫn.", "catIdx": 7}, {"id": "160", "name": "Mực nướng muối ớt / sa tế", "desc": "Ướp sốt muối ớt sa tế bám chắc thân mực, nướng lửa lớn nhanh tay giúp mực giòn ngọt không teo nước hay dai cứng. Mùi thơm cực quyến rũ, bán rất chạy tại quán nướng và hải sản.", "catIdx": 7}, {"id": "161", "name": "Cánh gà nướng mật ong", "desc": "Sốt mật ong ngũ vị giúp da cánh gà vàng óng giòn nhẹ, thịt bên trong chín mềm mọng nước không còn đỏ xương. Món dễ ăn, chiều lòng từ trẻ nhỏ đến người lớn.", "catIdx": 7}, {"id": "162", "name": "Tôm nướng muối ớt", "desc": "Xiên thẳng đẹp mắt, phết lớp muối ớt sa tế đỏ cam nướng nhanh trên than hoa giúp vỏ tôm giòn thơm, thịt chắc ngọt. Món nướng cao cấp dễ chốt đơn trong các tiệc nhóm.", "catIdx": 7}]}, {"id": 8, "slug": "an-vat-han-nhat-hot-trend", "title": "Ăn Vặt Hàn, Nhật & Hot Trend", "fullHeader": "NHÓM 8. MÓN ĂN VẶT HÀN, NHẬT & HOT TREND (14 MÓN)", "repDish": "Tokbokki sốt cay & Gà rán Hàn Quốc", "seoDesc": "Menu hot trend giới trẻ: Tokbokki, gà rán sốt cay/phô mai tuyết, Takoyaki, kimbap, mì tương đen dễ nhân bản.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=640", "emoji": "🍲", "count": 14, "items": [{"id": "63", "name": "Tokbokki sốt cay", "desc": "Sốt Gochujang pha chuẩn khẩu vị Việt, sánh bóng đỏ đẹp, cay ngọt vừa phải, bánh gạo dẻo mềm không bị trương nhũn khi nấu lâu. Giá vốn thấp, cực dễ bán kèm chả cá và phô mai.", "catIdx": 8}, {"id": "64", "name": "Hotdog Hàn Quốc vỏ phô mai", "desc": "Công thức bột ủ nở xốp giòn, bọc xúc xích và phô mai kéo sợi dày dặn, lăn vụn khoai tây chiên vàng rụm không ngấm dầu. Món hot trend đường phố bán giá cao, rất hút học sinh – sinh viên.", "catIdx": 8}, {"id": "65", "name": "Gà rán tẩm sốt cay ngọt", "desc": "Kỹ thuật chiên gà 2 lửa giúp lớp vỏ giòn rụm dù đã áo đẫm sốt cay ngọt Hàn Quốc, thịt gà bên trong vẫn mọng nước. Món chủ lực hái ra tiền trên mọi App giao đồ ăn.", "catIdx": 8}, {"id": "66", "name": "Chả cá xiên Odeng", "desc": "Nước dùng cá cơm – củ cải – rong biển nấu ngọt thanh chuẩn Hàn, chả cá xiên mềm dai thấm vị mà không bị bở nát. Giữ nóng nguyên nồi, múc bán siêu tốc trong 15 giây.", "catIdx": 8}, {"id": "67", "name": "Takoyaki", "desc": "Tỷ lệ bột loãng chuẩn Nhật giúp viên bánh tròn đều, vỏ ngoài giòn nhẹ bên trong mềm béo tan miệng cùng nhân bạch tuộc giòn sần sật. Phủ sốt Takoyaki và cá bào nhảy múa cực hút mắt.", "catIdx": 8}, {"id": "68", "name": "Karaage Nhật Bản", "desc": "Thịt má đùi gà ướp gừng tỏi xì dầu thấm sâu, áo tinh bột khoai tây chiên giòn mỏng không ngấy dầu, thịt mềm mọng chuẩn Nhật. Dễ bán lẻ làm đồ ăn vặt hoặc ghép cơm hộp trưa.", "catIdx": 8}, {"id": "69", "name": "Bánh đồng xu phô mai kéo sợi", "desc": "Vỏ bánh nướng thơm lừng mùi bơ sữa vani, giòn nhẹ bên ngoài mềm xốp bên trong, nhân phô mai Mozzarella kéo sợi dài hấp dẫn. Ra bánh chỉ 3 phút, biên lợi nhuận rất tốt.", "catIdx": 8}, {"id": "70", "name": "Bánh cá Taiyaki", "desc": "Một nền bột nướng đa năng kết hợp linh hoạt nhiều nhân hot như đậu đỏ, custard trứng sữa, matcha, phô mai. Hình dáng bắt mắt, dễ bán theo combo hộp quà hoặc ăn vặt chiều.", "catIdx": 8}, {"id": "163", "name": "Kimbap truyền thống & Kimbap chiên xù", "desc": "Kỹ thuật trộn cơm dầu mè dẻo thơm không khô và cuốn chắc tay không bung nhân; bản chiên xù giòn rụm không hút dầu. Món ăn nhẹ gọn gàng, bán cực chạy cho học sinh và văn phòng.", "catIdx": 8}, {"id": "164", "name": "Cơm trộn Bibimbap Hàn Quốc", "desc": "Sốt trộn Bibimbap pha sẵn đậm đà chua cay ngọt hài hòa, phối rau củ xào giữ màu tươi đẹp, thịt bò mềm và trứng lòng đào. Chuẩn bị sẵn topping theo khay, lên tô đẹp mắt trong 60 giây.", "catIdx": 8}, {"id": "165", "name": "Mì tương đen Jajangmyeon", "desc": "Kỹ thuật xào tương đen Chunjang khử sạch vị chát đắng, nấu sốt sánh bóng béo ngọt cùng thịt ba chỉ và rau củ. Sốt nấu mẻ lớn trữ mát, có đơn chỉ trụng mì chan sốt trong 90 giây.", "catIdx": 8}, {"id": "166", "name": "Gà rán sốt phô mai tuyết (Snowing Cheese)", "desc": "Gà rán giòn rụm áo lớp bột phô mai tuyết mặn ngọt béo thơm, không bị vón cục hay ẩm ướt khi đóng hộp. Món best-seller đứng đầu doanh số tại mọi tiệm gà rán Hàn Quốc.", "catIdx": 8}, {"id": "167", "name": "Bánh gạo chiên lắc phô mai", "desc": "Bí quyết chần sơ trước khi chiên giúp bánh gạo không bị nổ dầu, vỏ ngoài phồng giòn rụm bên trong dẻo mềm, lắc phô mai cực cuốn. Vốn nguyên liệu siêu rẻ, lợi nhuận gộp trên 70%.", "catIdx": 8}, {"id": "168", "name": "Trứng ngâm tương Hàn Quốc", "desc": "Canh chuẩn thời gian luộc 6 phút 30 giây cho lòng đào dẻo quánh, ngâm nước tương thảo mộc mặn ngọt thanh dịu không mặn gắt. Đóng hũ bán lẻ cực chạy, bảo quản mát 4 – 5 ngày.", "catIdx": 8}]}, {"id": 9, "slug": "goi-nom-mon-tron", "title": "Gỏi, Nộm & Món Trộn", "fullHeader": "NHÓM 9. GỎI, NỘM VÀ MÓN TRỘN (12 MÓN)", "repDish": "Gỏi đu đủ khô bò & Som Tum", "seoDesc": "Công thức sốt trộn gỏi kẹo bám vị không chảy nước cho gỏi khô bò, gỏi ngó sen, tré trộn, Som Tum ba khía.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/G%E1%BB%8Fi_%C4%91u_%C4%91%E1%BB%A7_kh%C3%B4_b%C3%B2.jpg?width=640", "emoji": "🥗", "count": 12, "items": [{"id": "71", "name": "Som Tum ba khía", "desc": "Bí quyết xử lý ba khía sạch mùi, sốt giã chuẩn vị Thái từ mắm cá Pla Ra, đường thốt nốt và chanh ớt bùng nổ. Đu đủ bào giòn sần sật, cực hút tín đồ mê vị cay đậm.", "catIdx": 9}, {"id": "72", "name": "Gỏi khô bò đu đủ", "desc": "Nước chan tương đen – giấm đường nấu kẹo chuẩn vị Sài Gòn, đu đủ bào ngâm đá giòn rụm ăn cùng khô bò đen và đậu phộng. Món ăn vặt kinh điển, ra đĩa siêu tốc 30 giây.", "catIdx": 9}, {"id": "73", "name": "Tré trộn chả lụa nem chua", "desc": "Phối hợp hài hòa tré Bình Định thơm riềng tỏi, nem chua, chả lụa, xoài xanh và sốt tắc muối ớt đậm đà. Không cần nấu nướng cầu kỳ, trộn 60 giây ra ngay món nhâm nhi đắt khách.", "catIdx": 9}, {"id": "74", "name": "Nộm sứa tai heo", "desc": "Kỹ thuật rửa xả sứa hết mặn tanh và luộc tai heo trắng giòn, trộn nước sốt chua ngọt không bị ra nước lõng bõng. Món khai vị thanh mát, rất hút khách nữ và bàn nhậu.", "catIdx": 9}, {"id": "75", "name": "Nộm bò khô vỉa hè", "desc": "Nước trộn nộm chua ngọt thanh chuẩn vị phố cổ Hà Nội, kết hợp đu đủ giòn, thịt bò khô rim, lá lách/gân và rau kinh giới. Giá vốn mềm, biên lợi nhuận cực cao, bán chạy quanh năm.", "catIdx": 9}, {"id": "76", "name": "Gỏi xoài tôm khô", "desc": "Sốt mắm đường kẹo sánh trộn xoài xanh bào sợi giữ độ giòn lâu không bị xỉu, quyện tôm khô ngọt thịt và hành phi. Thao tác cực nhanh, món bán kèm không thể thiếu ở quán ăn vặt.", "catIdx": 9}, {"id": "77", "name": "Gỏi gà xé phay", "desc": "Kỹ thuật luộc gà da vàng giòn thịt mềm ngọt, hành tây ngâm đá hết hăng cay, trộn nước mắm chua ngọt đậm đà cùng rau răm. Dễ bán lẻ hoặc ghép combo cháo gà tăng doanh thu.", "catIdx": 9}, {"id": "169", "name": "Gỏi ngó sen tôm thịt", "desc": "Bí quyết ngâm ngó sen trắng tinh giòn rụm không bị thâm đen, trộn nước sốt gỏi kẹo bám vị cùng tôm tươi và ba chỉ luộc. Món gỏi cao cấp bán cực chạy cho tiệc gia đình và quán ăn.", "catIdx": 9}, {"id": "170", "name": "Gỏi chân gà rút xương xoài xanh / cóc non", "desc": "Tận dụng chân gà rút xương giòn sần sật trộn cùng xoài xanh, cóc non và sốt Thái chua cay bùng vị. Tách riêng sốt khi giao App giúp gỏi giữ nguyên độ giòn ngon đến tay khách.", "catIdx": 9}, {"id": "171", "name": "Gỏi mực Thái Lan chua cay", "desc": "Mực tươi chần gừng rượu giữ độ giòn ngọt không tanh, trộn nước sốt Thái cay tê cùng cần tây và hành tây giòn thanh. Món đặc sản giá trị cao, cực hút khách nhậu buổi tối.", "catIdx": 9}, {"id": "172", "name": "Gỏi bò bóp thấu", "desc": "Thịt bò chần tái mềm ngọt không dai, phối khế chua, chuối chát và nước mắm trộn chua ngọt dậy mùi hành phi đậu phộng. Món khai vị sang trọng, dễ chốt đơn giá cao.", "catIdx": 9}, {"id": "173", "name": "Nộm đu đủ tai heo chua ngọt", "desc": "Đu đủ bào sợi giòn tan kết hợp tai heo trắng giòn và nước trộn chua ngọt cân bằng, để lâu không chảy nước. Nguyên liệu rẻ, dễ làm số lượng lớn, lợi nhuận gộp rất ổn định.", "catIdx": 9}]}, {"id": 10, "slug": "mi-tron-mon-nong-bua-xe", "title": "Mì Trộn, Món Nóng & Bữa Xế", "fullHeader": "NHÓM 10. MÌ TRỘN, MÓN NÓNG VÀ BỮA XẾ (13 MÓN)", "repDish": "Bánh mì chảo & Mì cay 7 cấp độ", "seoDesc": "Bán chạy sáng – trưa – tối với bánh mì chảo, mì cay 7 cấp độ, mì trộn tóp mỡ, phá lấu bò, súp cua trứng muối.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/M%E1%BB%99t_ph%E1%BA%A7n_b%C3%A1nh_m%C3%AC_ch%E1%BA%A3o_v%E1%BB%9Bi_tr%E1%BB%A9ng_v%C3%A0_ch%E1%BA%A3_(38657217774).jpg?width=640", "emoji": "🍜", "count": 13, "items": [{"id": "78", "name": "Mì cay hải sản 7 cấp độ", "desc": "Cốt nước dùng mì cay nấu sẵn đậm đà chua cay chuẩn Hàn, chia chuẩn 7 cấp độ cay không gắt cổ, sợi mì Hàn dai mượt. Món chủ lực kéo doanh thu cực mạnh cả ngày lẫn đêm.", "catIdx": 10}, {"id": "79", "name": "Bắp xào bơ tôm khô mỡ hành", "desc": "Kỹ thuật xào lửa lớn giúp hạt bắp Mỹ căng mọng không bị khô xác, quyện bơ thơm lừng, tôm khô giòn ngọt và mỡ hành xanh mướt. Giá vốn cực mềm, ra hộp chỉ 90 giây.", "catIdx": 10}, {"id": "80", "name": "Bánh mì chảo xíu mại trứng ốp la", "desc": "Sốt cà chua xíu mại nấu sánh đậm đà, viên xíu mại mềm béo không bở, kết hợp pate, xúc xích và trứng ốp la lòng đào trên chảo gang nóng xèo. Bán cực chạy sáng – trưa – tối.", "catIdx": 10}, {"id": "81", "name": "Phá lấu bò", "desc": "Bí quyết tẩy sạch 100% mùi hôi nội tạng, khìa nước dừa tươi và cốt dừa béo thơm đậm vị ngũ vị hương, chấm nước mắm me chua ngọt cực dính. Món đặc sản có lượng fan trung thành cực lớn.", "catIdx": 10}, {"id": "82", "name": "Mì trộn tóp mỡ trứng lòng đào", "desc": "Sốt trộn mì mặn ngọt cay dịu áo bóng từng sợi mì dai không bết, phủ ngập tóp mỡ rim mắm tỏi giòn rụm và trứng lòng đào béo ngậy. Món hot trend ra đơn 2 phút, biên lãi trên 65%.", "catIdx": 10}, {"id": "83", "name": "Nui xào bò", "desc": "Kỹ thuật luộc nui không nát dính, xào lửa lớn cùng sốt cà chua đậm đà và thịt bò ướp khóa ẩm mềm mọng không ra nước. Món ăn no bán cực chạy buổi sáng và bữa xế.", "catIdx": 10}, {"id": "84", "name": "Nui xào xúc xích", "desc": "Tận dụng chung nền sốt xào nui đậm đà, kết hợp xúc xích áp chảo thơm và trứng chiên béo bùi. Giá vốn thấp, cực hút tệp học sinh – sinh viên và trẻ nhỏ.", "catIdx": 10}, {"id": "85", "name": "Súp cua trứng muối óc heo", "desc": "Kỹ thuật xuống bột năng giúp nồi súp sánh mượt cả ngày không bị vữa lỏng, kéo vân trứng trắng đẹp mắt, không tanh mùi óc heo. Giữ nóng nguyên nồi, múc bán siêu tốc 20 giây.", "catIdx": 10}, {"id": "174", "name": "Mì trộn muối ớt gà xé / bò tái", "desc": "Sốt muối ớt xanh đỏ trộn mì cay thơm bùng vị, kết hợp thịt gà xé mềm hoặc bò tái ngọt thịt và chén nước dùng nóng. Dễ tách nước khi giao App, cực hút dân văn phòng.", "catIdx": 10}, {"id": "175", "name": "Hủ tiếu khô trộn sốt sa tế", "desc": "Sợi hủ tiếu trụng vừa tới tơi mượt không dính cục, quyện sốt dầu hào sa tế thơm nồng cùng thịt bằm, tôm, tóp mỡ. Ra tô siêu tốc 90 giây, bán cực chạy cả ngày.", "catIdx": 10}, {"id": "176", "name": "Cháo sườn sụn quẩy giòn", "desc": "Kỹ thuật nấu cháo bột gạo mịn mượt như kem bằng nước hầm xương sườn sụn giòn sần sật, ăn kèm chà bông và quẩy nóng. Nấu sẵn giữ nóng, múc bán 15 giây, lợi nhuận cực cao.", "catIdx": 10}, {"id": "177", "name": "Bột chiên trứng giòn", "desc": "Miếng bột gạo chiên vàng giòn bên ngoài, dẻo mềm bên trong quyện trứng hành thơm lừng, chan nước tương pha chua ngọt và đu đủ bào. Món bữa xế vốn cực rẻ, biên lãi trên 70%.", "catIdx": 10}, {"id": "178", "name": "Cơm cháy kho quẹt", "desc": "Cơm cháy ép giòn rụm không cứng răng, chấm nồi kho quẹt tóp mỡ tôm khô sánh đậm tiêu xanh cay ấm. Món ăn chơi và ăn no đều cực hút khách, dễ đóng gói giao xa.", "catIdx": 10}]}, {"id": 11, "slug": "mon-cuon-hap-dimsum", "title": "Món Cuốn, Hấp & Dimsum", "fullHeader": "NHÓM 11. MÓN CUỐN, HẤP VÀ DIMSUM (12 MÓN)", "repDish": "Gỏi cuốn tôm thịt & Dimsum", "seoDesc": "Chuẩn hóa há cảo, xíu mại trứng muối, bánh bao kim sa, nem nướng Nha Trang và gỏi cuốn cấp đông trữ sẵn.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Homemade_spring_rolls_(7010969349).jpg?width=640", "emoji": "🥟", "count": 12, "items": [{"id": "86", "name": "Há cảo tôm thịt", "desc": "Kỹ thuật pha bột há cảo trong mướt, dai mềm không rách vỏ khi hấp, nhân tôm thịt giòn ngọt đậm vị. Cấp đông trữ sẵn hàng trăm viên, hấp nóng 5 phút là phục vụ ngay.", "catIdx": 11}, {"id": "87", "name": "Xíu mại trứng muối", "desc": "Nhân thịt tôm quết dẻo giòn, không bở xác, nổi bật viên trứng muối béo bùi trên đỉnh bọc vỏ hoành thánh vàng đẹp. Món Dimsum bán chạy số 1, dễ bán theo xửng hoặc hộp mix.", "catIdx": 11}, {"id": "88", "name": "Chân gà hấp tàu xì", "desc": "Quy trình chiên phồng da, ngâm đá rồi hấp sốt tàu xì giúp chân gà mềm rục béo ngậy, thấm đẫm hương vị chuẩn nhà hàng Hoa. Hấp sẵn chia chén, hâm nóng 3 phút ra đơn ngay.", "catIdx": 11}, {"id": "89", "name": "Sủi cảo nước", "desc": "Viên sủi cảo đầy đặn nhân tôm thịt giòn ngọt, chan nước dùng hầm xương thanh ngọt thơm mùi dầu mè và hẹ tươi. Dễ bán cả bữa sáng lẫn ăn đêm, biên lợi nhuận rất tốt.", "catIdx": 11}, {"id": "90", "name": "Bánh cuốn nhân thịt / tôm thịt", "desc": "Tỷ lệ pha bột gạo – bột năng chuẩn giúp lá bánh mỏng tang, mướt dai không rách, ăn kèm chả lụa, hành phi và nước mắm nóng. Món ăn sáng quốc dân có lượng khách đều mỗi ngày.", "catIdx": 11}, {"id": "91", "name": "Gỏi cuốn tôm thịt", "desc": "Kỹ thuật cuốn chắc tay, lộ tôm đỏ đẹp mắt, ăn kèm tương đen đậu phộng béo bùi hoặc mắm nêm đậm đà. Món ăn healthy cực hút dân văn phòng đặt đơn nhóm buổi trưa.", "catIdx": 11}, {"id": "92", "name": "Bò bía mặn", "desc": "Nhân củ sắn xào tôm khô ngọt thanh không chảy nước, phối lạp xưởng, trứng chiên, rau thơm và tương đen béo thơm. Giá vốn cực mềm, cuốn sẵn ra đơn chỉ 15 giây.", "catIdx": 11}, {"id": "179", "name": "Bánh tráng cuốn thịt heo luộc mắm nêm", "desc": "Thịt ba chỉ luộc trắng mềm không khô, cuốn bánh tráng dẻo cùng rau sống tươi và linh hồn là chén mắm nêm pha dứa thơm lừng. Món đặc sản Đà Nẵng dễ chốt đơn nhóm giá trị cao.", "catIdx": 11}, {"id": "180", "name": "Nem nướng Nha Trang (kèm nước chấm thịt bằm)", "desc": "Nem quết dẻo dai nướng thơm lừng, ăn kèm ram giòn rụm và nước chấm tương nếp thịt bằm béo bùi đặc sản. Món chủ lực cực kỳ đắt khách trên App vào khung giờ trưa – tối.", "catIdx": 11}, {"id": "181", "name": "Bánh bao kim sa trứng muối", "desc": "Vỏ bánh trắng xốp mềm mịn, bẻ đôi chảy trào nhân kim sa trứng muối béo ngậy không tanh. Cấp đông trữ sẵn cực tiện, hấp nóng 6 phút là có ngay món Dimsum hút khách.", "catIdx": 11}, {"id": "182", "name": "Bánh củ cải chiên (Dimsum)", "desc": "Bánh củ cải trắng hấp mềm thơm vị tôm khô lạp xưởng, áp chảo vàng giòn 2 mặt béo bùi không ngấy dầu. Món Dimsum độc đáo giúp thực đơn quán khác biệt hẳn đối thủ.", "catIdx": 11}, {"id": "183", "name": "Phở cuốn thịt bò", "desc": "Bánh phở tươi mềm dẻo ôm trọn thịt bò xào tỏi mềm mọng và rau thơm giòn mát, chấm nước mắm chua ngọt tỏi ớt. Món thanh mát rất hút khách văn phòng và gia đình.", "catIdx": 11}]}, {"id": 12, "slug": "do-kho-nham-nhi-ship-xa", "title": "Đồ Khô Nhâm Nhi – Ship Xa", "fullHeader": "NHÓM 12. ĐỒ KHÔ NHÂM NHI — ĐÓNG HŨ, SHIP XA (12 MÓN)", "repDish": "Cơm cháy chà bông & Khô gà lá chanh", "seoDesc": "Dòng sản phẩm đóng hũ bảo quản dài ngày: khô gà, khô bò, da cá trứng muối, mực rim me, cơm cháy bán online toàn quốc.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C6%A1m_ch%C3%A1y_kho_qu%E1%BA%B9t.jpg?width=640", "emoji": "🍘", "count": 12, "items": [{"id": "93", "name": "Khô gà lá chanh", "desc": "Kỹ thuật sấy giòn tơi, giữ sợi gà vàng ươm ngọt thịt không bị khô cứng xác, lá chanh xanh giòn thơm nồng. Đóng hũ bảo quản 2 – 3 tháng, bán online và ship toàn quốc cực chạy.", "catIdx": 12}, {"id": "94", "name": "Khô heo cháy tỏi", "desc": "Thớ thịt heo giả bò mềm dai đậm vị ngũ vị hương, áo ngập tỏi phi vàng giòn không đắng. Giá vốn thấp hơn khô bò nhiều lần nhưng bán cực chạy, biên lợi nhuận rất hấp dẫn.", "catIdx": 12}, {"id": "95", "name": "Rong biển cháy tỏi", "desc": "Kỹ thuật rang sấy lửa nhỏ giúp lá rong biển giòn tan không bị cháy khét, áo đều tỏi phi giòn rụm và mè trắng thơm bùi. Món ăn vặt healthy bán cực chạy cho dân văn phòng.", "catIdx": 12}, {"id": "96", "name": "Khô bò miếng ngũ vị", "desc": "Thịt bò ướp sả gừng ngũ vị thấm sâu, sấy dẻo ngọt mềm không cứng răng, lên màu nâu đỏ tự nhiên đẹp mắt. Dòng sản phẩm cao cấp, đóng gói quà biếu và bán Tết cực đắt.", "catIdx": 12}, {"id": "97", "name": "Mực rim me chua ngọt", "desc": "Kỹ thuật sên sốt me đường kẹo dẻo áo bóng từng con mực nướng thơm, vị chua cay mặn ngọt hài hòa không bị cứng dai. Bảo quản lâu ở nhiệt độ phòng, ship tỉnh cực tiện.", "catIdx": 12}, {"id": "98", "name": "Da heo chiên giòn cháy tỏi ớt", "desc": "Bí quyết luộc sấy và chiên nổ phồng xốp rộp 100%, không bị chai cứng răng và không hôi dầu, xóc mắm tỏi ớt giòn rụm. Giá vốn siêu rẻ, biên lợi nhuận cực cao.", "catIdx": 12}, {"id": "99", "name": "Cơm cháy chà bông mắm hành", "desc": "Đế cơm cháy giòn xốp không cứng, phết nước mắm hành kẹo đậm đà và phủ ngập chà bông heo tơi bông. Món ăn vặt quốc dân dễ đóng túi zip bán lẻ và bán sỉ.", "catIdx": 12}, {"id": "184", "name": "Khô mực xé sợi hấp nước dừa", "desc": "Mực khô hấp nước dừa tươi giúp sợi mực mềm ngọt béo thơm, xé bông tơi thấm gia vị cay nhẹ ăn cực cuốn. Món nhậu cao cấp, đóng hũ PET bán online rất được ưa chuộng.", "catIdx": 12}, {"id": "185", "name": "Da cá trứng muối giòn rụm", "desc": "Khử sạch 100% mùi tanh da cá, chiên giòn rụm áo lớp sốt trứng muối béo bùi thơm lá cà ri chuẩn Singapore. Sản phẩm ăn vặt cao cấp có giá bán và lợi nhuận cực tốt.", "catIdx": 12}, {"id": "186", "name": "Đậu phộng rang tỏi ớt", "desc": "Kỹ thuật áo lớp mắm đường tỏi ớt khô ráo giòn tan, để cả tháng không bị ỉu hay chảy nước. Vốn cực thấp, dễ làm mẻ lớn bán kèm đồ nhậu hoặc đóng hũ bán lẻ.", "catIdx": 12}, {"id": "187", "name": "Bò khô sợi cay ngọt", "desc": "Sợi bò xé đều, sấy mềm dẻo đậm vị sả ớt, vừa bán lẻ ăn vặt vừa dùng làm topping chất lượng cho bánh tráng trộn và gỏi đu đủ. Bảo quản dài ngày, không lo tồn kho.", "catIdx": 12}, {"id": "188", "name": "Chuối sấy giòn ngào đường gừng / mắm ớt", "desc": "Lát chuối sấy giòn tan áo lớp đường gừng thơm ấm hoặc mắm ớt cay mặn lạ miệng, không bị dính cục hay lại đường. Nguyên liệu rẻ quanh năm, bán chạy nhất dịp cuối năm.", "catIdx": 12}]}, {"id": 13, "slug": "do-uong-tra-trai-cay", "title": "Đồ Uống & Trà Trái Cây", "fullHeader": "NHÓM 13. ĐỒ UỐNG GIẢI KHÁT & TRÀ TRÁI CÂY (13 MÓN)", "repDish": "Trà sữa trân châu & Trà trái cây", "seoDesc": "Công thức pha chế biên lãi 70%+: trà chanh giã tay, trà đào cam sả, trà mãng cầu, trà sữa trân châu đường đen.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bubble_tea_with_tapioca_pearls,_July_2018.jpg?width=640", "emoji": "🧋", "count": 13, "items": [{"id": "100", "name": "Trà chanh giã tay Quảng Đông", "desc": "Kỹ thuật giã chanh nước hoa vừa lực dậy trọn tinh dầu thơm mát mà không bị đắng vỏ, phối nền trà nhài thanh chát nhẹ. Món hot trend giá vốn thấp, biên lãi trên 75%.", "catIdx": 13}, {"id": "101", "name": "Trà đào cam sả", "desc": "Ủ trà đen kết hợp cốt sả tươi thơm lừng, vị chua ngọt hài hòa của cam vàng và đào miếng giòn ngọt. Món đồ uống quốc dân quán nào cũng phải có, lên ly chỉ 30 giây.", "catIdx": 13}, {"id": "102", "name": "Trà dâu tằm đường phèn", "desc": "Tự ngâm mứt dâu tằm đường phèn lên màu đỏ tím ruby tuyệt đẹp, vị chua ngọt thanh tao không gắt đường hóa học. Giá vốn mềm, cực hút khách nữ và khách đặt combo ăn vặt.", "catIdx": 13}, {"id": "103", "name": "Trà mãng cầu xiêm", "desc": "Kỹ thuật ướp thịt mãng cầu tươi giữ màu trắng đẹp và độ giòn dai, hòa quyện nền trà lục trà thơm dịu. Món giải khát bán cực chạy mùa nắng nóng, giá bán lẻ rất tốt.", "catIdx": 13}, {"id": "104", "name": "Trà tắc xí muội mật ong", "desc": "Cốt trà đậm phối mật ong, xí muội mặn ngọt và tắc tươi thơm lừng không đắng hậu. Vốn chỉ vài nghìn đồng một ly khổng lồ, cực dễ bán kèm mọi món ăn vặt và bún đậu.", "catIdx": 13}, {"id": "105", "name": "Trà trái cây nhiệt đới", "desc": "Tự nấu cốt trái cây tươi mix dứa, chanh dây, cam, dưa hấu giúp ly trà đậm vị tự nhiên, màu sắc rực rỡ cực ăn ảnh. Rất dễ upsell ly size lớn cho dân văn phòng.", "catIdx": 13}, {"id": "106", "name": "Trà ổi hồng chanh dây", "desc": "Hương thơm nồng nàn của ổi hồng kết hợp vị chua thanh bùng nổ của chanh dây trên nền trà nhài mát lạnh. Món mới lạ giúp thực đơn đồ uống của quán thêm nổi bật.", "catIdx": 13}, {"id": "189", "name": "Trà sữa truyền thống trân châu đường đen", "desc": "Kỹ thuật ủ trà đen đậm vị không chát gắt, phối bột sữa béo ngậy chuẩn quán và trân châu đường đen dẻo mềm không cứng lõi. Món chủ lực kéo doanh số ổn định quanh năm.", "catIdx": 13}, {"id": "190", "name": "Trà sữa Thái Xanh / Thái Đỏ", "desc": "Ủ cốt trà Thái chuẩn tỷ lệ dậy mùi thảo mộc đặc trưng, pha sữa đặc béo thơm không bị ngấy, kết hợp thạch củ năng giòn. Giá vốn cực tốt, bán chạy số 1 ở tệp học sinh – sinh viên.", "catIdx": 13}, {"id": "191", "name": "Trà vải hoa hồng", "desc": "Nền lục trà ủ hương hoa hồng thoang thoảng quyện vị ngọt thanh của vải thiều giòn mọng. Hương vị sang trọng, tinh tế, cực kỳ thu hút tệp khách hàng nữ văn phòng.", "catIdx": 13}, {"id": "192", "name": "Trà dưa lưới / Trà dưa hấu", "desc": "Sử dụng cốt trái cây tươi ép kết hợp trà nhài thanh mát, giữ trọn hương thơm ngọt dịu tự nhiên mà không bị nhạt khi tan đá. Món giải nhiệt cực hút đơn vào khung giờ trưa.", "catIdx": 13}, {"id": "193", "name": "Sữa tươi trân châu đường đen", "desc": "Điểm ăn tiền là kỹ thuật rim trân châu đường đen Hàn Quốc sánh bóng tạo vân hổ đẹp mắt, gặp sữa tươi lạnh không bị cứng hạt. Thao tác pha chế siêu tốc chỉ 20 giây.", "catIdx": 13}, {"id": "194", "name": "Nước ép cóc / ổi / thơm mix", "desc": "Bí quyết phối tỷ lệ trái cây và kỹ thuật giữ màu tươi sáng, hạn chế tối đa tình trạng tách lớp và oxy hóa khi đóng chai giao xa. Cực hút khách quan tâm sức khỏe.", "catIdx": 13}]}, {"id": 14, "slug": "sot-nuoc-cham-cot-lau", "title": "Sốt, Nước Chấm & Cốt Lẩu", "fullHeader": "NHÓM 14. SỐT, NƯỚC CHẤM VÀ CỐT LẨU KINH DOANH (22 CÔNG THỨC)", "repDish": "Cốt lẩu Thái Tomyum & Sốt đa năng", "seoDesc": "22 nền sốt & cốt lẩu kinh doanh cốt lõi: sốt Thái, sốt me, trứng muối, phô mai, mắm tôm đánh bông, cốt lẩu cô đặc.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Yum_Soup_with_mushroom_-_Siam_Siam_2025-09-07.jpg?width=640", "emoji": "🥣", "count": 22, "items": [{"id": "107", "name": "Sốt Thái chua cay", "desc": "Nền sốt nấu kẹo sánh đỏ đẹp, cân bằng 4 vị chua – cay – mặn – ngọt dùng đa năng cho chân gà, hải sản, trái cây và gỏi. Trữ mát 15 – 20 ngày, chuẩn hóa vị 100% cho quán.", "catIdx": 14}, {"id": "108", "name": "Sốt me đa năng", "desc": "Sốt me lọc mịn nấu kẹo bóng, chua ngọt dịu thanh không gắt cổ, ứng dụng ngay cho mọi món ốc xào me, cá viên, cút lộn, bánh tráng. Nấu một lần dùng cả tháng cực tiện.", "catIdx": 14}, {"id": "109", "name": "Sốt trứng muối đa năng", "desc": "Công thức xử lý lòng đỏ trứng muối sạch tanh, nấu sánh mịn béo bùi không tách dầu khi nguội. Dùng cho ốc, chân gà, bánh tráng, gà rán giúp nâng tầm giá bán mọi món.", "catIdx": 14}, {"id": "110", "name": "Sốt phô mai đa năng", "desc": "Sốt phô mai béo ngậy mịn mượt, không bị vón cục hay đông cứng khi nguội, dùng chấm gà rán, khoai tây hoặc phủ nướng hàu, sò điệp. Tối ưu chi phí hơn hẳn mua sốt đóng chai.", "catIdx": 14}, {"id": "111", "name": "Sốt bơ tỏi đa năng", "desc": "Hương thơm bùng nổ của bơ thực vật và tỏi phi vàng không đắng, độ sánh vừa vặn bám đều hải sản, ốc và bánh mì nướng. Giúp bếp ra món xào bơ tỏi đồng đều chỉ trong 2 phút.", "catIdx": 14}, {"id": "112", "name": "Sốt sa tế tôm", "desc": "Tự nấu sa tế tôm khô thơm nồng, màu đỏ cam tự nhiên đẹp mắt, cay dịu dễ ăn, bảo quản nhiệt độ phòng nhiều tuần. Linh hồn không thể thiếu cho các món nướng, mì trộn và lẩu.", "catIdx": 14}, {"id": "113", "name": "Sốt mắm tỏi ớt đa năng", "desc": "Nước mắm đường kẹo sánh trong vắt, tỏi ớt bám đều không chảy nước, chuyên dùng xóc cánh gà, chân gà, cá viên và mực chiên. Giúp món chiên giữ độ giòn lâu hơn hẳn cách pha thường.", "catIdx": 14}, {"id": "114", "name": "Sốt BBQ đa năng", "desc": "Vị chua ngọt đậm đà thoang thoảng mùi khói đặc trưng, độ sánh bám mặt thịt cực tốt, nướng không cháy khét. Dùng quét sườn tảng, ba chỉ nướng và chấm đồ nướng đều xuất sắc.", "catIdx": 14}, {"id": "115", "name": "Sốt ướp thịt nướng đa năng", "desc": "Phối hợp cốt hành tỏi sả, sữa đặc và mật ong giúp thịt nướng mềm mọng, lên màu cánh gián bóng đẹp không bị khô xác. Một nền sốt dùng chung cho bún thịt nướng, cơm tấm và xiên nướng.", "catIdx": 14}, {"id": "116", "name": "Sốt tiêu đen đa năng", "desc": "Sốt nấu từ tiêu đen đập dập thơm nồng ấm, sánh mượt đậm đà chuẩn nhà hàng, không bị cay hắc. Ứng dụng linh hoạt cho bò né, bò cuộn nấm, sườn nướng và món áp chảo.", "catIdx": 14}, {"id": "117", "name": "Sốt bơ trứng đa năng", "desc": "Kỹ thuật đánh nhũ tương chuẩn giúp sốt bơ trứng vàng ươm, mịn mượt béo ngậy tuyệt đối không tách dầu. Linh hồn của bánh mì nướng muối ớt, bánh tráng cuốn và bánh mì thịt.", "catIdx": 14}, {"id": "118", "name": "Sốt Mayonnaise", "desc": "Công thức tự đánh Mayonnaise tươi chuẩn vị béo thanh không ngấy, tiết kiệm 40% chi phí so với mua ngoài và dễ dàng biến tấu thêm vị cay, tỏi hay chanh dây cho quán.", "catIdx": 14}, {"id": "119", "name": "Nước mắm chua ngọt đa năng", "desc": "Tỷ lệ vàng nấu nước mắm đường sánh nhẹ giúp tỏi ớt nổi đẹp 100%, vị chua ngọt mặn hài hòa dùng cho bún thịt nướng, bánh xèo, cơm tấm và các món cuốn. Trữ mát bền 2 tuần.", "catIdx": 14}, {"id": "120", "name": "Sốt chấm bánh tráng", "desc": "Sốt chấm đặc sánh đậm vị me, bơ và hành phi, chấm bánh tráng phơi sương hay bánh tráng cuốn đều gây nghiện. Dễ đóng chai bán lẻ tạo thêm nguồn thu thụ động cho tiệm.", "catIdx": 14}, {"id": "121", "name": "Sốt chấm hải sản xanh đỏ", "desc": "Bộ đôi muối ớt xanh lá chanh và muối ớt đỏ sữa đặc sánh mịn, không tách nước, thơm nồng cay the béo ngậy. Khẳng định đẳng cấp cho mọi quán ốc, hải sản và đồ nướng.", "catIdx": 14}, {"id": "122", "name": "Cốt lẩu Thái Tomyum cô đặc", "desc": "Cốt lẩu nấu cô đặc chuẩn vị Thái chua cay béo thơm, trữ đông dùng cả tháng. Khi có khách chỉ cần hòa nước sôi 1 phút là có ngay nồi lẩu chuẩn vị, không cần đầu bếp cứng.", "catIdx": 14}, {"id": "123", "name": "Cốt lẩu riêu cua cô đặc", "desc": "Gạch cua chưng thơm vàng óng kết hợp cốt giấm bỗng thanh dịu, giúp quán ra nồi lẩu riêu cua bắp bò đậm đà trong 2 phút mà vẫn giữ trọn hương vị truyền thống.", "catIdx": 14}, {"id": "195", "name": "Mắm nêm pha sẵn chuẩn miền Trung", "desc": "Kỹ thuật khử tanh và nấu mắm nêm với dứa băm, sả ớt giúp sốt sánh thơm dịu, không bị mặn chát. Dùng cực dính cho bánh tráng cuốn thịt heo, gỏi cuốn và bún mắm nêm.", "catIdx": 14}, {"id": "196", "name": "Mắm tôm đánh bông chuẩn bún đậu", "desc": "Pha sẵn cốt mắm tôm tỷ lệ vàng 2:1 cùng rượu nếp và giấm gạo, rưới dầu nóng là đánh sủi bọt trắng mịn không tanh. Trữ mát 15 – 20 ngày, chuẩn hóa 100% vị cho quán bún đậu.", "catIdx": 14}, {"id": "197", "name": "Sốt chao chấm đồ nướng", "desc": "Chao đánh mịn béo ngậy hòa quyện sa tế cay thơm và chút chanh đường cân vị, chuyên chấm nầm heo, dê và bò nướng. Dễ bảo quản, tạo dấu ấn riêng khiến khách nhớ mãi.", "catIdx": 14}, {"id": "198", "name": "Cốt lẩu gà lá é cô đặc", "desc": "Cốt lẩu cô đặc dậy mùi thơm the dịu của lá é và ớt xiêm xanh cay nồng chuẩn Phú Yên – Đà Lạt. Pha nước dùng siêu tốc 1 phút, giúp quán dễ dàng mở rộng menu lẩu bán tối.", "catIdx": 14}, {"id": "199", "name": "Sốt dầu hào tỏi phi đa năng", "desc": "Nền sốt mặn ngọt bóng mượt, thơm nồng tỏi phi dùng trộn mì, hủ tiếu khô, nui xào và chan rau luộc đều cực ngon. Nấu một nồi trữ mát dùng cả nửa tháng, tối ưu tốc độ bếp.", "catIdx": 14}]}, {"id": 15, "slug": "che-tau-hu-trang-mieng", "title": "Chè, Tàu Hũ & Tráng Miệng", "fullHeader": "NHÓM 15. CHÈ, TÀU HŨ & TRÁNG MIỆNG MÁT LẠNH (8 MÓN)", "repDish": "Chè Thái & Tàu hũ Singapore", "seoDesc": "Tráng miệng mát lạnh bán chạy quanh năm: chè Thái sầu riêng, chè khúc bạch, chè bưởi, tàu hũ Singapore, bánh flan.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ch%C3%A8_B%C3%A1nh_X%E1%BA%BFp.jpg?width=640", "emoji": "🍧", "count": 8, "items": [{"id": "200", "name": "Chè Thái sầu riêng", "desc": "Nước cốt sữa sầu riêng xay mịn béo ngậy không tách lớp, kết hợp thốt nốt, mít Thái, nhãn và sợi thạch giòn mát. Món chè quốc dân bán chạy quanh năm, biên lợi nhuận 65 – 72%.", "catIdx": 15}, {"id": "201", "name": "Chè khúc bạch hạnh nhân", "desc": "Viên khúc bạch phô mai – kem béo dẻo mịn tan miệng, không cứng như rau câu, phối 3 vị tự nhiên cùng nước đường phèn nhãn thanh mát. Trữ mát 4 – 5 ngày, ra ly 20 giây.", "catIdx": 15}, {"id": "202", "name": "Chè bưởi giòn không đắng", "desc": "Bí quyết khử sạch 100% vị đắng cùi bưởi, áo bột năng luộc trong veo giòn sần sật, đậu xanh nở tơi nguyên hạt và cốt dừa béo mặn sánh mịn. Món truyền thống cực hút khách.", "catIdx": 15}, {"id": "203", "name": "Chè dưỡng nhan tuyết yến", "desc": "Canh chuẩn thời gian ngâm và nấu giúp tuyết yến kéo sợi đẹp, nhựa đào giòn thanh không tan nát, nước đường phèn trong vắt không gắt cổ. Đóng chai bán cực chạy cho khách nữ.", "catIdx": 15}, {"id": "204", "name": "Tàu hũ đá trân châu đường đen / Tàu hũ Singapore", "desc": "Nấu nền sữa đậu nành & Whipping Cream chuẩn 55°C – 60°C giúp mặt tàu hũ láng mịn như gương, chia 3 vị độc lập, ăn cùng trân châu đường đen dẻo mềm không cứng lõi. Ra đơn 15 giây.", "catIdx": 15}, {"id": "205", "name": "Bánh flan (Caramen) cốt dừa cà phê mịn không rỗ", "desc": "Phối 6 trứng nguyên + 6 lòng đỏ lọc mịn 2 lần, hấp cách thủy lửa nhỏ mịn như nhung không 1 lỗ rỗ, caramel hãm nước nóng không đắng. Trữ mát 5 – 7 ngày, vừa bán lẻ vừa làm topping upsell.", "catIdx": 15}, {"id": "206", "name": "Sữa chua dẻo cacao / trái cây", "desc": "Ủ men chuẩn 42°C – 44°C cùng tỷ lệ vàng Gelatin giúp viên sữa chua vuông vức dẻo mịn không tách nước. Phối 2 bản Cacao Phố Cổ và Trái Cây tươi, tách túi bột cacao giao App cực đẹp.", "catIdx": 15}, {"id": "207", "name": "Chè dừa dầm Hải Phòng", "desc": "Nước cốt sữa dừa kem béo sánh mịn chống tách dầu, trân châu nhân dừa nhào nước sôi 100°C dai trong giòn lõi (cấp đông sống dùng cả tháng) và thạch dừa tươi thanh mát. Ra ly 20 giây.", "catIdx": 15}]}, {"id": 16, "slug": "mon-an-no-via-he-bun-dau", "title": "Món Ăn No Vỉa Hè & Bún Đậu", "fullHeader": "NHÓM 16. MÓN ĂN NO VỈA HÈ & BÚN ĐẬU (6 MÓN)", "repDish": "Bún đậu mắm tôm & Bún thịt nướng", "seoDesc": "Các món chủ lực doanh thu cao: bún đậu mắm tôm, bún thịt nướng chả giò, bún bò Nam Bộ, cơm chiên, xôi mặn.", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BAn_%C4%91%E1%BA%ADu_m%E1%BA%AFm_t%C3%B4m_qu%C3%A1n_3_ch%E1%BB%8B_em_t%E1%BA%A1i_Nguy%E1%BB%85n_S%C6%A1n_n%C4%83m_2016_(9).jpg?width=640", "emoji": "🍱", "count": 6, "items": [{"id": "208", "name": "Bún đậu mắm tôm thập cẩm", "desc": "Mắm tôm cốt rưới dầu nóng đánh sủi bọt trắng mịn không tanh, chân giò bó luộc sốc đá trắng giòn và đậu mơ chiên 2 lửa giữ giòn 30 phút. Hút đơn nhóm trưa – tối, ra mẹt 3 phút.", "catIdx": 16}, {"id": "209", "name": "Bún thịt nướng chả giò", "desc": "Thịt nạc vai ướp cốt hành tỏi sả – sữa đặc nướng mềm mọng không cháy, chả giò khoai môn chiên 2 lửa giòn rụm 60 phút và nước mắm tỏi ớt nổi đẹp. Ra tô 90 giây, bán chạy sáng – tối.", "catIdx": 16}, {"id": "210", "name": "Bún bò trộn Nam Bộ", "desc": "Thịt bò thái mỏng ướp bột bắp khóa ẩm xào lửa lớn 60 giây mềm mọng không ra nước, kết hợp nước mắm nước dừa tỏi ớt nổi và hành phi giòn rụm. Chia gói bò sống trữ mát ra đơn siêu tốc.", "catIdx": 16}, {"id": "211", "name": "Cơm chiên Dương Châu / Hải sản", "desc": "Cơm khô áo lòng đỏ trứng tơi hạt, Sốt Nêm Cốt rưới thành chảo tạo mùi khói Wok Hei chuẩn Hoa, sơ chế hải sản không tanh không ướt cơm. Tận dụng chung 1 nền, ra phần chỉ 2,5 phút.", "catIdx": 16}, {"id": "212", "name": "Bánh mì nướng muối ớt", "desc": "Sốt sa tế muối ớt bơ tỏi nấu sánh bóng không khét, kỹ thuật ép dẹt nướng 2 nhịp giòn rụm 30 – 40 phút cùng sốt bơ trứng tươi và full topping. Vốn thấp, biên lãi 65 – 72%, ra hộp 90 giây.", "catIdx": 16}, {"id": "213", "name": "Xôi mặn thập cẩm", "desc": "Đồ xôi 2 lửa trộn dầu hành căng bóng mềm dẻo suốt 12 tiếng, Nước Sốt Xôi Mặn sánh bóng chuẩn Sài Gòn, lạp xưởng chiên nước mềm mọng cùng pate, chà bông và dầu hành xanh mướt. Ra hộp 45 giây.", "catIdx": 16}]}];
-
-    const ALL_RECIPES = CATEGORIES.flatMap(cat =>
-      cat.items.map(item => ({
-        ...item,
-        catTitle: cat.title,
-        catId: cat.id,
-        price: DEFAULT_PRICE
-      }))
-    );
-
-    let activeCatId = 0; // 0 = Tất cả
-    let searchTerm = "";
-    let cart = JSON.parse(localStorage.getItem("tvct_cart") || "[]");
-
-    const formatVND = (n) => n.toLocaleString("vi-VN") + "đ";
-
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+    async function loadUserAssets() {
+      if (!supabaseClient || !currentUser) return;
+      const { data } = await supabaseClient
+        .from('user_assets')
+        .select('*')
+        .eq('user_email', currentUser.email)
+        .order('created_at', { ascending: false });
+      ownedAssets = data || [];
+      updateAssetBadge();
     }
 
-    function imgFallback(el, emoji, title) {
-      const parent = el.parentElement;
-      el.remove();
-      const div = document.createElement("div");
-      div.style.cssText = "width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;text-align:center;color:#7c2d12;font-weight:700;";
-      div.innerHTML = `<span style="font-size:38px;margin-bottom:4px;">${emoji}</span><span style="font-size:12px;">${escapeHtml(title)}</span>`;
-      parent.prepend(div);
-    }
-
-    function renderCategories() {
-      const grid = document.getElementById("categoryGrid");
-      grid.innerHTML = CATEGORIES.map(cat => `
-        <article class="cat-card ${activeCatId === cat.id ? "active" : ""}" onclick="selectCategory(${cat.id}, true)">
-          <div class="cat-thumb">
-            <img src="${cat.img}" alt="${escapeHtml(cat.repDish)} - ${escapeHtml(cat.title)}" loading="lazy"
-                 onerror="imgFallback(this, '${cat.emoji}', '${escapeHtml(cat.repDish)}')" />
-            <span class="cat-count">${cat.count} công thức</span>
-            <span class="cat-rep">${escapeHtml(cat.repDish)}</span>
-          </div>
-          <div class="cat-body">
-            <span class="cat-num">Nhóm ${cat.id}</span>
-            <h3>${escapeHtml(cat.title)}</h3>
-            <p>${escapeHtml(cat.seoDesc)}</p>
-          </div>
-        </article>
-      `).join("");
-    }
-
-    function renderFilterBar() {
-      const bar = document.getElementById("filterBar");
-      const chips = [
-        `<button class="chip ${activeCatId === 0 ? "active" : ""}" onclick="selectCategory(0)">Tất cả (${ALL_RECIPES.length})</button>`,
-        ...CATEGORIES.map(c =>
-          `<button class="chip ${activeCatId === c.id ? "active" : ""}" onclick="selectCategory(${c.id})">${c.emoji} Nhóm ${c.id}: ${escapeHtml(c.title)} (${c.count})</button>`
-        )
-      ];
-      bar.innerHTML = chips.join("");
-    }
-
-    function renderRecipes() {
-      const q = searchTerm.trim().toLowerCase();
-      const list = ALL_RECIPES.filter(r => {
-        const matchCat = activeCatId === 0 || r.catId === activeCatId;
-        const matchQ = !q ||
-          r.name.toLowerCase().includes(q) ||
-          r.desc.toLowerCase().includes(q) ||
-          r.catTitle.toLowerCase().includes(q) ||
-          r.id.includes(q);
-        return matchCat && matchQ;
-      });
-
-      const titleEl = document.getElementById("catalogTitle");
-      const subEl = document.getElementById("catalogSubtitle");
-      if (activeCatId === 0) {
-        titleEl.textContent = `Toàn Bộ Kho Công Thức Mở Quán (${ALL_RECIPES.length} Món)`;
-        subEl.textContent = "Mỗi công thức là một tài liệu PDF chi tiết gồm định lượng chuẩn gram, quy trình sơ chế, nấu sốt, bảo quản và mẹo bán hàng thực chiến.";
+    function updateAssetBadge() {
+      const badge = document.getElementById('assetCountBadge');
+      if (ownedAssets.length > 0) {
+        badge.innerText = ownedAssets.length;
+        badge.classList.remove('hidden');
       } else {
-        const cat = CATEGORIES.find(c => c.id === activeCatId);
-        titleEl.textContent = `Nhóm ${cat.id}: ${cat.title} (${cat.count} Món)`;
-        subEl.textContent = cat.seoDesc;
+        badge.classList.add('hidden');
       }
+    }
 
-      document.getElementById("resultCount").textContent = `Đang hiển thị ${list.length} công thức`;
+    function openAssetsModal() {
+      const modal = document.getElementById('assetsModal');
+      const content = document.getElementById('assetsContent');
+      modal.classList.remove('hidden');
 
-      const grid = document.getElementById("recipeGrid");
-      if (list.length === 0) {
-        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:40px 16px;color:#57534e;">
-          Không tìm thấy công thức phù hợp với từ khóa "<strong>${escapeHtml(searchTerm)}</strong>". Sếp thử tìm từ khóa ngắn hơn nhé!
-        </div>`;
-        return;
-      }
-
-      grid.innerHTML = list.map(r => {
-        const inCart = cart.some(c => c.id === r.id);
-        return `
-          <article class="recipe-card">
-            <div>
-              <div class="recipe-top">
-                <span class="recipe-code">MÃ #${r.id}</span>
-                <span class="recipe-cat-tag">Nhóm ${r.catId} • ${escapeHtml(r.catTitle)}</span>
-              </div>
-              <h3>${escapeHtml(r.name)}</h3>
-              <p class="recipe-desc">${escapeHtml(r.desc)}</p>
-            </div>
-            <div class="recipe-foot">
-              <div class="price-box">
-                <span class="price">${formatVND(r.price)}</span>
-                <span class="unit">File PDF chuẩn kinh doanh</span>
-              </div>
-              <div class="recipe-actions">
-                <button class="btn btn-sm ${inCart ? "btn-soft" : "btn-primary"}" onclick="addToCart('${r.id}')">
-                  ${inCart ? "✓ Đã chọn" : "+ Chọn mua"}
-                </button>
-              </div>
-            </div>
-          </article>
+      if (!currentUser) {
+        content.innerHTML = `
+          <div class="text-center py-6 space-y-3">
+            <p class="text-sm text-stone-600">Vui lòng đăng nhập bằng Google để xem toàn bộ công thức bạn đã mua.</p>
+            <button onclick="signInWithGoogle()" class="px-5 py-2.5 rounded-xl bg-stone-900 text-white font-bold text-sm">Đăng nhập Google</button>
+          </div>
         `;
-      }).join("");
-    }
-
-    function selectCategory(catId, scrollToCatalog = false) {
-      activeCatId = catId;
-      renderCategories();
-      renderFilterBar();
-      renderRecipes();
-      if (scrollToCatalog) {
-        document.getElementById("kho-cong-thuc").scrollIntoView({ behavior: "smooth" });
-      }
-    }
-
-    // Search handler
-    document.getElementById("searchInput").addEventListener("input", (e) => {
-      searchTerm = e.target.value;
-      renderRecipes();
-    });
-
-    // Cart logic
-    function saveCart() {
-      localStorage.setItem("tvct_cart", JSON.stringify(cart));
-      document.getElementById("cartCount").textContent = cart.length;
-    }
-
-    function addToCart(id) {
-      const item = ALL_RECIPES.find(r => r.id === id);
-      if (!item) return;
-      if (cart.some(c => c.id === id)) {
-        showToast("Công thức này đã có trong giỏ hàng!");
-        openCart();
         return;
       }
-      cart.push({ id: item.id, name: item.name, price: item.price });
-      saveCart();
-      renderRecipes();
-      showToast(`Đã thêm "${item.name}" vào giỏ!`);
-    }
 
-    function removeFromCart(id) {
-      cart = cart.filter(c => c.id !== id);
-      saveCart();
-      renderRecipes();
-      renderCartModal();
-    }
-
-    function clearCart() {
-      cart = [];
-      saveCart();
-      renderRecipes();
-      renderCartModal();
-    }
-
-    function renderCartModal() {
-      const body = document.getElementById("cartBody");
-      if (cart.length === 0) {
-        body.innerHTML = `<p style="text-align:center;padding:24px 0;color:#57534e;">Giỏ hàng đang trống. Hãy chọn những công thức phù hợp với quán của bạn nhé!</p>`;
+      if (ownedAssets.length === 0) {
+        content.innerHTML = `
+          <div class="text-center py-8 text-stone-500 text-sm">
+            Tài khoản <strong>${currentUser.email}</strong> chưa có công thức nào. Hãy chọn món và thanh toán để mở khóa tự động nhé!
+          </div>
+        `;
         return;
       }
-      const total = cart.reduce((s, i) => s + i.price, 0);
-      body.innerHTML = `
-        <div>
-          ${cart.map(i => `
-            <div class="cart-item">
-              <div>
-                <strong>#${i.id} – ${escapeHtml(i.name)}</strong>
-                <div style="font-size:12.5px;color:#57534e;">Tài liệu PDF chuẩn định lượng mở quán</div>
+
+      content.innerHTML = `
+        <div class="space-y-2.5">
+          ${ownedAssets.map(a => `
+            <div class="p-3 rounded-xl border border-stone-200 flex items-center justify-between gap-3 bg-stone-50">
+              <div class="min-w-0">
+                <div class="text-[11px] font-bold text-amber-700 uppercase">${a.asset_type === 'group' ? 'Trọn nhóm' : 'Công thức lẻ'}</div>
+                <div class="font-bold text-sm text-stone-900 truncate">${a.asset_name}</div>
               </div>
-              <div style="display:flex;align-items:center;gap:12px;">
-                <strong style="color:#c2410c;">${formatVND(i.price)}</strong>
-                <button onclick="removeFromCart('${i.id}')" style="color:#dc2626;font-weight:700;">✕</button>
-              </div>
+              <a href="${a.drive_url}" target="_blank" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shrink-0">
+                Mở PDF
+              </a>
             </div>
-          `).join("")}
-        </div>
-        <div class="cart-total">
-          <span>Tổng cộng (${cart.length} công thức):</span>
-          <span>${formatVND(total)}</span>
-        </div>
-        <div class="bank-box">
-          <strong>📌 Quy trình nhận công thức nhanh:</strong><br />
-          Bấm nút <strong>"Xác nhận đặt mua qua Zalo"</strong> bên dưới để gửi danh sách mã công thức qua Zalo <strong>0905 508 121</strong> (Chủ sở hữu: Lê Ngọc Lâm). Sau khi xác nhận chuyển khoản, bạn sẽ nhận ngay bộ file PDF chi tiết trong 5 – 15 phút.
+          `).join('')}
         </div>
       `;
     }
 
-    function openCart() {
-      renderCartModal();
-      document.getElementById("cartModal").classList.add("open");
+    function closeAssetsModal() {
+      document.getElementById('assetsModal').classList.add('hidden');
     }
 
-    function confirmOrder() {
-      if (cart.length === 0) {
-        showToast("Bạn chưa chọn công thức nào.");
+    // CHECKOUT & VIETQR
+    function openCheckoutModal() {
+      const { total, groupList, itemList } = calculateCart();
+      const listEl = document.getElementById('checkoutItemsList');
+      let html = '';
+      groupList.forEach(g => {
+        html += `<div class="flex justify-between"><span>[Nhóm] ${g.shortName}</span><span class="font-bold">${formatVND(g.groupPrice)}</span></div>`;
+      });
+      itemList.forEach((item, idx) => {
+        const p = idx < 3 ? 49000 : 35000;
+        html += `<div class="flex justify-between"><span>${item.id}. ${item.name}</span><span class="font-bold">${formatVND(p)}</span></div>`;
+      });
+      listEl.innerHTML = html;
+      document.getElementById('checkoutTotalAmount').innerText = formatVND(total);
+      document.getElementById('checkoutStep1').classList.remove('hidden');
+      document.getElementById('checkoutStep2').classList.add('hidden');
+      document.getElementById('checkoutModal').classList.remove('hidden');
+    }
+
+    function closeCheckoutModal() {
+      document.getElementById('checkoutModal').classList.add('hidden');
+      if (pollInterval) clearInterval(pollInterval);
+    }
+
+    function backToStep1() {
+      if (pollInterval) clearInterval(pollInterval);
+      document.getElementById('checkoutStep2').classList.add('hidden');
+      document.getElementById('checkoutStep1').classList.remove('hidden');
+    }
+
+    async function createOrderAndShowQR() {
+      const email = document.getElementById('customerEmail').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      if (!email || !email.includes('@')) {
+        alert('Vui lòng nhập đúng địa chỉ Email để nhận công thức!');
         return;
       }
-      const total = cart.reduce((s, i) => s + i.price, 0);
-      const listTxt = cart.map(i => `#${i.id} ${i.name}`).join(", ");
-      const msg = `Chào Thư Viện Công Thức, tôi muốn đặt mua ${cart.length} công thức (${formatVND(total)}): ${listTxt}`;
-      navigator.clipboard && navigator.clipboard.writeText(msg).catch(() => {});
-      showToast("Đã copy danh sách đơn hàng! Đang mở Zalo hỗ trợ...");
-      window.open("https://zalo.me/0905508121", "_blank", "noopener");
-    }
-
-    function closeModal(id) {
-      document.getElementById(id).classList.remove("open");
-    }
-
-    function showToast(text) {
-      const t = document.getElementById("toast");
-      t.textContent = text;
-      t.classList.add("show");
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.remove("show"), 3200);
-    }
-
-    // ============================================================
-    // 3. 5 TRANG CHÍNH SÁCH CHUẨN BỘ CÔNG THƯƠNG (Nghị định 52/2013/NĐ-CP)
-    // ============================================================
-    const POLICIES = {
-      huongdan: {
-        title: "Hướng Dẫn Mua Hàng & Thanh Toán",
-        html: `
-          <h4>1. Quy trình đặt mua công thức</h4>
-          <ul>
-            <li><strong>Bước 1:</strong> Tìm kiếm hoặc chọn nhóm món phù hợp với mô hình kinh doanh của bạn trong 16 nhóm chủ lực.</li>
-            <li><strong>Bước 2:</strong> Bấm nút <em>"+ Chọn mua"</em> ở các công thức mong muốn để thêm vào giỏ hàng.</li>
-            <li><strong>Bước 3:</strong> Mở giỏ hàng, kiểm tra danh sách công thức và tổng số tiền, sau đó bấm xác nhận đặt mua để nhận thông tin chuyển khoản chính thức.</li>
-            <li><strong>Bước 4:</strong> Thanh toán chuyển khoản ngân hàng và nhận bộ tài liệu PDF qua tài khoản web, Email hoặc Zalo.</li>
-          </ul>
-          <h4>2. Hình thức thanh toán</h4>
-          <p>Khách hàng thanh toán chuyển khoản ngân hàng 100% giá trị đơn hàng vào tài khoản chính chủ của chủ sở hữu website <strong>Lê Ngọc Lâm</strong>. Mọi giao dịch đều được xác nhận minh bạch qua Zalo <strong>0905 508 121</strong> hoặc Email <strong>thuviencongthuc@gmail.com</strong>.</p>
-        `
-      },
-      giaonhan: {
-        title: "Chính Sách Giao Nhận Tài Liệu Số (PDF)",
-        html: `
-          <h4>1. Hình thức bàn giao</h4>
-          <p>Toàn bộ sản phẩm trên <strong>thuviencongthuc.com</strong> là tài liệu điện tử (file PDF chất lượng cao, có thể đọc trên điện thoại, máy tính bảng, máy tính hoặc in ấn sử dụng tại bếp). Không phát sinh phí vận chuyển vật lý.</p>
-          <h4>2. Thời gian giao nhận</h4>
-          <ul>
-            <li>Thời gian bàn giao: Từ <strong>5 – 15 phút</strong> ngay sau khi hệ thống xác nhận thanh toán thành công (trong khung giờ 08:00 – 21:00 hằng ngày).</li>
-            <li>Trường hợp thanh toán ngoài giờ làm việc, tài liệu sẽ được gửi chậm nhất trước 09:00 sáng ngày hôm sau.</li>
-          </ul>
-          <h4>3. Trách nhiệm xác nhận</h4>
-          <p>Nếu quá thời gian trên khách hàng chưa nhận được file hoặc không mở được đường dẫn tải, vui lòng liên hệ ngay Hotline/Zalo <strong>0905 508 121</strong> để được cấp lại ngay lập tức.</p>
-        `
-      },
-      doitra: {
-        title: "Chính Sách Hỗ Trợ, Đổi Trả & Hoàn Tiền",
-        html: `
-          <h4>1. Đặc thù sản phẩm tài liệu số</h4>
-          <p>Do sản phẩm là tài liệu công thức kinh doanh dạng file PDF (tài sản tri thức số), sau khi tài liệu đã được mở khóa hoặc gửi thành công đến khách hàng, website <strong>không áp dụng chính sách hoàn tiền hoặc đổi trả</strong> với lý do thay đổi nhu cầu cá nhân.</p>
-          <h4>2. Các trường hợp được đổi file / hoàn tiền 100%</h4>
-          <ul>
-            <li>Khách hàng thanh toán nhầm hoặc chuyển thừa số tiền (hoàn lại phần chênh lệch trong vòng 24 giờ).</li>
-            <li>Hệ thống gửi nhầm mã công thức so với đơn khách đã đặt (gửi bổ sung đúng công thức ngay lập tức).</li>
-            <li>File PDF bị lỗi hiển thị, lỗi font chữ hoặc hỏng đường dẫn tải (cấp lại bản chuẩn hoàn toàn miễn phí).</li>
-          </ul>
-          <h4>3. Hỗ trợ sau mua</h4>
-          <p>Khách hàng được hỗ trợ giải đáp thắc mắc về định lượng, nguyên liệu thay thế và cách bảo quản liên quan đến công thức đã mua qua Zalo <strong>0905 508 121</strong>.</p>
-        `
-      },
-      baomat: {
-        title: "Chính Sách Bảo Mật Thông Tin Cá Nhân",
-        html: `
-          <p>Tuân thủ Nghị định 52/2013/NĐ-CP về Thương mại điện tử, <strong>Thư Viện Công Thức</strong> cam kết bảo mật tuyệt đối thông tin cá nhân của khách hàng:</p>
-          <h4>1. Mục đích và phạm vi thu thập thông tin</h4>
-          <p>Chúng tôi chỉ thu thập các thông tin cần thiết khi khách hàng đăng nhập hoặc đặt mua gồm: Họ tên, Email, Số điện thoại/Zalo. Thông tin dùng để xác nhận đơn hàng, bàn giao tài liệu PDF và hỗ trợ kỹ thuật sau mua.</p>
-          <h4>2. Phạm vi sử dụng thông tin</h4>
-          <p>Thông tin chỉ sử dụng trong nội bộ quản trị website <strong>thuviencongthuc.com</strong> để phục vụ khách hàng, gửi thông báo cập nhật công thức (nếu khách đồng ý) và không chia sẻ, bán hay trao đổi cho bên thứ ba vì mục đích thương mại.</p>
-          <h4>3. Thời gian lưu trữ thông tin</h4>
-          <p>Dữ liệu cá nhân được lưu trữ trong suốt thời gian khách hàng duy trì tài khoản hoặc cho đến khi có yêu cầu hủy bỏ từ khách hàng.</p>
-          <h4>4. Đơn vị thu thập và quản lý thông tin</h4>
-          <p>Chủ sở hữu: <strong>Lê Ngọc Lâm</strong> (MST: 068085011092)<br />
-          Địa chỉ: 73 Huỳnh Thúc Kháng, Phường 2, TP. Bảo Lộc, Tỉnh Lâm Đồng<br />
-          Điện thoại: 0905 508 121 | Email: thuviencongthuc@gmail.com</p>
-          <h4>5. Phương tiện để người dùng tiếp cận và chỉnh sửa dữ liệu</h4>
-          <p>Khách hàng có quyền yêu cầu kiểm tra, cập nhật, điều chỉnh hoặc xóa bỏ thông tin cá nhân bất cứ lúc nào bằng cách gửi yêu cầu qua Email <strong>thuviencongthuc@gmail.com</strong> hoặc Zalo <strong>0905 508 121</strong>.</p>
-          <h4>6. Cam kết bảo mật</h4>
-          <p>Website áp dụng kết nối mã hóa HTTPS và cơ chế xác thực an toàn để bảo vệ dữ liệu khách hàng khỏi truy cập trái phép.</p>
-        `
-      },
-      dieukhoan: {
-        title: "Điều Khoản Sử Dụng & Bản Quyền Công Thức",
-        html: `
-          <h4>1. Quyền sử dụng hợp pháp</h4>
-          <p>Khách hàng sau khi mua công thức tại <strong>thuviencongthuc.com</strong> được toàn quyền sử dụng công thức để chế biến, đào tạo nhân viên và kinh doanh tại quán ăn, gian hàng hoặc mô hình bán online của riêng mình.</p>
-          <h4>2. Quy định về bản quyền</h4>
-          <p>Toàn bộ nội dung mô tả, định lượng và tài liệu PDF thuộc bản quyền của <strong>Thư Viện Công Thức</strong>. Nghiêm cấm hành vi sao chép, phát tán công khai miễn phí lên mạng xã hội hoặc thương mại hóa (bán lại file công thức) dưới mọi hình thức khi chưa có sự đồng ý bằng văn bản của chủ sở hữu.</p>
-        `
+      if (!phone || phone.length < 9) {
+        alert('Vui lòng nhập Số điện thoại (Zalo) để được hỗ trợ khi cần!');
+        return;
       }
-    };
 
-    function openPolicy(key) {
-      const p = POLICIES[key];
-      if (!p) return;
-      document.getElementById("policyTitle").textContent = p.title;
-      document.getElementById("policyBody").innerHTML = p.html;
-      document.getElementById("policyModal").classList.add("open");
+      const { total, groupList, itemList } = calculateCart();
+      const orderCode = 'TVCT' + Math.floor(100000 + Math.random() * 900000);
+      const transferContent = `SEVQR ${orderCode}`;
+
+      // Lưu đơn hàng vào Supabase nếu đã kết nối
+      if (supabaseClient) {
+        const itemsPayload = [
+          ...groupList.map(g => ({ type: 'group', id: g.id, name: g.name, url: g.folderUrl })),
+          ...itemList.map(i => ({ type: 'item', id: i.id, name: i.name, url: i.url }))
+        ];
+        await supabaseClient.from('orders').insert([{
+          order_code: orderCode,
+          user_id: currentUser ? currentUser.id : null,
+          user_email: email,
+          user_phone: phone,
+          items: itemsPayload,
+          total_amount: total,
+          status: 'pending'
+        }]);
+
+        // Tự động kiểm tra trạng thái thanh toán mỗi 3 giây
+        pollInterval = setInterval(async () => {
+          const { data } = await supabaseClient
+            .from('orders')
+            .select('status')
+            .eq('order_code', orderCode)
+            .single();
+          if (data && data.status === 'paid') {
+            clearInterval(pollInterval);
+            await loadUserAssets();
+            clearCart();
+            closeCheckoutModal();
+            alert('Thanh toán thành công! Toàn bộ công thức đã được mở khóa trong mục Tài sản.');
+            openAssetsModal();
+          }
+        }, 3000);
+      }
+
+      // Tạo link ảnh VietQR chuẩn VietinBank + SEVQR
+      const qrUrl = `https://img.vietqr.io/image/${CFG.BANK_ID}-${CFG.ACCOUNT_NO}-compact2.png?amount=${total}&addInfo=${encodeURIComponent(transferContent)}&accountName=${encodeURIComponent(CFG.ACCOUNT_NAME)}`;
+      document.getElementById('vietqrImage').src = qrUrl;
+      document.getElementById('qrAmountText').innerText = formatVND(total);
+      document.getElementById('qrContentText').innerText = transferContent;
+
+      document.getElementById('checkoutStep1').classList.add('hidden');
+      document.getElementById('checkoutStep2').classList.remove('hidden');
     }
 
-    // Init
-    saveCart();
-    renderCategories();
-    renderFilterBar();
-    renderRecipes();
+    function copyText(text) {
+      navigator.clipboard.writeText(text);
+      alert('Đã sao chép: ' + text);
+    }
+
+    // Khởi chạy
+    renderCatalog();
+    initAuth();
   </script>
 </body>
 </html>
