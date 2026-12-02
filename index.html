@@ -845,13 +845,27 @@
       }
     }
 
+    function getActiveBuyerEmail() {
+      if (currentUser && currentUser.email) return currentUser.email;
+      try {
+        return localStorage.getItem('tvct_buyer_email') || '';
+      } catch (e) {
+        return '';
+      }
+    }
+
     async function loadUserAssets() {
-      if (!supabaseClient || !currentUser) return;
-      const { data } = await supabaseClient
+      const activeEmail = getActiveBuyerEmail();
+      if (!supabaseClient || !activeEmail) return;
+      const { data, error } = await supabaseClient
         .from('user_assets')
         .select('*')
-        .eq('user_email', currentUser.email)
+        .eq('user_email', activeEmail)
         .order('created_at', { ascending: false });
+      if (error) {
+        console.warn('Không tải được danh sách tài sản:', error.message);
+        return;
+      }
       ownedAssets = data || [];
       updateAssetBadge();
     }
@@ -866,12 +880,13 @@
       }
     }
 
-    function openAssetsModal() {
+    async function openAssetsModal() {
       const modal = document.getElementById('assetsModal');
       const content = document.getElementById('assetsContent');
       modal.classList.remove('hidden');
 
-      if (!currentUser) {
+      const activeEmail = getActiveBuyerEmail();
+      if (!activeEmail) {
         content.innerHTML = `
           <div class="text-center py-6 space-y-3">
             <p class="text-sm text-stone-600">Vui lòng đăng nhập bằng Google để xem toàn bộ công thức bạn đã mua.</p>
@@ -881,10 +896,13 @@
         return;
       }
 
+      await loadUserAssets();
+
       if (ownedAssets.length === 0) {
         content.innerHTML = `
-          <div class="text-center py-8 text-stone-500 text-sm">
-            Tài khoản <strong>${currentUser.email}</strong> chưa có công thức nào. Hãy chọn món và thanh toán để mở khóa tự động nhé!
+          <div class="text-center py-8 space-y-3 text-stone-500 text-sm">
+            <p>Email <strong>${activeEmail}</strong> chưa có công thức nào được mở khóa. Hãy chọn món và thanh toán để mở khóa tự động nhé!</p>
+            ${!currentUser ? `<button onclick="signInWithGoogle()" class="px-4 py-2 rounded-xl bg-stone-900 text-white font-bold text-xs">Đăng nhập Google để đồng bộ</button>` : ''}
           </div>
         `;
         return;
@@ -957,13 +975,17 @@
       const orderCode = 'TVCT' + Math.floor(100000 + Math.random() * 900000);
       const transferContent = `SEVQR ${orderCode}`;
 
+      try {
+        localStorage.setItem('tvct_buyer_email', email);
+      } catch (e) {}
+
       // Lưu đơn hàng vào Supabase nếu đã kết nối
       if (supabaseClient) {
         const itemsPayload = [
           ...groupList.map(g => ({ type: 'group', id: g.id, name: g.name, url: g.folderUrl })),
           ...itemList.map(i => ({ type: 'item', id: i.id, name: i.name, url: i.url }))
         ];
-        await supabaseClient.from('orders').insert([{
+        const { error: insertError } = await supabaseClient.from('orders').insert([{
           order_code: orderCode,
           user_id: currentUser ? currentUser.id : null,
           user_email: email,
@@ -973,19 +995,28 @@
           status: 'pending'
         }]);
 
+        if (insertError) {
+          console.error('Lỗi lưu đơn hàng vào Supabase:', insertError);
+          alert('Chưa lưu được đơn hàng lên hệ thống (' + insertError.message + '). Vui lòng kiểm tra cấu hình quyền trên Supabase hoặc nhắn Zalo 0905 508 121 để được hỗ trợ ngay!');
+          return;
+        }
+
         // Tự động kiểm tra trạng thái thanh toán mỗi 3 giây
         pollInterval = setInterval(async () => {
-          const { data } = await supabaseClient
+          const { data, error: pollError } = await supabaseClient
             .from('orders')
             .select('status')
             .eq('order_code', orderCode)
-            .single();
+            .maybeSingle();
+          if (pollError) {
+            console.warn('Lỗi kiểm tra trạng thái đơn:', pollError.message);
+          }
           if (data && data.status === 'paid') {
             clearInterval(pollInterval);
             await loadUserAssets();
             clearCart();
             closeCheckoutModal();
-            alert('Thanh toán thành công! Toàn bộ công thức đã được mở khóa trong mục Tài sản.');
+            alert('Thanh toán thành công! Toàn bộ công thức đã được gửi về Email của bạn và mở khóa trong mục Tài sản.');
             openAssetsModal();
           }
         }, 3000);
@@ -1076,6 +1107,7 @@
     // Khởi chạy
     renderCatalog();
     initAuth();
+    loadUserAssets();
   </script>
 </body>
 </html>
