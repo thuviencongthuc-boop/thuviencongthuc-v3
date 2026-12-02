@@ -623,7 +623,7 @@
       return String(str || '')
         .toLowerCase()
         .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[̀-ͯ]/g, '')
         .replace(/đ/g, 'd')
         .replace(/\s+/g, ' ')
         .trim();
@@ -796,7 +796,7 @@
       lucide.createIcons();
     }
 
-    // AUTH & ASSETS (Giữ nguyên 100% logic bản V3)
+    // AUTH & ASSETS
     async function initAuth() {
       if (!supabaseClient) return;
       const { data: { session } } = await supabaseClient.auth.getSession();
