@@ -512,17 +512,8 @@
     let cartGroups = new Set(); // Set of group IDs
     let cartItems = new Set();  // Set of item IDs
     let ownedAssets = [];
-    let pollTimeoutId = null;
-    let activePollSession = 0;
+    let pollInterval = null;
     let isCreatingOrder = false;
-
-    function stopOrderPolling() {
-      activePollSession++;
-      if (pollTimeoutId) {
-        clearTimeout(pollTimeoutId);
-        pollTimeoutId = null;
-      }
-    }
 
     const formatVND = (n) => Number(n || 0).toLocaleString('vi-VN') + 'đ';
 
@@ -632,7 +623,7 @@
       return String(str || '')
         .toLowerCase()
         .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[̀-ͯ]/g, '')
         .replace(/đ/g, 'd')
         .replace(/\s+/g, ' ')
         .trim();
@@ -890,7 +881,7 @@
       }
     }
 
-    async function openAssetsModal(showSuccessBanner = false) {
+    async function openAssetsModal() {
       const modal = document.getElementById('assetsModal');
       const content = document.getElementById('assetsContent');
       modal.classList.remove('hidden');
@@ -908,30 +899,17 @@
 
       await loadUserAssets();
 
-      const successBannerHtml = showSuccessBanner ? `
-        <div class="mb-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm flex items-start gap-2.5">
-          <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
-          <div>
-            <div class="font-bold text-emerald-900">Thanh toán thành công!</div>
-            <div class="mt-0.5">Toàn bộ công thức đã được gửi về Email của bạn và mở khóa sẵn ngay bên dưới.</div>
-          </div>
-        </div>
-      ` : '';
-
       if (ownedAssets.length === 0) {
         content.innerHTML = `
-          ${successBannerHtml}
           <div class="text-center py-8 space-y-3 text-stone-500 text-sm">
             <p>Email <strong>${activeEmail}</strong> chưa có công thức nào được mở khóa. Hãy chọn món và thanh toán để mở khóa tự động nhé!</p>
             ${!currentUser ? `<button onclick="signInWithGoogle()" class="px-4 py-2 rounded-xl bg-stone-900 text-white font-bold text-xs">Đăng nhập Google để đồng bộ</button>` : ''}
           </div>
         `;
-        lucide.createIcons();
         return;
       }
 
       content.innerHTML = `
-        ${successBannerHtml}
         <div class="space-y-2.5">
           ${ownedAssets.map(a => `
             <div class="p-3 rounded-xl border border-stone-200 flex items-center justify-between gap-3 bg-stone-50">
@@ -946,7 +924,6 @@
           `).join('')}
         </div>
       `;
-      lucide.createIcons();
     }
 
     function closeAssetsModal() {
@@ -955,7 +932,6 @@
 
     // CHECKOUT & VIETQR
     function openCheckoutModal() {
-      stopOrderPolling();
       const { total, groupList, itemList } = calculateCart();
       const listEl = document.getElementById('checkoutItemsList');
       let html = '';
@@ -974,12 +950,18 @@
     }
 
     function closeCheckoutModal() {
-      stopOrderPolling();
       document.getElementById('checkoutModal').classList.add('hidden');
+      if (pollInterval) {
+        clearInterval(pollInterval);
+        pollInterval = null;
+      }
     }
 
     function backToStep1() {
-      stopOrderPolling();
+      if (pollInterval) {
+        clearInterval(pollInterval);
+        pollInterval = null;
+      }
       document.getElementById('checkoutStep2').classList.add('hidden');
       document.getElementById('checkoutStep1').classList.remove('hidden');
     }
@@ -1000,7 +982,10 @@
 
       isCreatingOrder = true;
       try {
-        stopOrderPolling();
+        if (pollInterval) {
+          clearInterval(pollInterval);
+          pollInterval = null;
+        }
 
         const { total, groupList, itemList } = calculateCart();
         const orderCode = 'TVCT' + Math.floor(100000 + Math.random() * 900000);
@@ -1032,41 +1017,36 @@
             return;
           }
 
-          // Kiểm tra tuần tự bằng setTimeout (tuyệt đối không xếp chồng, bỏ hẳn popup alert)
-          const mySession = activePollSession;
-          const checkOrderStatus = async () => {
-            if (mySession !== activePollSession) return;
+          // Tự động kiểm tra trạng thái thanh toán mỗi 3 giây (có khóa chống lặp thông báo)
+          let isOrderNotified = false;
+          let isCheckingStatus = false;
+
+          pollInterval = setInterval(async () => {
+            if (isOrderNotified || isCheckingStatus) return;
+            isCheckingStatus = true;
             try {
               const { data, error: pollError } = await supabaseClient
                 .from('orders')
                 .select('status')
                 .eq('order_code', orderCode)
                 .maybeSingle();
-
-              if (mySession !== activePollSession) return;
-
               if (pollError) {
                 console.warn('Lỗi kiểm tra trạng thái đơn:', pollError.message);
               }
-
-              if (data && data.status === 'paid') {
-                stopOrderPolling();
+              if (data && data.status === 'paid' && !isOrderNotified) {
+                isOrderNotified = true;
+                clearInterval(pollInterval);
+                pollInterval = null;
                 await loadUserAssets();
                 clearCart();
                 closeCheckoutModal();
-                openAssetsModal(true);
-                return;
+                alert('Thanh toán thành công! Toàn bộ công thức đã được gửi về Email của bạn và mở khóa trong mục Tài sản.');
+                openAssetsModal();
               }
-            } catch (err) {
-              console.warn('Lỗi mạng khi kiểm tra đơn:', err);
+            } finally {
+              isCheckingStatus = false;
             }
-
-            if (mySession === activePollSession) {
-              pollTimeoutId = setTimeout(checkOrderStatus, 3000);
-            }
-          };
-
-          pollTimeoutId = setTimeout(checkOrderStatus, 3000);
+          }, 3000);
         }
 
         // Tạo link ảnh VietQR chuẩn VietinBank + SEVQR
