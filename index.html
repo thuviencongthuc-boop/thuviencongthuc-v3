@@ -513,6 +513,7 @@
     let cartItems = new Set();  // Set of item IDs
     let ownedAssets = [];
     let pollInterval = null;
+    let isCreatingOrder = false;
 
     const formatVND = (n) => Number(n || 0).toLocaleString('vi-VN') + 'đ';
 
@@ -929,7 +930,7 @@
       document.getElementById('assetsModal').classList.add('hidden');
     }
 
-    // CHECKOUT & VIETQR (Giữ nguyên 100% logic bản V3)
+    // CHECKOUT & VIETQR
     function openCheckoutModal() {
       const { total, groupList, itemList } = calculateCart();
       const listEl = document.getElementById('checkoutItemsList');
@@ -950,16 +951,24 @@
 
     function closeCheckoutModal() {
       document.getElementById('checkoutModal').classList.add('hidden');
-      if (pollInterval) clearInterval(pollInterval);
+      if (pollInterval) {
+        clearInterval(pollInterval);
+        pollInterval = null;
+      }
     }
 
     function backToStep1() {
-      if (pollInterval) clearInterval(pollInterval);
+      if (pollInterval) {
+        clearInterval(pollInterval);
+        pollInterval = null;
+      }
       document.getElementById('checkoutStep2').classList.add('hidden');
       document.getElementById('checkoutStep1').classList.remove('hidden');
     }
 
     async function createOrderAndShowQR() {
+      if (isCreatingOrder) return;
+
       const email = document.getElementById('customerEmail').value.trim();
       const phone = document.getElementById('customerPhone').value.trim();
       if (!email || !email.includes('@')) {
@@ -971,65 +980,86 @@
         return;
       }
 
-      const { total, groupList, itemList } = calculateCart();
-      const orderCode = 'TVCT' + Math.floor(100000 + Math.random() * 900000);
-      const transferContent = `SEVQR ${orderCode}`;
-
+      isCreatingOrder = true;
       try {
-        localStorage.setItem('tvct_buyer_email', email);
-      } catch (e) {}
-
-      // Lưu đơn hàng vào Supabase nếu đã kết nối
-      if (supabaseClient) {
-        const itemsPayload = [
-          ...groupList.map(g => ({ type: 'group', id: g.id, name: g.name, url: g.folderUrl })),
-          ...itemList.map(i => ({ type: 'item', id: i.id, name: i.name, url: i.url }))
-        ];
-        const { error: insertError } = await supabaseClient.from('orders').insert([{
-          order_code: orderCode,
-          user_id: currentUser ? currentUser.id : null,
-          user_email: email,
-          user_phone: phone,
-          items: itemsPayload,
-          total_amount: total,
-          status: 'pending'
-        }]);
-
-        if (insertError) {
-          console.error('Lỗi lưu đơn hàng vào Supabase:', insertError);
-          alert('Chưa lưu được đơn hàng lên hệ thống (' + insertError.message + '). Vui lòng kiểm tra cấu hình quyền trên Supabase hoặc nhắn Zalo 0905 508 121 để được hỗ trợ ngay!');
-          return;
+        if (pollInterval) {
+          clearInterval(pollInterval);
+          pollInterval = null;
         }
 
-        // Tự động kiểm tra trạng thái thanh toán mỗi 3 giây
-        pollInterval = setInterval(async () => {
-          const { data, error: pollError } = await supabaseClient
-            .from('orders')
-            .select('status')
-            .eq('order_code', orderCode)
-            .maybeSingle();
-          if (pollError) {
-            console.warn('Lỗi kiểm tra trạng thái đơn:', pollError.message);
+        const { total, groupList, itemList } = calculateCart();
+        const orderCode = 'TVCT' + Math.floor(100000 + Math.random() * 900000);
+        const transferContent = `SEVQR ${orderCode}`;
+
+        try {
+          localStorage.setItem('tvct_buyer_email', email);
+        } catch (e) {}
+
+        // Lưu đơn hàng vào Supabase nếu đã kết nối
+        if (supabaseClient) {
+          const itemsPayload = [
+            ...groupList.map(g => ({ type: 'group', id: g.id, name: g.name, url: g.folderUrl })),
+            ...itemList.map(i => ({ type: 'item', id: i.id, name: i.name, url: i.url }))
+          ];
+          const { error: insertError } = await supabaseClient.from('orders').insert([{
+            order_code: orderCode,
+            user_id: currentUser ? currentUser.id : null,
+            user_email: email,
+            user_phone: phone,
+            items: itemsPayload,
+            total_amount: total,
+            status: 'pending'
+          }]);
+
+          if (insertError) {
+            console.error('Lỗi lưu đơn hàng vào Supabase:', insertError);
+            alert('Chưa lưu được đơn hàng lên hệ thống (' + insertError.message + '). Vui lòng kiểm tra cấu hình quyền trên Supabase hoặc nhắn Zalo 0905 508 121 để được hỗ trợ ngay!');
+            return;
           }
-          if (data && data.status === 'paid') {
-            clearInterval(pollInterval);
-            await loadUserAssets();
-            clearCart();
-            closeCheckoutModal();
-            alert('Thanh toán thành công! Toàn bộ công thức đã được gửi về Email của bạn và mở khóa trong mục Tài sản.');
-            openAssetsModal();
-          }
-        }, 3000);
+
+          // Tự động kiểm tra trạng thái thanh toán mỗi 3 giây (có khóa chống lặp thông báo)
+          let isOrderNotified = false;
+          let isCheckingStatus = false;
+
+          pollInterval = setInterval(async () => {
+            if (isOrderNotified || isCheckingStatus) return;
+            isCheckingStatus = true;
+            try {
+              const { data, error: pollError } = await supabaseClient
+                .from('orders')
+                .select('status')
+                .eq('order_code', orderCode)
+                .maybeSingle();
+              if (pollError) {
+                console.warn('Lỗi kiểm tra trạng thái đơn:', pollError.message);
+              }
+              if (data && data.status === 'paid' && !isOrderNotified) {
+                isOrderNotified = true;
+                clearInterval(pollInterval);
+                pollInterval = null;
+                await loadUserAssets();
+                clearCart();
+                closeCheckoutModal();
+                alert('Thanh toán thành công! Toàn bộ công thức đã được gửi về Email của bạn và mở khóa trong mục Tài sản.');
+                openAssetsModal();
+              }
+            } finally {
+              isCheckingStatus = false;
+            }
+          }, 3000);
+        }
+
+        // Tạo link ảnh VietQR chuẩn VietinBank + SEVQR
+        const qrUrl = `https://img.vietqr.io/image/${CFG.BANK_ID}-${CFG.ACCOUNT_NO}-compact2.png?amount=${total}&addInfo=${encodeURIComponent(transferContent)}&accountName=${encodeURIComponent(CFG.ACCOUNT_NAME)}`;
+        document.getElementById('vietqrImage').src = qrUrl;
+        document.getElementById('qrAmountText').innerText = formatVND(total);
+        document.getElementById('qrContentText').innerText = transferContent;
+
+        document.getElementById('checkoutStep1').classList.add('hidden');
+        document.getElementById('checkoutStep2').classList.remove('hidden');
+      } finally {
+        isCreatingOrder = false;
       }
-
-      // Tạo link ảnh VietQR chuẩn VietinBank + SEVQR
-      const qrUrl = `https://img.vietqr.io/image/${CFG.BANK_ID}-${CFG.ACCOUNT_NO}-compact2.png?amount=${total}&addInfo=${encodeURIComponent(transferContent)}&accountName=${encodeURIComponent(CFG.ACCOUNT_NAME)}`;
-      document.getElementById('vietqrImage').src = qrUrl;
-      document.getElementById('qrAmountText').innerText = formatVND(total);
-      document.getElementById('qrContentText').innerText = transferContent;
-
-      document.getElementById('checkoutStep1').classList.add('hidden');
-      document.getElementById('checkoutStep2').classList.remove('hidden');
     }
 
     function copyText(text) {
